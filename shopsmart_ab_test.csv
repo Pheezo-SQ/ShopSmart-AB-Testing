@@ -1,0 +1,2001 @@
+user_id,date,group,state,device,traffic_source,age_group,gender,session_duration,pages_viewed,prev_purchases,checkout_steps,converted,order_value_ngn
+USR-10001,2024-03-10,Control (A),Abuja,Mobile,Email Campaign,25-34,Male,84.0,12,0,2,0,0.0
+USR-10002,2024-01-26,Control (A),Abuja,Mobile,Organic Search,18-24,Male,237.0,4,1,0,0,0.0
+USR-10003,2024-02-24,Control (A),Anambra,Mobile,Paid Ads,55+,Male,31.0,1,2,0,0,0.0
+USR-10004,2024-03-18,Control (A),Kaduna,Mobile,Social Media,35-44,Male,11.0,7,0,3,0,0.0
+USR-10005,2024-03-21,Control (A),Oyo,Desktop,Paid Ads,55+,Male,165.0,7,0,0,0,0.0
+USR-10006,2024-02-07,Control (A),Borno,Desktop,Email Campaign,55+,Male,4.0,2,0,0,0,0.0
+USR-10007,2024-02-15,Control (A),Abuja,Desktop,Organic Search,45-54,Male,322.0,11,3,0,0,0.0
+USR-10008,2024-02-18,Control (A),Rivers,Mobile,Organic Search,55+,Female,36.0,9,2,0,0,0.0
+USR-10009,2024-02-10,Control (A),Oyo,Tablet,Direct,25-34,Female,65.0,1,0,0,0,0.0
+USR-10010,2024-03-23,Control (A),Enugu,Mobile,Social Media,55+,Female,102.0,6,0,1,0,0.0
+USR-10011,2024-03-15,Control (A),Delta,Mobile,Social Media,25-34,Female,170.0,9,0,2,0,0.0
+USR-10012,2024-01-21,Control (A),Enugu,Mobile,Social Media,55+,Female,62.0,1,3,0,0,0.0
+USR-10013,2024-01-02,Control (A),Enugu,Mobile,Paid Ads,45-54,Female,110.0,8,1,3,0,0.0
+USR-10014,2024-02-28,Control (A),Abuja,Desktop,Direct,35-44,Female,40.0,6,0,1,0,0.0
+USR-10015,2024-03-21,Control (A),Lagos,Tablet,Email Campaign,55+,Female,162.0,9,4,4,1,8716.55
+USR-10016,2024-03-08,Control (A),Oyo,Desktop,Direct,55+,Male,12.0,6,2,1,0,0.0
+USR-10017,2024-02-09,Control (A),Lagos,Mobile,Paid Ads,18-24,Male,607.0,6,3,3,0,0.0
+USR-10018,2024-03-09,Control (A),Rivers,Mobile,Direct,18-24,Male,65.0,8,3,4,1,21693.43
+USR-10019,2024-01-28,Control (A),Kano,Mobile,Paid Ads,55+,Male,207.0,9,3,1,0,0.0
+USR-10020,2024-03-07,Control (A),Anambra,Desktop,Social Media,35-44,Male,23.0,11,1,1,0,0.0
+USR-10021,2024-01-01,Control (A),Delta,Mobile,Social Media,18-24,Male,6.0,10,1,2,0,0.0
+USR-10022,2024-01-31,Control (A),Abuja,Desktop,Organic Search,25-34,Male,54.0,1,3,0,0,0.0
+USR-10023,2024-03-01,Control (A),Oyo,Mobile,Social Media,55+,Male,67.0,10,1,0,0,0.0
+USR-10024,2024-03-27,Control (A),Enugu,Mobile,Organic Search,45-54,Male,142.0,7,1,2,0,0.0
+USR-10025,2024-01-24,Control (A),Abuja,Mobile,Email Campaign,18-24,Male,629.0,4,1,0,0,0.0
+USR-10026,2024-03-10,Control (A),Oyo,Mobile,Organic Search,45-54,Female,505.0,9,0,2,0,0.0
+USR-10027,2024-01-08,Control (A),Lagos,Tablet,Social Media,25-34,Male,164.0,8,0,1,0,0.0
+USR-10028,2024-03-12,Control (A),Kano,Mobile,Paid Ads,35-44,Female,17.0,8,0,2,0,0.0
+USR-10029,2024-02-10,Control (A),Delta,Mobile,Email Campaign,25-34,Female,8.0,10,2,0,0,0.0
+USR-10030,2024-01-11,Control (A),Lagos,Mobile,Paid Ads,55+,Female,89.0,9,0,3,0,0.0
+USR-10031,2024-03-20,Control (A),Kano,Mobile,Organic Search,25-34,Male,318.0,10,0,2,0,0.0
+USR-10032,2024-01-31,Control (A),Abuja,Mobile,Direct,55+,Female,59.0,5,0,2,0,0.0
+USR-10033,2024-03-13,Control (A),Oyo,Mobile,Email Campaign,45-54,Male,27.0,2,0,2,0,0.0
+USR-10034,2024-02-17,Control (A),Abuja,Mobile,Social Media,55+,Male,14.0,6,3,3,0,0.0
+USR-10035,2024-03-11,Control (A),Oyo,Mobile,Direct,35-44,Female,266.0,11,1,2,0,0.0
+USR-10036,2024-02-06,Control (A),Oyo,Desktop,Organic Search,25-34,Male,1.0,2,2,0,0,0.0
+USR-10037,2024-01-07,Control (A),Borno,Mobile,Email Campaign,25-34,Female,221.0,5,1,0,0,0.0
+USR-10038,2024-02-03,Control (A),Abuja,Mobile,Email Campaign,18-24,Male,266.0,3,1,4,1,11366.65
+USR-10039,2024-01-20,Control (A),Kano,Desktop,Direct,45-54,Female,358.0,2,0,3,0,0.0
+USR-10040,2024-02-09,Control (A),Anambra,Mobile,Email Campaign,55+,Female,72.0,7,0,4,1,15871.69
+USR-10041,2024-03-12,Control (A),Kaduna,Desktop,Organic Search,35-44,Male,67.0,4,2,1,0,0.0
+USR-10042,2024-02-12,Control (A),Enugu,Tablet,Social Media,25-34,Female,235.0,3,3,0,0,0.0
+USR-10043,2024-03-01,Control (A),Enugu,Desktop,Social Media,35-44,Male,393.0,12,0,3,0,0.0
+USR-10044,2024-02-21,Control (A),Rivers,Mobile,Paid Ads,35-44,Male,23.0,4,0,2,0,0.0
+USR-10045,2024-03-09,Control (A),Kaduna,Mobile,Organic Search,35-44,Male,257.0,9,0,3,0,0.0
+USR-10046,2024-02-14,Control (A),Kaduna,Desktop,Organic Search,35-44,Male,265.0,5,0,2,0,0.0
+USR-10047,2024-02-25,Control (A),Kaduna,Mobile,Direct,18-24,Male,133.0,10,0,0,0,0.0
+USR-10048,2024-02-12,Control (A),Lagos,Mobile,Direct,25-34,Male,5.0,2,4,4,1,19239.9
+USR-10049,2024-02-07,Control (A),Borno,Mobile,Organic Search,35-44,Female,68.0,11,1,1,0,0.0
+USR-10050,2024-03-11,Control (A),Anambra,Mobile,Paid Ads,45-54,Female,429.0,3,1,1,0,0.0
+USR-10051,2024-02-26,Control (A),Lagos,Mobile,Social Media,45-54,Female,95.0,10,2,1,0,0.0
+USR-10052,2024-02-12,Control (A),Rivers,Mobile,Social Media,18-24,Male,47.0,11,1,4,1,15958.44
+USR-10053,2024-03-01,Control (A),Abuja,Desktop,Social Media,35-44,Male,62.0,4,0,0,0,0.0
+USR-10054,2024-02-19,Control (A),Borno,Desktop,Organic Search,45-54,Male,478.0,11,1,2,0,0.0
+USR-10055,2024-03-30,Control (A),Delta,Mobile,Social Media,18-24,Female,181.0,2,2,0,0,0.0
+USR-10056,2024-03-26,Control (A),Anambra,Mobile,Direct,25-34,Female,293.0,2,1,3,0,0.0
+USR-10057,2024-03-05,Control (A),Anambra,Tablet,Direct,35-44,Female,402.0,8,1,2,0,0.0
+USR-10058,2024-02-01,Control (A),Enugu,Desktop,Direct,45-54,Female,297.0,12,3,1,0,0.0
+USR-10059,2024-02-06,Control (A),Oyo,Desktop,Direct,45-54,Female,69.0,5,1,4,1,15167.08
+USR-10060,2024-01-28,Control (A),Rivers,Mobile,Email Campaign,55+,Male,307.0,3,0,2,0,0.0
+USR-10061,2024-03-15,Control (A),Abuja,Mobile,Email Campaign,55+,Male,1.0,1,0,1,0,0.0
+USR-10062,2024-02-23,Control (A),Lagos,Desktop,Direct,45-54,Female,97.0,6,0,1,0,0.0
+USR-10063,2024-01-04,Control (A),Anambra,Desktop,Direct,55+,Female,23.0,8,0,1,0,0.0
+USR-10064,2024-02-20,Control (A),Enugu,Mobile,Paid Ads,25-34,Female,515.0,3,5,1,0,0.0
+USR-10065,2024-02-03,Control (A),Borno,Mobile,Organic Search,18-24,Female,132.0,3,3,0,0,0.0
+USR-10066,2024-02-23,Control (A),Enugu,Mobile,Paid Ads,35-44,Male,81.0,7,0,3,0,0.0
+USR-10067,2024-03-24,Control (A),Oyo,Desktop,Paid Ads,18-24,Female,591.0,1,5,1,0,0.0
+USR-10068,2024-01-31,Control (A),Abuja,Desktop,Organic Search,18-24,Female,124.0,4,3,2,0,0.0
+USR-10069,2024-02-17,Control (A),Kano,Mobile,Organic Search,55+,Female,60.0,8,2,4,1,6060.12
+USR-10070,2024-03-14,Control (A),Kano,Mobile,Organic Search,25-34,Female,169.0,2,1,3,0,0.0
+USR-10071,2024-02-08,Control (A),Enugu,Mobile,Social Media,18-24,Female,10.0,11,0,2,0,0.0
+USR-10072,2024-03-23,Control (A),Borno,Desktop,Direct,18-24,Male,430.0,7,2,0,0,0.0
+USR-10073,2024-01-20,Control (A),Kaduna,Mobile,Paid Ads,45-54,Male,28.0,6,1,3,0,0.0
+USR-10074,2024-03-16,Control (A),Enugu,Mobile,Direct,35-44,Female,764.0,9,2,1,0,0.0
+USR-10075,2024-03-19,Control (A),Oyo,Mobile,Social Media,18-24,Male,201.0,8,0,1,0,0.0
+USR-10076,2024-02-05,Control (A),Enugu,Mobile,Paid Ads,35-44,Male,49.0,4,0,0,0,0.0
+USR-10077,2024-03-03,Control (A),Borno,Desktop,Email Campaign,55+,Male,83.0,4,0,2,0,0.0
+USR-10078,2024-03-29,Control (A),Anambra,Desktop,Paid Ads,45-54,Male,181.0,1,0,0,0,0.0
+USR-10079,2024-03-11,Control (A),Rivers,Mobile,Direct,35-44,Female,17.0,9,0,3,0,0.0
+USR-10080,2024-01-16,Control (A),Kaduna,Mobile,Paid Ads,35-44,Male,70.0,4,0,0,0,0.0
+USR-10081,2024-03-08,Control (A),Anambra,Tablet,Social Media,25-34,Male,7.0,8,0,2,0,0.0
+USR-10082,2024-01-02,Control (A),Borno,Mobile,Organic Search,25-34,Male,204.0,6,0,4,1,5319.36
+USR-10083,2024-03-03,Control (A),Anambra,Mobile,Organic Search,18-24,Female,187.0,12,4,2,0,0.0
+USR-10084,2024-02-02,Control (A),Abuja,Desktop,Direct,35-44,Male,211.0,8,0,3,0,0.0
+USR-10085,2024-01-20,Control (A),Delta,Mobile,Organic Search,45-54,Female,497.0,10,1,0,0,0.0
+USR-10086,2024-03-20,Control (A),Borno,Tablet,Organic Search,25-34,Male,75.0,7,1,4,1,19082.79
+USR-10087,2024-02-09,Control (A),Rivers,Desktop,Paid Ads,45-54,Female,466.0,5,3,3,0,0.0
+USR-10088,2024-01-11,Control (A),Borno,Mobile,Direct,18-24,Female,54.0,4,1,0,0,0.0
+USR-10089,2024-02-07,Control (A),Kano,Mobile,Direct,18-24,Male,306.0,7,1,2,0,0.0
+USR-10090,2024-03-21,Control (A),Lagos,Mobile,Email Campaign,45-54,Male,136.0,4,4,2,0,0.0
+USR-10091,2024-01-19,Control (A),Borno,Mobile,Social Media,45-54,Male,18.0,4,1,3,0,0.0
+USR-10092,2024-02-29,Control (A),Abuja,Mobile,Email Campaign,55+,Female,415.0,10,4,1,0,0.0
+USR-10093,2024-02-25,Control (A),Oyo,Desktop,Email Campaign,55+,Female,75.0,8,0,0,0,0.0
+USR-10094,2024-01-03,Control (A),Kaduna,Mobile,Organic Search,18-24,Male,233.0,11,3,2,0,0.0
+USR-10095,2024-03-15,Control (A),Oyo,Mobile,Social Media,45-54,Female,393.0,8,4,0,0,0.0
+USR-10096,2024-03-26,Control (A),Enugu,Mobile,Paid Ads,18-24,Female,185.0,7,0,4,1,20991.12
+USR-10097,2024-03-11,Control (A),Abuja,Desktop,Email Campaign,45-54,Female,1.0,5,2,1,0,0.0
+USR-10098,2024-01-01,Control (A),Lagos,Mobile,Email Campaign,35-44,Male,143.0,7,3,3,0,0.0
+USR-10099,2024-01-07,Control (A),Anambra,Mobile,Organic Search,25-34,Female,190.0,10,2,2,0,0.0
+USR-10100,2024-03-21,Control (A),Rivers,Mobile,Social Media,35-44,Male,224.0,12,1,0,0,0.0
+USR-10101,2024-01-15,Control (A),Borno,Desktop,Social Media,35-44,Female,71.0,9,1,0,0,0.0
+USR-10102,2024-03-02,Control (A),Delta,Tablet,Social Media,45-54,Female,189.0,5,1,0,0,0.0
+USR-10103,2024-01-09,Control (A),Delta,Mobile,Direct,25-34,Male,193.0,10,1,3,0,0.0
+USR-10104,2024-02-08,Control (A),Oyo,Desktop,Paid Ads,35-44,Female,18.0,9,0,0,0,0.0
+USR-10105,2024-03-10,Control (A),Borno,Mobile,Paid Ads,25-34,Male,55.0,8,0,2,0,0.0
+USR-10106,2024-02-22,Control (A),Enugu,Mobile,Email Campaign,25-34,Female,650.0,4,1,0,0,0.0
+USR-10107,2024-01-20,Control (A),Lagos,Mobile,Paid Ads,45-54,Male,401.0,11,2,2,0,0.0
+USR-10108,2024-02-26,Control (A),Delta,Tablet,Social Media,55+,Female,285.0,6,3,3,0,0.0
+USR-10109,2024-01-10,Control (A),Abuja,Mobile,Paid Ads,18-24,Female,155.0,7,3,3,0,0.0
+USR-10110,2024-03-27,Control (A),Delta,Desktop,Email Campaign,35-44,Female,39.0,7,1,3,0,0.0
+USR-10111,2024-01-31,Control (A),Anambra,Mobile,Email Campaign,45-54,Female,59.0,1,1,4,1,12428.01
+USR-10112,2024-01-22,Control (A),Oyo,Tablet,Organic Search,45-54,Female,187.0,11,2,0,0,0.0
+USR-10113,2024-02-01,Control (A),Oyo,Desktop,Organic Search,35-44,Female,508.0,5,0,1,0,0.0
+USR-10114,2024-01-31,Control (A),Anambra,Mobile,Social Media,25-34,Male,443.0,10,3,2,0,0.0
+USR-10115,2024-02-29,Control (A),Delta,Desktop,Social Media,25-34,Male,3.0,5,1,2,0,0.0
+USR-10116,2024-02-24,Control (A),Oyo,Mobile,Social Media,18-24,Male,101.0,6,5,0,0,0.0
+USR-10117,2024-02-15,Control (A),Oyo,Mobile,Email Campaign,25-34,Female,596.0,8,0,1,0,0.0
+USR-10118,2024-03-28,Control (A),Borno,Mobile,Email Campaign,18-24,Female,63.0,11,0,0,0,0.0
+USR-10119,2024-03-22,Control (A),Lagos,Desktop,Paid Ads,35-44,Female,343.0,4,1,1,0,0.0
+USR-10120,2024-01-05,Control (A),Rivers,Mobile,Social Media,18-24,Female,33.0,11,0,2,0,0.0
+USR-10121,2024-01-17,Control (A),Borno,Mobile,Social Media,18-24,Female,495.0,6,2,0,0,0.0
+USR-10122,2024-02-02,Control (A),Anambra,Desktop,Email Campaign,55+,Female,152.0,5,3,4,1,18994.77
+USR-10123,2024-01-29,Control (A),Delta,Tablet,Email Campaign,35-44,Female,378.0,8,5,0,0,0.0
+USR-10124,2024-02-28,Control (A),Enugu,Tablet,Direct,35-44,Male,215.0,7,0,1,0,0.0
+USR-10125,2024-01-30,Control (A),Kaduna,Mobile,Email Campaign,55+,Male,80.0,11,4,0,0,0.0
+USR-10126,2024-02-29,Control (A),Delta,Mobile,Direct,35-44,Female,298.0,4,1,2,0,0.0
+USR-10127,2024-01-13,Control (A),Oyo,Mobile,Organic Search,25-34,Male,363.0,1,0,1,0,0.0
+USR-10128,2024-03-10,Control (A),Rivers,Desktop,Social Media,45-54,Male,129.0,11,4,2,0,0.0
+USR-10129,2024-02-05,Control (A),Enugu,Mobile,Social Media,45-54,Female,288.0,8,1,3,0,0.0
+USR-10130,2024-03-28,Control (A),Lagos,Desktop,Social Media,45-54,Male,218.0,4,3,0,0,0.0
+USR-10131,2024-02-28,Control (A),Kaduna,Mobile,Email Campaign,18-24,Male,397.0,4,5,3,0,0.0
+USR-10132,2024-01-17,Control (A),Abuja,Mobile,Direct,18-24,Male,85.0,6,0,4,1,8784.75
+USR-10133,2024-01-19,Control (A),Borno,Mobile,Direct,25-34,Female,155.0,4,0,4,1,38174.6
+USR-10134,2024-01-17,Control (A),Borno,Mobile,Social Media,25-34,Female,61.0,3,0,3,0,0.0
+USR-10135,2024-01-17,Control (A),Lagos,Mobile,Social Media,55+,Male,6.0,3,0,4,1,2628.25
+USR-10136,2024-03-05,Control (A),Enugu,Mobile,Organic Search,45-54,Male,311.0,6,1,0,0,0.0
+USR-10137,2024-03-02,Control (A),Rivers,Tablet,Organic Search,55+,Male,24.0,11,5,0,0,0.0
+USR-10138,2024-03-18,Control (A),Enugu,Mobile,Organic Search,45-54,Female,265.0,8,0,0,0,0.0
+USR-10139,2024-02-18,Control (A),Kano,Mobile,Email Campaign,55+,Female,176.0,9,2,4,1,18887.36
+USR-10140,2024-03-24,Control (A),Borno,Mobile,Paid Ads,55+,Female,140.0,2,2,0,0,0.0
+USR-10141,2024-02-21,Control (A),Anambra,Desktop,Social Media,45-54,Male,233.0,4,1,3,0,0.0
+USR-10142,2024-03-01,Control (A),Enugu,Desktop,Email Campaign,45-54,Male,131.0,5,0,0,0,0.0
+USR-10143,2024-03-12,Control (A),Abuja,Mobile,Organic Search,18-24,Male,285.0,12,2,3,0,0.0
+USR-10144,2024-03-26,Control (A),Lagos,Mobile,Direct,55+,Male,104.0,2,1,4,1,12961.4
+USR-10145,2024-01-20,Control (A),Enugu,Desktop,Organic Search,35-44,Female,5.0,6,0,1,0,0.0
+USR-10146,2024-01-29,Control (A),Delta,Mobile,Organic Search,35-44,Female,325.0,6,0,0,0,0.0
+USR-10147,2024-03-29,Control (A),Enugu,Desktop,Direct,55+,Female,95.0,9,0,3,0,0.0
+USR-10148,2024-03-13,Control (A),Oyo,Mobile,Email Campaign,35-44,Female,31.0,6,0,3,0,0.0
+USR-10149,2024-01-21,Control (A),Enugu,Mobile,Organic Search,18-24,Female,143.0,4,0,1,0,0.0
+USR-10150,2024-01-07,Control (A),Kaduna,Mobile,Email Campaign,55+,Female,194.0,1,0,2,0,0.0
+USR-10151,2024-01-15,Control (A),Abuja,Mobile,Paid Ads,45-54,Female,558.0,7,0,2,0,0.0
+USR-10152,2024-03-17,Control (A),Kaduna,Mobile,Email Campaign,55+,Female,145.0,11,0,0,0,0.0
+USR-10153,2024-03-04,Control (A),Lagos,Mobile,Email Campaign,25-34,Female,98.0,5,0,0,0,0.0
+USR-10154,2024-02-15,Control (A),Enugu,Mobile,Paid Ads,55+,Female,79.0,9,1,2,0,0.0
+USR-10155,2024-03-14,Control (A),Abuja,Mobile,Organic Search,45-54,Male,3.0,2,3,2,0,0.0
+USR-10156,2024-01-22,Control (A),Enugu,Desktop,Paid Ads,35-44,Male,8.0,1,5,4,1,22272.47
+USR-10157,2024-03-16,Control (A),Borno,Mobile,Email Campaign,18-24,Male,116.0,2,0,4,1,25084.39
+USR-10158,2024-03-06,Control (A),Enugu,Mobile,Paid Ads,35-44,Female,122.0,4,0,0,0,0.0
+USR-10159,2024-01-19,Control (A),Abuja,Mobile,Social Media,35-44,Male,34.0,11,3,0,0,0.0
+USR-10160,2024-03-21,Control (A),Oyo,Mobile,Direct,25-34,Female,92.0,11,0,3,0,0.0
+USR-10161,2024-03-20,Control (A),Delta,Mobile,Direct,55+,Male,181.0,10,1,4,1,30750.82
+USR-10162,2024-02-05,Control (A),Kaduna,Desktop,Email Campaign,25-34,Male,126.0,8,1,1,0,0.0
+USR-10163,2024-02-06,Control (A),Borno,Mobile,Direct,18-24,Male,193.0,8,0,1,0,0.0
+USR-10164,2024-01-06,Control (A),Abuja,Mobile,Organic Search,55+,Female,13.0,7,1,2,0,0.0
+USR-10165,2024-02-27,Control (A),Delta,Desktop,Direct,25-34,Male,5.0,8,1,3,0,0.0
+USR-10166,2024-02-26,Control (A),Abuja,Desktop,Email Campaign,18-24,Female,507.0,3,0,2,0,0.0
+USR-10167,2024-03-27,Control (A),Anambra,Mobile,Social Media,35-44,Male,88.0,5,0,2,0,0.0
+USR-10168,2024-03-25,Control (A),Borno,Mobile,Email Campaign,18-24,Male,110.0,9,2,0,0,0.0
+USR-10169,2024-03-24,Control (A),Borno,Desktop,Email Campaign,18-24,Female,511.0,3,4,1,0,0.0
+USR-10170,2024-03-26,Control (A),Enugu,Mobile,Organic Search,35-44,Female,585.0,11,2,3,0,0.0
+USR-10171,2024-01-28,Control (A),Anambra,Mobile,Paid Ads,55+,Male,39.0,6,0,4,1,6295.17
+USR-10172,2024-02-07,Control (A),Kaduna,Tablet,Paid Ads,25-34,Male,19.0,3,0,4,1,20888.43
+USR-10173,2024-03-17,Control (A),Abuja,Mobile,Direct,55+,Male,13.0,6,3,2,0,0.0
+USR-10174,2024-01-06,Control (A),Enugu,Mobile,Social Media,55+,Female,335.0,3,2,4,1,13207.05
+USR-10175,2024-01-31,Control (A),Enugu,Mobile,Social Media,45-54,Female,303.0,12,2,0,0,0.0
+USR-10176,2024-02-06,Control (A),Oyo,Tablet,Paid Ads,25-34,Male,23.0,10,5,1,0,0.0
+USR-10177,2024-03-23,Control (A),Enugu,Mobile,Paid Ads,25-34,Female,178.0,10,0,0,0,0.0
+USR-10178,2024-01-21,Control (A),Delta,Desktop,Direct,18-24,Female,239.0,9,3,0,0,0.0
+USR-10179,2024-02-27,Control (A),Oyo,Mobile,Direct,25-34,Female,60.0,2,4,0,0,0.0
+USR-10180,2024-02-17,Control (A),Kaduna,Desktop,Paid Ads,18-24,Male,250.0,6,0,3,0,0.0
+USR-10181,2024-03-01,Control (A),Rivers,Mobile,Organic Search,35-44,Female,838.0,3,0,3,0,0.0
+USR-10182,2024-01-20,Control (A),Kano,Desktop,Paid Ads,45-54,Female,84.0,2,0,0,0,0.0
+USR-10183,2024-01-31,Control (A),Anambra,Tablet,Direct,55+,Male,75.0,5,0,0,0,0.0
+USR-10184,2024-03-06,Control (A),Enugu,Mobile,Direct,45-54,Male,352.0,8,1,0,0,0.0
+USR-10185,2024-01-24,Control (A),Borno,Mobile,Social Media,35-44,Male,250.0,10,0,2,0,0.0
+USR-10186,2024-03-11,Control (A),Abuja,Mobile,Email Campaign,18-24,Female,20.0,9,1,3,0,0.0
+USR-10187,2024-01-09,Control (A),Lagos,Mobile,Paid Ads,18-24,Female,127.0,6,0,0,0,0.0
+USR-10188,2024-02-13,Control (A),Kaduna,Mobile,Organic Search,55+,Female,69.0,6,0,1,0,0.0
+USR-10189,2024-02-28,Control (A),Kano,Desktop,Paid Ads,45-54,Female,89.0,3,0,4,1,21255.41
+USR-10190,2024-03-10,Control (A),Lagos,Mobile,Organic Search,25-34,Female,541.0,6,4,1,0,0.0
+USR-10191,2024-01-16,Control (A),Delta,Mobile,Social Media,35-44,Male,180.0,1,3,1,0,0.0
+USR-10192,2024-03-29,Control (A),Kaduna,Mobile,Paid Ads,45-54,Female,62.0,7,0,0,0,0.0
+USR-10193,2024-01-24,Control (A),Delta,Mobile,Direct,35-44,Female,201.0,12,1,1,0,0.0
+USR-10194,2024-02-24,Control (A),Anambra,Mobile,Organic Search,18-24,Male,282.0,5,0,2,0,0.0
+USR-10195,2024-03-22,Control (A),Kano,Desktop,Email Campaign,45-54,Male,17.0,6,1,1,0,0.0
+USR-10196,2024-01-19,Control (A),Lagos,Mobile,Paid Ads,35-44,Female,11.0,12,2,3,0,0.0
+USR-10197,2024-02-19,Control (A),Borno,Mobile,Paid Ads,18-24,Male,105.0,4,2,1,0,0.0
+USR-10198,2024-01-18,Control (A),Borno,Mobile,Social Media,45-54,Female,78.0,6,1,0,0,0.0
+USR-10199,2024-03-07,Control (A),Anambra,Mobile,Email Campaign,35-44,Male,28.0,2,0,0,0,0.0
+USR-10200,2024-03-19,Control (A),Enugu,Desktop,Organic Search,35-44,Female,173.0,12,1,4,1,17393.78
+USR-10201,2024-02-26,Control (A),Oyo,Desktop,Paid Ads,25-34,Male,16.0,2,1,3,0,0.0
+USR-10202,2024-01-21,Control (A),Abuja,Desktop,Email Campaign,35-44,Female,14.0,9,1,3,0,0.0
+USR-10203,2024-01-31,Control (A),Kano,Desktop,Direct,25-34,Male,220.0,4,2,4,1,6191.28
+USR-10204,2024-01-09,Control (A),Delta,Mobile,Direct,55+,Male,302.0,9,0,3,0,0.0
+USR-10205,2024-02-10,Control (A),Oyo,Mobile,Paid Ads,55+,Male,768.0,7,3,0,0,0.0
+USR-10206,2024-01-24,Control (A),Abuja,Mobile,Direct,35-44,Male,85.0,9,1,4,1,6536.56
+USR-10207,2024-01-29,Control (A),Kano,Mobile,Organic Search,18-24,Female,270.0,5,0,1,0,0.0
+USR-10208,2024-02-05,Control (A),Kaduna,Tablet,Direct,35-44,Female,99.0,5,0,3,0,0.0
+USR-10209,2024-01-20,Control (A),Kano,Mobile,Direct,55+,Male,21.0,11,0,3,0,0.0
+USR-10210,2024-01-11,Control (A),Kano,Mobile,Direct,35-44,Female,2.0,10,0,3,0,0.0
+USR-10211,2024-03-22,Control (A),Lagos,Tablet,Direct,35-44,Female,10.0,10,1,4,1,21243.11
+USR-10212,2024-03-28,Control (A),Lagos,Mobile,Direct,35-44,Female,247.0,5,1,3,0,0.0
+USR-10213,2024-03-18,Control (A),Enugu,Mobile,Organic Search,18-24,Male,589.0,7,1,0,0,0.0
+USR-10214,2024-01-14,Control (A),Kano,Mobile,Email Campaign,35-44,Female,61.0,3,2,1,0,0.0
+USR-10215,2024-02-19,Control (A),Kaduna,Mobile,Organic Search,35-44,Male,46.0,3,0,0,0,0.0
+USR-10216,2024-03-04,Control (A),Borno,Mobile,Social Media,35-44,Female,2.0,12,0,2,0,0.0
+USR-10217,2024-01-28,Control (A),Anambra,Mobile,Email Campaign,45-54,Male,8.0,7,1,3,0,0.0
+USR-10218,2024-01-02,Control (A),Borno,Mobile,Organic Search,35-44,Female,135.0,11,2,0,0,0.0
+USR-10219,2024-03-12,Control (A),Abuja,Mobile,Email Campaign,35-44,Female,14.0,6,0,0,0,0.0
+USR-10220,2024-03-20,Control (A),Rivers,Mobile,Email Campaign,18-24,Male,627.0,8,2,0,0,0.0
+USR-10221,2024-01-19,Control (A),Borno,Mobile,Organic Search,45-54,Male,179.0,6,1,1,0,0.0
+USR-10222,2024-03-01,Control (A),Rivers,Mobile,Paid Ads,55+,Male,109.0,1,0,1,0,0.0
+USR-10223,2024-03-19,Control (A),Anambra,Mobile,Direct,55+,Male,158.0,10,0,1,0,0.0
+USR-10224,2024-01-03,Control (A),Oyo,Mobile,Direct,55+,Female,8.0,12,1,1,0,0.0
+USR-10225,2024-03-17,Control (A),Kaduna,Mobile,Organic Search,45-54,Female,541.0,12,3,2,0,0.0
+USR-10226,2024-03-21,Control (A),Delta,Mobile,Direct,55+,Male,109.0,1,1,0,0,0.0
+USR-10227,2024-01-15,Control (A),Borno,Desktop,Paid Ads,25-34,Female,58.0,4,0,3,0,0.0
+USR-10228,2024-03-19,Control (A),Rivers,Mobile,Email Campaign,45-54,Male,112.0,12,0,1,0,0.0
+USR-10229,2024-03-25,Control (A),Delta,Desktop,Organic Search,25-34,Female,158.0,9,0,4,1,11468.54
+USR-10230,2024-03-28,Control (A),Delta,Mobile,Email Campaign,25-34,Male,660.0,9,0,1,0,0.0
+USR-10231,2024-02-08,Control (A),Oyo,Mobile,Social Media,25-34,Male,216.0,5,0,3,0,0.0
+USR-10232,2024-02-05,Control (A),Oyo,Desktop,Paid Ads,35-44,Female,67.0,9,4,2,0,0.0
+USR-10233,2024-01-19,Control (A),Oyo,Mobile,Direct,45-54,Female,208.0,7,3,3,0,0.0
+USR-10234,2024-01-26,Control (A),Oyo,Mobile,Organic Search,35-44,Female,435.0,11,0,1,0,0.0
+USR-10235,2024-01-07,Control (A),Anambra,Mobile,Direct,35-44,Male,539.0,10,2,0,0,0.0
+USR-10236,2024-01-18,Control (A),Anambra,Mobile,Social Media,18-24,Male,171.0,6,2,0,0,0.0
+USR-10237,2024-02-06,Control (A),Lagos,Tablet,Social Media,45-54,Female,486.0,8,1,0,0,0.0
+USR-10238,2024-01-05,Control (A),Kaduna,Mobile,Organic Search,18-24,Female,8.0,4,1,4,1,28525.24
+USR-10239,2024-02-07,Control (A),Kano,Mobile,Social Media,18-24,Female,786.0,7,2,0,0,0.0
+USR-10240,2024-03-10,Control (A),Lagos,Mobile,Direct,55+,Male,162.0,6,0,3,0,0.0
+USR-10241,2024-02-28,Control (A),Anambra,Mobile,Social Media,55+,Male,631.0,4,3,1,0,0.0
+USR-10242,2024-03-19,Control (A),Oyo,Desktop,Organic Search,35-44,Female,328.0,10,2,0,0,0.0
+USR-10243,2024-03-02,Control (A),Enugu,Desktop,Direct,35-44,Male,96.0,11,0,3,0,0.0
+USR-10244,2024-02-08,Control (A),Kaduna,Desktop,Organic Search,35-44,Male,10.0,8,2,3,0,0.0
+USR-10245,2024-02-29,Control (A),Borno,Desktop,Organic Search,35-44,Female,302.0,12,0,2,0,0.0
+USR-10246,2024-03-19,Control (A),Oyo,Mobile,Direct,35-44,Female,1025.0,11,4,0,0,0.0
+USR-10247,2024-03-30,Control (A),Rivers,Mobile,Social Media,45-54,Male,264.0,12,5,1,0,0.0
+USR-10248,2024-01-11,Control (A),Anambra,Desktop,Direct,25-34,Female,341.0,11,2,3,0,0.0
+USR-10249,2024-03-05,Control (A),Anambra,Mobile,Email Campaign,18-24,Female,108.0,2,0,1,0,0.0
+USR-10250,2024-03-15,Control (A),Rivers,Mobile,Social Media,25-34,Male,554.0,9,1,2,0,0.0
+USR-10251,2024-03-13,Control (A),Delta,Mobile,Direct,45-54,Female,47.0,8,0,1,0,0.0
+USR-10252,2024-01-06,Control (A),Lagos,Mobile,Email Campaign,18-24,Male,173.0,1,2,2,0,0.0
+USR-10253,2024-02-06,Control (A),Enugu,Mobile,Organic Search,55+,Female,22.0,2,5,1,0,0.0
+USR-10254,2024-02-18,Control (A),Enugu,Mobile,Social Media,45-54,Male,132.0,7,1,3,0,0.0
+USR-10255,2024-02-20,Control (A),Enugu,Mobile,Direct,25-34,Female,132.0,6,0,3,0,0.0
+USR-10256,2024-02-24,Control (A),Anambra,Mobile,Social Media,18-24,Female,144.0,5,1,2,0,0.0
+USR-10257,2024-01-15,Control (A),Anambra,Mobile,Social Media,25-34,Male,377.0,3,0,3,0,0.0
+USR-10258,2024-01-09,Control (A),Lagos,Desktop,Paid Ads,55+,Female,26.0,1,0,4,1,14512.01
+USR-10259,2024-02-26,Control (A),Abuja,Mobile,Paid Ads,55+,Female,253.0,1,0,0,0,0.0
+USR-10260,2024-03-14,Control (A),Rivers,Mobile,Organic Search,25-34,Female,219.0,5,0,3,0,0.0
+USR-10261,2024-03-07,Control (A),Kaduna,Mobile,Email Campaign,25-34,Male,26.0,3,5,4,1,27496.61
+USR-10262,2024-03-21,Control (A),Rivers,Mobile,Email Campaign,18-24,Female,90.0,10,3,3,0,0.0
+USR-10263,2024-03-30,Control (A),Enugu,Mobile,Organic Search,35-44,Female,422.0,11,0,1,0,0.0
+USR-10264,2024-02-08,Control (A),Enugu,Mobile,Email Campaign,45-54,Male,130.0,9,1,3,0,0.0
+USR-10265,2024-02-01,Control (A),Kano,Desktop,Organic Search,55+,Male,91.0,7,1,0,0,0.0
+USR-10266,2024-01-07,Control (A),Oyo,Mobile,Organic Search,45-54,Female,357.0,2,1,3,0,0.0
+USR-10267,2024-03-26,Control (A),Oyo,Mobile,Direct,55+,Male,29.0,2,0,2,0,0.0
+USR-10268,2024-01-16,Control (A),Anambra,Mobile,Social Media,35-44,Male,122.0,1,0,0,0,0.0
+USR-10269,2024-02-18,Control (A),Delta,Desktop,Direct,25-34,Male,111.0,4,1,2,0,0.0
+USR-10270,2024-03-01,Control (A),Delta,Mobile,Email Campaign,35-44,Male,122.0,9,3,1,0,0.0
+USR-10271,2024-01-03,Control (A),Kaduna,Desktop,Email Campaign,35-44,Male,181.0,10,3,2,0,0.0
+USR-10272,2024-02-18,Control (A),Oyo,Mobile,Direct,55+,Female,14.0,5,0,1,0,0.0
+USR-10273,2024-03-03,Control (A),Borno,Desktop,Paid Ads,55+,Female,25.0,11,0,2,0,0.0
+USR-10274,2024-03-10,Control (A),Delta,Mobile,Email Campaign,25-34,Male,27.0,9,1,3,0,0.0
+USR-10275,2024-01-09,Control (A),Lagos,Mobile,Organic Search,18-24,Female,36.0,7,0,2,0,0.0
+USR-10276,2024-03-02,Control (A),Kano,Mobile,Direct,45-54,Male,409.0,10,1,3,0,0.0
+USR-10277,2024-02-06,Control (A),Delta,Mobile,Direct,55+,Male,198.0,1,1,0,0,0.0
+USR-10278,2024-01-31,Control (A),Lagos,Mobile,Paid Ads,25-34,Male,38.0,2,1,4,1,3550.71
+USR-10279,2024-02-28,Control (A),Rivers,Mobile,Email Campaign,35-44,Male,33.0,7,0,3,0,0.0
+USR-10280,2024-03-24,Control (A),Borno,Mobile,Social Media,35-44,Female,35.0,2,2,4,1,17590.24
+USR-10281,2024-01-11,Control (A),Lagos,Mobile,Paid Ads,45-54,Female,42.0,1,1,2,0,0.0
+USR-10282,2024-01-30,Control (A),Delta,Desktop,Email Campaign,55+,Female,126.0,2,3,3,0,0.0
+USR-10283,2024-03-10,Control (A),Rivers,Desktop,Direct,45-54,Male,7.0,2,2,0,0,0.0
+USR-10284,2024-02-20,Control (A),Borno,Mobile,Social Media,35-44,Male,178.0,4,1,4,1,9700.44
+USR-10285,2024-02-19,Control (A),Abuja,Mobile,Direct,25-34,Female,372.0,7,2,1,0,0.0
+USR-10286,2024-01-10,Control (A),Kano,Desktop,Organic Search,55+,Female,11.0,6,0,1,0,0.0
+USR-10287,2024-02-27,Control (A),Kaduna,Mobile,Direct,55+,Male,295.0,6,0,0,0,0.0
+USR-10288,2024-03-20,Control (A),Delta,Mobile,Direct,45-54,Male,37.0,11,1,1,0,0.0
+USR-10289,2024-02-19,Control (A),Oyo,Desktop,Organic Search,18-24,Male,83.0,7,2,2,0,0.0
+USR-10290,2024-01-17,Control (A),Kaduna,Mobile,Organic Search,18-24,Female,173.0,8,0,0,0,0.0
+USR-10291,2024-03-11,Control (A),Abuja,Mobile,Paid Ads,55+,Female,112.0,7,0,0,0,0.0
+USR-10292,2024-03-12,Control (A),Abuja,Mobile,Email Campaign,45-54,Male,7.0,7,0,0,0,0.0
+USR-10293,2024-01-09,Control (A),Rivers,Mobile,Social Media,45-54,Male,225.0,5,0,1,0,0.0
+USR-10294,2024-03-21,Control (A),Kano,Mobile,Paid Ads,35-44,Female,129.0,2,0,3,0,0.0
+USR-10295,2024-03-20,Control (A),Delta,Mobile,Social Media,45-54,Male,20.0,5,0,1,0,0.0
+USR-10296,2024-02-11,Control (A),Enugu,Desktop,Email Campaign,45-54,Male,137.0,11,5,0,0,0.0
+USR-10297,2024-03-29,Control (A),Borno,Tablet,Social Media,45-54,Male,56.0,7,5,0,0,0.0
+USR-10298,2024-01-26,Control (A),Delta,Tablet,Social Media,35-44,Male,4.0,7,0,3,0,0.0
+USR-10299,2024-02-26,Control (A),Borno,Tablet,Social Media,55+,Male,43.0,12,1,2,0,0.0
+USR-10300,2024-03-25,Control (A),Oyo,Desktop,Organic Search,45-54,Female,23.0,3,1,0,0,0.0
+USR-10301,2024-03-05,Control (A),Kano,Desktop,Paid Ads,18-24,Male,162.0,10,1,1,0,0.0
+USR-10302,2024-03-26,Control (A),Enugu,Mobile,Email Campaign,55+,Female,280.0,2,0,0,0,0.0
+USR-10303,2024-02-12,Control (A),Kaduna,Mobile,Direct,18-24,Female,16.0,11,2,1,0,0.0
+USR-10304,2024-03-14,Control (A),Enugu,Mobile,Organic Search,35-44,Male,159.0,12,1,2,0,0.0
+USR-10305,2024-01-04,Control (A),Rivers,Mobile,Paid Ads,45-54,Female,102.0,10,2,0,0,0.0
+USR-10306,2024-02-28,Control (A),Delta,Mobile,Paid Ads,18-24,Male,60.0,12,0,1,0,0.0
+USR-10307,2024-02-08,Control (A),Rivers,Mobile,Email Campaign,45-54,Male,187.0,12,2,1,0,0.0
+USR-10308,2024-02-01,Control (A),Lagos,Desktop,Organic Search,18-24,Female,79.0,11,0,3,0,0.0
+USR-10309,2024-01-24,Control (A),Anambra,Mobile,Social Media,35-44,Female,168.0,8,0,1,0,0.0
+USR-10310,2024-02-24,Control (A),Kano,Mobile,Paid Ads,45-54,Male,19.0,10,3,1,0,0.0
+USR-10311,2024-01-14,Control (A),Enugu,Mobile,Social Media,25-34,Male,51.0,12,3,0,0,0.0
+USR-10312,2024-03-22,Control (A),Anambra,Mobile,Email Campaign,25-34,Male,37.0,5,2,1,0,0.0
+USR-10313,2024-01-23,Control (A),Kaduna,Mobile,Direct,45-54,Female,34.0,6,0,1,0,0.0
+USR-10314,2024-01-24,Control (A),Oyo,Desktop,Direct,18-24,Female,15.0,6,0,1,0,0.0
+USR-10315,2024-03-03,Control (A),Kaduna,Desktop,Direct,45-54,Male,95.0,3,1,1,0,0.0
+USR-10316,2024-02-27,Control (A),Anambra,Desktop,Social Media,55+,Male,21.0,5,0,1,0,0.0
+USR-10317,2024-03-05,Control (A),Borno,Mobile,Email Campaign,18-24,Female,628.0,4,3,3,0,0.0
+USR-10318,2024-01-04,Control (A),Delta,Mobile,Paid Ads,45-54,Female,306.0,8,1,0,0,0.0
+USR-10319,2024-03-04,Control (A),Rivers,Mobile,Email Campaign,25-34,Female,34.0,3,2,2,0,0.0
+USR-10320,2024-01-06,Control (A),Anambra,Mobile,Direct,18-24,Male,477.0,9,3,1,0,0.0
+USR-10321,2024-01-05,Control (A),Delta,Mobile,Paid Ads,18-24,Female,153.0,11,2,0,0,0.0
+USR-10322,2024-03-16,Control (A),Delta,Mobile,Organic Search,45-54,Female,264.0,2,2,0,0,0.0
+USR-10323,2024-01-08,Control (A),Kaduna,Desktop,Direct,45-54,Male,70.0,3,2,3,0,0.0
+USR-10324,2024-03-14,Control (A),Borno,Mobile,Email Campaign,55+,Female,128.0,6,5,0,0,0.0
+USR-10325,2024-03-24,Control (A),Oyo,Tablet,Direct,18-24,Male,22.0,7,4,3,0,0.0
+USR-10326,2024-03-27,Control (A),Kano,Desktop,Social Media,25-34,Male,61.0,6,3,2,0,0.0
+USR-10327,2024-01-12,Control (A),Enugu,Mobile,Direct,35-44,Female,30.0,7,1,2,0,0.0
+USR-10328,2024-01-01,Control (A),Enugu,Mobile,Email Campaign,35-44,Male,137.0,8,0,4,1,11186.49
+USR-10329,2024-01-28,Control (A),Abuja,Desktop,Paid Ads,35-44,Female,12.0,9,0,3,0,0.0
+USR-10330,2024-02-13,Control (A),Delta,Mobile,Email Campaign,35-44,Female,70.0,3,1,1,0,0.0
+USR-10331,2024-02-24,Control (A),Lagos,Mobile,Paid Ads,18-24,Male,53.0,3,1,0,0,0.0
+USR-10332,2024-01-11,Control (A),Rivers,Tablet,Social Media,35-44,Male,257.0,5,0,1,0,0.0
+USR-10333,2024-02-24,Control (A),Kaduna,Mobile,Social Media,18-24,Male,115.0,5,2,2,0,0.0
+USR-10334,2024-02-26,Control (A),Abuja,Desktop,Organic Search,25-34,Female,77.0,3,1,1,0,0.0
+USR-10335,2024-01-30,Control (A),Lagos,Mobile,Email Campaign,18-24,Female,320.0,7,2,1,0,0.0
+USR-10336,2024-01-18,Control (A),Enugu,Mobile,Organic Search,18-24,Male,24.0,5,0,2,0,0.0
+USR-10337,2024-03-21,Control (A),Kano,Mobile,Direct,18-24,Female,502.0,3,1,2,0,0.0
+USR-10338,2024-01-16,Control (A),Kano,Desktop,Direct,45-54,Female,12.0,2,3,0,0,0.0
+USR-10339,2024-02-01,Control (A),Borno,Desktop,Email Campaign,45-54,Male,154.0,3,0,2,0,0.0
+USR-10340,2024-02-08,Control (A),Anambra,Mobile,Direct,35-44,Female,27.0,12,0,3,0,0.0
+USR-10341,2024-01-31,Control (A),Rivers,Mobile,Direct,25-34,Female,41.0,5,1,2,0,0.0
+USR-10342,2024-02-16,Control (A),Delta,Mobile,Social Media,45-54,Female,32.0,2,1,3,0,0.0
+USR-10343,2024-01-10,Control (A),Kaduna,Mobile,Direct,45-54,Male,197.0,11,0,1,0,0.0
+USR-10344,2024-02-06,Control (A),Lagos,Mobile,Organic Search,35-44,Male,80.0,1,4,1,0,0.0
+USR-10345,2024-01-11,Control (A),Anambra,Desktop,Paid Ads,45-54,Male,90.0,9,1,0,0,0.0
+USR-10346,2024-03-24,Control (A),Oyo,Mobile,Social Media,25-34,Female,104.0,7,1,2,0,0.0
+USR-10347,2024-03-19,Control (A),Abuja,Mobile,Paid Ads,25-34,Male,112.0,2,4,0,0,0.0
+USR-10348,2024-02-14,Control (A),Borno,Mobile,Social Media,18-24,Male,248.0,3,2,0,0,0.0
+USR-10349,2024-01-16,Control (A),Anambra,Mobile,Email Campaign,25-34,Male,48.0,12,2,0,0,0.0
+USR-10350,2024-01-10,Control (A),Lagos,Mobile,Paid Ads,35-44,Female,87.0,5,2,2,0,0.0
+USR-10351,2024-01-14,Control (A),Delta,Mobile,Email Campaign,18-24,Female,427.0,10,0,0,0,0.0
+USR-10352,2024-02-01,Control (A),Borno,Mobile,Organic Search,25-34,Female,22.0,1,0,3,0,0.0
+USR-10353,2024-03-24,Control (A),Lagos,Mobile,Paid Ads,25-34,Male,178.0,1,1,3,0,0.0
+USR-10354,2024-02-17,Control (A),Enugu,Mobile,Social Media,45-54,Female,27.0,6,0,0,0,0.0
+USR-10355,2024-01-09,Control (A),Abuja,Mobile,Organic Search,25-34,Male,174.0,9,5,3,0,0.0
+USR-10356,2024-03-13,Control (A),Delta,Desktop,Email Campaign,35-44,Male,404.0,8,0,0,0,0.0
+USR-10357,2024-03-10,Control (A),Oyo,Desktop,Social Media,45-54,Male,30.0,8,5,2,0,0.0
+USR-10358,2024-01-02,Control (A),Rivers,Mobile,Paid Ads,18-24,Male,51.0,6,1,2,0,0.0
+USR-10359,2024-01-08,Control (A),Kaduna,Mobile,Paid Ads,35-44,Male,6.0,9,5,1,0,0.0
+USR-10360,2024-02-28,Control (A),Kano,Desktop,Organic Search,18-24,Female,259.0,9,1,3,0,0.0
+USR-10361,2024-02-25,Control (A),Abuja,Mobile,Direct,25-34,Female,75.0,7,0,2,0,0.0
+USR-10362,2024-02-10,Control (A),Kano,Mobile,Email Campaign,35-44,Female,21.0,7,2,2,0,0.0
+USR-10363,2024-02-27,Control (A),Delta,Mobile,Organic Search,25-34,Male,25.0,10,0,0,0,0.0
+USR-10364,2024-01-16,Control (A),Delta,Mobile,Organic Search,55+,Male,287.0,4,1,1,0,0.0
+USR-10365,2024-02-15,Control (A),Abuja,Mobile,Email Campaign,55+,Male,47.0,6,0,2,0,0.0
+USR-10366,2024-02-27,Control (A),Enugu,Mobile,Email Campaign,35-44,Female,229.0,3,0,1,0,0.0
+USR-10367,2024-01-29,Control (A),Anambra,Desktop,Social Media,18-24,Male,213.0,3,0,0,0,0.0
+USR-10368,2024-01-10,Control (A),Kano,Mobile,Paid Ads,35-44,Female,52.0,11,0,2,0,0.0
+USR-10369,2024-02-12,Control (A),Lagos,Tablet,Social Media,45-54,Female,36.0,2,4,3,0,0.0
+USR-10370,2024-03-04,Control (A),Abuja,Mobile,Paid Ads,18-24,Male,158.0,10,1,2,0,0.0
+USR-10371,2024-01-20,Control (A),Lagos,Mobile,Paid Ads,25-34,Male,112.0,3,0,1,0,0.0
+USR-10372,2024-01-08,Control (A),Lagos,Mobile,Direct,25-34,Female,30.0,8,1,2,0,0.0
+USR-10373,2024-03-10,Control (A),Abuja,Mobile,Social Media,45-54,Male,127.0,9,0,3,0,0.0
+USR-10374,2024-02-11,Control (A),Lagos,Tablet,Email Campaign,45-54,Female,3.0,8,0,2,0,0.0
+USR-10375,2024-01-08,Control (A),Enugu,Mobile,Organic Search,35-44,Female,484.0,1,3,2,0,0.0
+USR-10376,2024-03-09,Control (A),Delta,Mobile,Direct,25-34,Female,215.0,2,0,0,0,0.0
+USR-10377,2024-01-23,Control (A),Lagos,Desktop,Social Media,55+,Female,221.0,7,0,3,0,0.0
+USR-10378,2024-03-13,Control (A),Kano,Mobile,Email Campaign,35-44,Female,155.0,1,2,1,0,0.0
+USR-10379,2024-01-30,Control (A),Borno,Mobile,Social Media,45-54,Female,99.0,3,1,0,0,0.0
+USR-10380,2024-01-23,Control (A),Borno,Mobile,Direct,45-54,Male,490.0,10,0,0,0,0.0
+USR-10381,2024-03-08,Control (A),Kaduna,Mobile,Social Media,55+,Female,108.0,3,2,4,1,15231.28
+USR-10382,2024-01-21,Control (A),Kaduna,Tablet,Email Campaign,45-54,Female,754.0,6,0,0,0,0.0
+USR-10383,2024-02-15,Control (A),Enugu,Desktop,Paid Ads,35-44,Male,24.0,9,2,3,0,0.0
+USR-10384,2024-01-01,Control (A),Rivers,Mobile,Social Media,45-54,Male,367.0,12,0,0,0,0.0
+USR-10385,2024-01-29,Control (A),Borno,Mobile,Direct,18-24,Male,161.0,6,4,3,0,0.0
+USR-10386,2024-01-22,Control (A),Borno,Mobile,Paid Ads,25-34,Male,10.0,2,0,3,0,0.0
+USR-10387,2024-01-09,Control (A),Abuja,Desktop,Email Campaign,45-54,Male,292.0,4,0,4,1,9897.11
+USR-10388,2024-02-22,Control (A),Kaduna,Mobile,Organic Search,18-24,Male,139.0,8,2,3,0,0.0
+USR-10389,2024-03-28,Control (A),Delta,Desktop,Email Campaign,55+,Male,77.0,8,2,2,0,0.0
+USR-10390,2024-02-13,Control (A),Rivers,Mobile,Organic Search,18-24,Male,241.0,6,0,0,0,0.0
+USR-10391,2024-03-02,Control (A),Kano,Desktop,Social Media,18-24,Female,46.0,2,0,3,0,0.0
+USR-10392,2024-01-25,Control (A),Lagos,Mobile,Social Media,55+,Female,27.0,3,0,1,0,0.0
+USR-10393,2024-03-14,Control (A),Enugu,Desktop,Direct,35-44,Female,124.0,5,0,0,0,0.0
+USR-10394,2024-03-21,Control (A),Anambra,Desktop,Social Media,18-24,Male,443.0,7,0,3,0,0.0
+USR-10395,2024-01-15,Control (A),Borno,Mobile,Organic Search,18-24,Male,156.0,11,0,0,0,0.0
+USR-10396,2024-01-24,Control (A),Oyo,Desktop,Paid Ads,45-54,Female,2.0,5,0,1,0,0.0
+USR-10397,2024-02-04,Control (A),Kaduna,Desktop,Email Campaign,25-34,Male,35.0,5,1,0,0,0.0
+USR-10398,2024-01-30,Control (A),Borno,Mobile,Organic Search,18-24,Female,29.0,9,1,2,0,0.0
+USR-10399,2024-03-14,Control (A),Anambra,Mobile,Paid Ads,55+,Male,16.0,9,2,3,0,0.0
+USR-10400,2024-03-07,Control (A),Rivers,Mobile,Organic Search,45-54,Female,126.0,12,0,2,0,0.0
+USR-10401,2024-01-28,Control (A),Borno,Mobile,Direct,25-34,Male,12.0,8,0,3,0,0.0
+USR-10402,2024-01-19,Control (A),Rivers,Mobile,Paid Ads,18-24,Female,42.0,7,0,3,0,0.0
+USR-10403,2024-03-07,Control (A),Borno,Mobile,Organic Search,18-24,Male,41.0,7,1,3,0,0.0
+USR-10404,2024-03-13,Control (A),Delta,Desktop,Organic Search,55+,Female,7.0,7,0,0,0,0.0
+USR-10405,2024-03-09,Control (A),Borno,Mobile,Organic Search,18-24,Female,150.0,2,2,4,1,4433.72
+USR-10406,2024-02-05,Control (A),Kaduna,Desktop,Email Campaign,45-54,Female,269.0,10,1,0,0,0.0
+USR-10407,2024-03-01,Control (A),Enugu,Mobile,Direct,45-54,Male,134.0,6,2,0,0,0.0
+USR-10408,2024-03-30,Control (A),Oyo,Desktop,Organic Search,35-44,Female,92.0,5,0,3,0,0.0
+USR-10409,2024-02-04,Control (A),Abuja,Tablet,Social Media,25-34,Male,30.0,12,1,3,0,0.0
+USR-10410,2024-02-17,Control (A),Enugu,Mobile,Organic Search,25-34,Male,356.0,7,2,2,0,0.0
+USR-10411,2024-03-08,Control (A),Lagos,Mobile,Social Media,18-24,Male,84.0,9,1,2,0,0.0
+USR-10412,2024-02-16,Control (A),Borno,Mobile,Social Media,25-34,Female,186.0,4,0,0,0,0.0
+USR-10413,2024-03-03,Control (A),Rivers,Mobile,Paid Ads,55+,Male,5.0,2,2,0,0,0.0
+USR-10414,2024-03-29,Control (A),Borno,Mobile,Paid Ads,55+,Female,227.0,6,0,3,0,0.0
+USR-10415,2024-01-29,Control (A),Abuja,Mobile,Paid Ads,18-24,Male,5.0,10,2,0,0,0.0
+USR-10416,2024-03-23,Control (A),Rivers,Mobile,Email Campaign,45-54,Female,47.0,11,0,3,0,0.0
+USR-10417,2024-03-23,Control (A),Kano,Mobile,Organic Search,25-34,Male,4.0,5,2,4,1,14041.58
+USR-10418,2024-03-20,Control (A),Oyo,Mobile,Paid Ads,35-44,Male,190.0,4,1,2,0,0.0
+USR-10419,2024-02-06,Control (A),Enugu,Mobile,Organic Search,55+,Female,19.0,6,1,2,0,0.0
+USR-10420,2024-02-03,Control (A),Oyo,Desktop,Paid Ads,18-24,Male,231.0,5,1,3,0,0.0
+USR-10421,2024-01-18,Control (A),Oyo,Mobile,Direct,25-34,Female,319.0,10,1,1,0,0.0
+USR-10422,2024-03-14,Control (A),Lagos,Mobile,Email Campaign,35-44,Female,199.0,7,0,0,0,0.0
+USR-10423,2024-03-05,Control (A),Rivers,Mobile,Social Media,55+,Female,62.0,8,4,2,0,0.0
+USR-10424,2024-02-03,Control (A),Oyo,Desktop,Direct,25-34,Male,2.0,8,0,4,1,22659.68
+USR-10425,2024-02-09,Control (A),Anambra,Desktop,Social Media,35-44,Female,42.0,4,0,4,1,21272.13
+USR-10426,2024-01-07,Control (A),Enugu,Desktop,Email Campaign,35-44,Male,98.0,5,1,0,0,0.0
+USR-10427,2024-02-18,Control (A),Borno,Mobile,Direct,18-24,Female,306.0,4,1,3,0,0.0
+USR-10428,2024-02-28,Control (A),Anambra,Mobile,Organic Search,25-34,Male,54.0,4,0,3,0,0.0
+USR-10429,2024-01-08,Control (A),Kano,Mobile,Social Media,18-24,Female,161.0,11,5,1,0,0.0
+USR-10430,2024-01-12,Control (A),Lagos,Mobile,Social Media,25-34,Female,176.0,3,1,2,0,0.0
+USR-10431,2024-01-26,Control (A),Kano,Mobile,Paid Ads,45-54,Male,145.0,8,0,0,0,0.0
+USR-10432,2024-01-29,Control (A),Kaduna,Tablet,Email Campaign,55+,Male,63.0,11,0,2,0,0.0
+USR-10433,2024-02-08,Control (A),Kaduna,Mobile,Organic Search,45-54,Female,260.0,5,0,3,0,0.0
+USR-10434,2024-02-13,Control (A),Oyo,Mobile,Direct,55+,Female,365.0,7,3,3,0,0.0
+USR-10435,2024-01-17,Control (A),Delta,Mobile,Social Media,25-34,Female,405.0,7,0,0,0,0.0
+USR-10436,2024-01-05,Control (A),Rivers,Desktop,Direct,55+,Male,100.0,6,2,4,1,7865.53
+USR-10437,2024-03-24,Control (A),Enugu,Desktop,Email Campaign,55+,Female,56.0,10,5,2,0,0.0
+USR-10438,2024-01-20,Control (A),Lagos,Mobile,Organic Search,45-54,Male,181.0,2,1,1,0,0.0
+USR-10439,2024-03-18,Control (A),Rivers,Desktop,Organic Search,35-44,Male,27.0,2,2,0,0,0.0
+USR-10440,2024-03-04,Control (A),Kano,Mobile,Organic Search,55+,Female,749.0,2,0,2,0,0.0
+USR-10441,2024-01-06,Control (A),Rivers,Mobile,Email Campaign,55+,Female,34.0,6,2,0,0,0.0
+USR-10442,2024-01-15,Control (A),Anambra,Mobile,Social Media,45-54,Male,3.0,1,0,0,0,0.0
+USR-10443,2024-02-02,Control (A),Borno,Mobile,Social Media,18-24,Female,23.0,2,2,0,0,0.0
+USR-10444,2024-02-07,Control (A),Rivers,Mobile,Email Campaign,35-44,Male,58.0,2,3,3,0,0.0
+USR-10445,2024-01-02,Control (A),Kaduna,Desktop,Email Campaign,45-54,Female,190.0,2,3,3,0,0.0
+USR-10446,2024-02-04,Control (A),Kano,Mobile,Social Media,35-44,Male,42.0,8,4,4,1,20676.25
+USR-10447,2024-02-19,Control (A),Abuja,Mobile,Email Campaign,25-34,Male,165.0,7,5,0,0,0.0
+USR-10448,2024-01-21,Control (A),Delta,Desktop,Social Media,18-24,Male,35.0,12,0,3,0,0.0
+USR-10449,2024-02-15,Control (A),Abuja,Mobile,Direct,45-54,Female,98.0,11,1,2,0,0.0
+USR-10450,2024-02-26,Control (A),Borno,Mobile,Social Media,45-54,Female,132.0,2,3,4,1,26852.87
+USR-10451,2024-03-13,Control (A),Lagos,Mobile,Email Campaign,18-24,Female,33.0,11,1,2,0,0.0
+USR-10452,2024-02-01,Control (A),Rivers,Tablet,Email Campaign,55+,Female,16.0,12,1,1,0,0.0
+USR-10453,2024-01-02,Control (A),Delta,Mobile,Paid Ads,25-34,Female,51.0,9,3,2,0,0.0
+USR-10454,2024-02-12,Control (A),Kano,Mobile,Paid Ads,45-54,Female,61.0,2,2,1,0,0.0
+USR-10455,2024-02-26,Control (A),Oyo,Mobile,Social Media,55+,Female,229.0,7,3,0,0,0.0
+USR-10456,2024-02-21,Control (A),Borno,Mobile,Paid Ads,45-54,Male,150.0,8,2,0,0,0.0
+USR-10457,2024-03-06,Control (A),Enugu,Mobile,Direct,18-24,Female,196.0,10,5,2,0,0.0
+USR-10458,2024-02-12,Control (A),Anambra,Mobile,Paid Ads,35-44,Male,237.0,1,3,3,0,0.0
+USR-10459,2024-03-25,Control (A),Anambra,Desktop,Direct,45-54,Female,6.0,6,2,0,0,0.0
+USR-10460,2024-01-06,Control (A),Rivers,Mobile,Email Campaign,35-44,Female,163.0,6,2,4,1,40260.72
+USR-10461,2024-02-20,Control (A),Kano,Mobile,Paid Ads,18-24,Male,73.0,4,0,3,0,0.0
+USR-10462,2024-03-22,Control (A),Rivers,Mobile,Social Media,35-44,Male,20.0,7,0,4,1,17683.49
+USR-10463,2024-03-08,Control (A),Borno,Mobile,Paid Ads,45-54,Female,234.0,9,0,1,0,0.0
+USR-10464,2024-03-29,Control (A),Lagos,Mobile,Paid Ads,55+,Female,210.0,9,2,3,0,0.0
+USR-10465,2024-02-19,Control (A),Borno,Mobile,Social Media,18-24,Male,51.0,10,1,1,0,0.0
+USR-10466,2024-01-18,Control (A),Enugu,Tablet,Social Media,35-44,Male,289.0,6,5,1,0,0.0
+USR-10467,2024-03-11,Control (A),Kano,Mobile,Direct,35-44,Female,57.0,9,3,2,0,0.0
+USR-10468,2024-03-24,Control (A),Rivers,Mobile,Direct,35-44,Female,81.0,11,0,4,1,17867.32
+USR-10469,2024-03-26,Control (A),Kano,Mobile,Email Campaign,18-24,Female,37.0,9,1,2,0,0.0
+USR-10470,2024-01-04,Control (A),Enugu,Mobile,Direct,35-44,Female,371.0,7,3,1,0,0.0
+USR-10471,2024-01-19,Control (A),Enugu,Mobile,Organic Search,25-34,Male,296.0,3,5,2,0,0.0
+USR-10472,2024-03-19,Control (A),Lagos,Desktop,Email Campaign,25-34,Female,212.0,1,0,1,0,0.0
+USR-10473,2024-02-18,Control (A),Anambra,Desktop,Direct,45-54,Male,52.0,12,0,2,0,0.0
+USR-10474,2024-02-26,Control (A),Enugu,Mobile,Email Campaign,55+,Male,45.0,12,0,2,0,0.0
+USR-10475,2024-01-25,Control (A),Rivers,Desktop,Email Campaign,55+,Female,519.0,10,0,4,1,23775.71
+USR-10476,2024-02-24,Control (A),Oyo,Mobile,Organic Search,25-34,Female,220.0,12,1,1,0,0.0
+USR-10477,2024-01-20,Control (A),Oyo,Mobile,Social Media,25-34,Female,36.0,5,0,1,0,0.0
+USR-10478,2024-03-25,Control (A),Lagos,Mobile,Email Campaign,55+,Male,445.0,11,1,4,1,9311.02
+USR-10479,2024-01-24,Control (A),Oyo,Mobile,Direct,55+,Male,465.0,12,0,0,0,0.0
+USR-10480,2024-01-28,Control (A),Anambra,Mobile,Direct,25-34,Male,520.0,9,1,1,0,0.0
+USR-10481,2024-03-24,Control (A),Kaduna,Mobile,Email Campaign,25-34,Female,357.0,10,1,3,0,0.0
+USR-10482,2024-01-06,Control (A),Lagos,Mobile,Email Campaign,45-54,Male,69.0,11,1,2,0,0.0
+USR-10483,2024-02-17,Control (A),Kaduna,Mobile,Organic Search,45-54,Male,7.0,12,0,3,0,0.0
+USR-10484,2024-01-13,Control (A),Anambra,Desktop,Paid Ads,45-54,Male,47.0,11,0,1,0,0.0
+USR-10485,2024-01-28,Control (A),Kano,Tablet,Direct,55+,Male,14.0,2,0,2,0,0.0
+USR-10486,2024-01-10,Control (A),Enugu,Desktop,Social Media,55+,Female,75.0,12,2,2,0,0.0
+USR-10487,2024-01-10,Control (A),Kano,Mobile,Email Campaign,18-24,Male,12.0,1,0,0,0,0.0
+USR-10488,2024-02-19,Control (A),Borno,Desktop,Email Campaign,45-54,Male,140.0,11,1,1,0,0.0
+USR-10489,2024-02-15,Control (A),Abuja,Mobile,Direct,18-24,Female,69.0,10,0,3,0,0.0
+USR-10490,2024-01-04,Control (A),Anambra,Mobile,Email Campaign,55+,Male,391.0,8,0,3,0,0.0
+USR-10491,2024-03-22,Control (A),Delta,Mobile,Social Media,25-34,Female,48.0,9,0,4,1,27451.8
+USR-10492,2024-01-06,Control (A),Kano,Mobile,Email Campaign,18-24,Female,367.0,9,0,4,1,19199.41
+USR-10493,2024-02-14,Control (A),Lagos,Mobile,Paid Ads,55+,Female,504.0,2,0,2,0,0.0
+USR-10494,2024-01-15,Control (A),Rivers,Mobile,Direct,25-34,Male,1113.0,4,1,0,0,0.0
+USR-10495,2024-02-07,Control (A),Kano,Mobile,Direct,18-24,Female,262.0,9,1,1,0,0.0
+USR-10496,2024-01-31,Control (A),Abuja,Mobile,Social Media,55+,Female,118.0,6,0,2,0,0.0
+USR-10497,2024-03-29,Control (A),Abuja,Mobile,Organic Search,25-34,Male,372.0,8,0,2,0,0.0
+USR-10498,2024-01-29,Control (A),Borno,Mobile,Direct,35-44,Female,263.0,7,0,1,0,0.0
+USR-10499,2024-02-15,Control (A),Enugu,Mobile,Email Campaign,25-34,Female,98.0,6,3,1,0,0.0
+USR-10500,2024-01-18,Control (A),Oyo,Mobile,Organic Search,25-34,Female,49.0,2,3,4,1,27556.58
+USR-10501,2024-03-15,Control (A),Anambra,Mobile,Organic Search,18-24,Female,79.0,9,1,3,0,0.0
+USR-10502,2024-03-24,Control (A),Enugu,Desktop,Social Media,18-24,Female,63.0,9,3,1,0,0.0
+USR-10503,2024-03-05,Control (A),Kano,Mobile,Social Media,55+,Female,8.0,5,0,4,1,18205.18
+USR-10504,2024-03-19,Control (A),Anambra,Mobile,Email Campaign,55+,Male,87.0,4,3,3,0,0.0
+USR-10505,2024-01-19,Control (A),Kano,Desktop,Social Media,45-54,Male,44.0,10,4,2,0,0.0
+USR-10506,2024-02-17,Control (A),Delta,Desktop,Organic Search,25-34,Female,278.0,4,0,4,1,20490.83
+USR-10507,2024-01-06,Control (A),Rivers,Mobile,Social Media,55+,Female,97.0,6,0,3,0,0.0
+USR-10508,2024-02-03,Control (A),Lagos,Tablet,Email Campaign,18-24,Female,521.0,9,1,0,0,0.0
+USR-10509,2024-01-10,Control (A),Borno,Mobile,Social Media,45-54,Female,171.0,6,1,3,0,0.0
+USR-10510,2024-03-18,Control (A),Anambra,Mobile,Social Media,55+,Male,851.0,6,1,1,0,0.0
+USR-10511,2024-01-20,Control (A),Lagos,Mobile,Social Media,45-54,Male,515.0,2,1,0,0,0.0
+USR-10512,2024-03-02,Control (A),Kano,Mobile,Direct,18-24,Female,168.0,7,3,2,0,0.0
+USR-10513,2024-03-14,Control (A),Delta,Mobile,Direct,25-34,Female,47.0,7,0,0,0,0.0
+USR-10514,2024-01-24,Control (A),Borno,Mobile,Direct,18-24,Female,45.0,3,0,0,0,0.0
+USR-10515,2024-01-11,Control (A),Anambra,Tablet,Direct,55+,Female,272.0,12,2,3,0,0.0
+USR-10516,2024-01-24,Control (A),Rivers,Mobile,Paid Ads,45-54,Male,11.0,7,1,2,0,0.0
+USR-10517,2024-01-09,Control (A),Borno,Mobile,Email Campaign,25-34,Female,387.0,6,4,2,0,0.0
+USR-10518,2024-02-23,Control (A),Rivers,Mobile,Social Media,18-24,Male,950.0,9,3,1,0,0.0
+USR-10519,2024-03-05,Control (A),Kano,Mobile,Social Media,45-54,Female,91.0,10,0,2,0,0.0
+USR-10520,2024-03-24,Control (A),Abuja,Mobile,Social Media,55+,Female,214.0,1,3,2,0,0.0
+USR-10521,2024-02-18,Control (A),Enugu,Mobile,Email Campaign,18-24,Female,305.0,7,0,3,0,0.0
+USR-10522,2024-01-11,Control (A),Kaduna,Mobile,Direct,18-24,Male,46.0,5,1,0,0,0.0
+USR-10523,2024-03-14,Control (A),Oyo,Mobile,Direct,45-54,Male,162.0,1,2,2,0,0.0
+USR-10524,2024-01-14,Control (A),Anambra,Mobile,Organic Search,45-54,Female,17.0,12,3,1,0,0.0
+USR-10525,2024-02-05,Control (A),Kano,Mobile,Direct,35-44,Male,56.0,9,1,1,0,0.0
+USR-10526,2024-03-02,Control (A),Enugu,Desktop,Paid Ads,55+,Female,395.0,8,0,2,0,0.0
+USR-10527,2024-03-25,Control (A),Oyo,Tablet,Direct,35-44,Female,357.0,7,2,3,0,0.0
+USR-10528,2024-03-11,Control (A),Abuja,Desktop,Paid Ads,25-34,Male,192.0,9,1,1,0,0.0
+USR-10529,2024-01-19,Control (A),Borno,Desktop,Organic Search,25-34,Male,16.0,11,0,0,0,0.0
+USR-10530,2024-02-19,Control (A),Delta,Desktop,Paid Ads,18-24,Male,84.0,4,0,2,0,0.0
+USR-10531,2024-01-23,Control (A),Enugu,Mobile,Direct,35-44,Female,231.0,10,0,2,0,0.0
+USR-10532,2024-03-30,Control (A),Delta,Mobile,Social Media,55+,Male,15.0,1,2,1,0,0.0
+USR-10533,2024-01-12,Control (A),Rivers,Mobile,Organic Search,35-44,Male,207.0,1,5,4,1,18360.41
+USR-10534,2024-01-09,Control (A),Oyo,Desktop,Email Campaign,45-54,Male,118.0,4,1,2,0,0.0
+USR-10535,2024-02-28,Control (A),Abuja,Mobile,Direct,55+,Male,313.0,5,0,3,0,0.0
+USR-10536,2024-02-13,Control (A),Enugu,Mobile,Email Campaign,25-34,Male,204.0,2,1,1,0,0.0
+USR-10537,2024-02-18,Control (A),Abuja,Desktop,Email Campaign,55+,Female,56.0,10,0,1,0,0.0
+USR-10538,2024-01-04,Control (A),Borno,Mobile,Social Media,35-44,Female,287.0,8,2,3,0,0.0
+USR-10539,2024-02-10,Control (A),Delta,Mobile,Organic Search,45-54,Female,342.0,4,2,0,0,0.0
+USR-10540,2024-03-27,Control (A),Enugu,Tablet,Direct,55+,Male,222.0,5,0,0,0,0.0
+USR-10541,2024-03-28,Control (A),Kaduna,Mobile,Social Media,45-54,Male,215.0,4,3,0,0,0.0
+USR-10542,2024-02-01,Control (A),Rivers,Mobile,Social Media,25-34,Female,174.0,5,0,0,0,0.0
+USR-10543,2024-01-01,Control (A),Borno,Mobile,Organic Search,18-24,Female,31.0,11,4,1,0,0.0
+USR-10544,2024-03-14,Control (A),Anambra,Tablet,Paid Ads,35-44,Female,370.0,8,3,4,1,28601.34
+USR-10545,2024-02-24,Control (A),Oyo,Mobile,Direct,35-44,Male,315.0,10,0,1,0,0.0
+USR-10546,2024-01-16,Control (A),Delta,Desktop,Organic Search,55+,Male,73.0,11,2,1,0,0.0
+USR-10547,2024-03-19,Control (A),Anambra,Mobile,Organic Search,18-24,Female,32.0,7,1,1,0,0.0
+USR-10548,2024-02-24,Control (A),Oyo,Mobile,Email Campaign,25-34,Male,321.0,10,0,0,0,0.0
+USR-10549,2024-03-14,Control (A),Rivers,Mobile,Email Campaign,35-44,Female,1.0,5,1,2,0,0.0
+USR-10550,2024-01-20,Control (A),Rivers,Desktop,Email Campaign,25-34,Female,173.0,7,0,3,0,0.0
+USR-10551,2024-03-03,Control (A),Delta,Desktop,Social Media,45-54,Female,180.0,11,1,2,0,0.0
+USR-10552,2024-02-02,Control (A),Oyo,Mobile,Direct,18-24,Male,181.0,12,0,0,0,0.0
+USR-10553,2024-03-12,Control (A),Delta,Desktop,Organic Search,45-54,Female,272.0,5,0,4,1,20619.76
+USR-10554,2024-03-18,Control (A),Anambra,Desktop,Email Campaign,35-44,Male,593.0,2,0,2,0,0.0
+USR-10555,2024-03-03,Control (A),Rivers,Mobile,Direct,25-34,Female,180.0,5,0,2,0,0.0
+USR-10556,2024-03-22,Control (A),Delta,Desktop,Paid Ads,55+,Male,19.0,11,4,3,0,0.0
+USR-10557,2024-02-13,Control (A),Kaduna,Mobile,Direct,55+,Male,210.0,2,0,4,1,31908.35
+USR-10558,2024-02-16,Control (A),Rivers,Mobile,Email Campaign,35-44,Female,64.0,7,0,1,0,0.0
+USR-10559,2024-02-02,Control (A),Borno,Mobile,Paid Ads,45-54,Male,13.0,1,0,0,0,0.0
+USR-10560,2024-02-20,Control (A),Abuja,Mobile,Paid Ads,18-24,Male,76.0,8,1,0,0,0.0
+USR-10561,2024-02-19,Control (A),Anambra,Desktop,Organic Search,18-24,Male,8.0,3,0,3,0,0.0
+USR-10562,2024-01-05,Control (A),Oyo,Mobile,Email Campaign,45-54,Female,653.0,3,1,0,0,0.0
+USR-10563,2024-01-18,Control (A),Kaduna,Desktop,Email Campaign,45-54,Male,249.0,9,4,1,0,0.0
+USR-10564,2024-02-25,Control (A),Anambra,Mobile,Direct,45-54,Female,256.0,11,3,4,1,31806.95
+USR-10565,2024-02-26,Control (A),Anambra,Mobile,Direct,35-44,Female,207.0,8,1,3,0,0.0
+USR-10566,2024-01-18,Control (A),Oyo,Mobile,Email Campaign,25-34,Male,58.0,1,1,2,0,0.0
+USR-10567,2024-01-02,Control (A),Kaduna,Mobile,Direct,18-24,Female,100.0,8,4,1,0,0.0
+USR-10568,2024-03-12,Control (A),Enugu,Desktop,Direct,25-34,Female,32.0,9,0,1,0,0.0
+USR-10569,2024-01-31,Control (A),Enugu,Mobile,Social Media,45-54,Female,213.0,4,0,1,0,0.0
+USR-10570,2024-01-25,Control (A),Anambra,Desktop,Direct,35-44,Male,15.0,12,1,0,0,0.0
+USR-10571,2024-03-03,Control (A),Abuja,Mobile,Email Campaign,18-24,Female,191.0,10,1,2,0,0.0
+USR-10572,2024-02-04,Control (A),Rivers,Mobile,Social Media,18-24,Female,542.0,1,0,0,0,0.0
+USR-10573,2024-02-09,Control (A),Kano,Desktop,Organic Search,25-34,Male,102.0,1,1,1,0,0.0
+USR-10574,2024-01-10,Control (A),Delta,Tablet,Paid Ads,18-24,Male,98.0,3,0,2,0,0.0
+USR-10575,2024-02-01,Control (A),Anambra,Mobile,Social Media,35-44,Female,91.0,1,0,2,0,0.0
+USR-10576,2024-01-13,Control (A),Enugu,Desktop,Paid Ads,25-34,Female,744.0,1,0,2,0,0.0
+USR-10577,2024-01-06,Control (A),Anambra,Mobile,Social Media,45-54,Male,404.0,5,4,0,0,0.0
+USR-10578,2024-01-07,Control (A),Anambra,Mobile,Email Campaign,45-54,Female,43.0,4,0,4,1,17941.12
+USR-10579,2024-02-20,Control (A),Rivers,Tablet,Social Media,45-54,Male,190.0,3,2,2,0,0.0
+USR-10580,2024-01-12,Control (A),Rivers,Mobile,Organic Search,55+,Female,360.0,8,2,0,0,0.0
+USR-10581,2024-01-20,Control (A),Rivers,Mobile,Organic Search,55+,Male,621.0,11,0,1,0,0.0
+USR-10582,2024-02-26,Control (A),Anambra,Desktop,Social Media,45-54,Male,365.0,9,2,2,0,0.0
+USR-10583,2024-02-26,Control (A),Rivers,Mobile,Paid Ads,35-44,Female,265.0,5,3,1,0,0.0
+USR-10584,2024-02-05,Control (A),Anambra,Mobile,Paid Ads,25-34,Female,258.0,9,0,2,0,0.0
+USR-10585,2024-02-03,Control (A),Borno,Desktop,Direct,25-34,Male,25.0,3,1,4,1,20170.43
+USR-10586,2024-02-16,Control (A),Anambra,Mobile,Organic Search,55+,Male,287.0,3,3,2,0,0.0
+USR-10587,2024-03-11,Control (A),Borno,Mobile,Organic Search,55+,Female,22.0,4,1,1,0,0.0
+USR-10588,2024-01-06,Control (A),Kano,Mobile,Email Campaign,45-54,Female,208.0,2,0,2,0,0.0
+USR-10589,2024-02-19,Control (A),Kano,Mobile,Organic Search,25-34,Male,40.0,4,0,2,0,0.0
+USR-10590,2024-01-27,Control (A),Delta,Mobile,Direct,35-44,Male,12.0,4,1,0,0,0.0
+USR-10591,2024-02-23,Control (A),Delta,Desktop,Organic Search,45-54,Female,56.0,1,0,2,0,0.0
+USR-10592,2024-01-10,Control (A),Kaduna,Desktop,Organic Search,55+,Male,67.0,1,2,3,0,0.0
+USR-10593,2024-01-25,Control (A),Rivers,Tablet,Organic Search,18-24,Female,2.0,9,0,4,1,24526.53
+USR-10594,2024-03-22,Control (A),Anambra,Mobile,Direct,25-34,Female,90.0,9,1,0,0,0.0
+USR-10595,2024-03-05,Control (A),Borno,Mobile,Paid Ads,45-54,Female,165.0,3,2,1,0,0.0
+USR-10596,2024-02-11,Control (A),Kaduna,Mobile,Direct,55+,Male,214.0,6,4,2,0,0.0
+USR-10597,2024-02-18,Control (A),Kaduna,Mobile,Paid Ads,35-44,Female,272.0,10,1,4,1,10280.7
+USR-10598,2024-01-05,Control (A),Anambra,Desktop,Email Campaign,35-44,Female,50.0,8,4,0,0,0.0
+USR-10599,2024-01-28,Control (A),Oyo,Mobile,Direct,25-34,Female,28.0,5,0,3,0,0.0
+USR-10600,2024-01-05,Control (A),Kaduna,Mobile,Email Campaign,55+,Female,173.0,10,4,0,0,0.0
+USR-10601,2024-02-02,Control (A),Delta,Mobile,Social Media,35-44,Male,148.0,10,0,4,1,18094.45
+USR-10602,2024-03-02,Control (A),Oyo,Mobile,Paid Ads,55+,Female,71.0,12,0,1,0,0.0
+USR-10603,2024-02-18,Control (A),Kano,Mobile,Direct,18-24,Female,17.0,5,0,3,0,0.0
+USR-10604,2024-01-16,Control (A),Abuja,Desktop,Email Campaign,35-44,Female,6.0,7,1,4,1,9986.23
+USR-10605,2024-01-06,Control (A),Rivers,Desktop,Direct,18-24,Female,151.0,11,0,1,0,0.0
+USR-10606,2024-02-20,Control (A),Kaduna,Mobile,Social Media,35-44,Female,290.0,4,0,2,0,0.0
+USR-10607,2024-02-20,Control (A),Delta,Desktop,Direct,55+,Male,33.0,7,0,4,1,16110.65
+USR-10608,2024-02-21,Control (A),Kano,Mobile,Organic Search,45-54,Female,182.0,1,1,0,0,0.0
+USR-10609,2024-01-26,Control (A),Anambra,Mobile,Social Media,25-34,Female,6.0,4,1,2,0,0.0
+USR-10610,2024-03-14,Control (A),Anambra,Mobile,Direct,25-34,Male,10.0,5,2,1,0,0.0
+USR-10611,2024-01-04,Control (A),Abuja,Mobile,Paid Ads,45-54,Male,222.0,4,0,2,0,0.0
+USR-10612,2024-01-30,Control (A),Oyo,Mobile,Email Campaign,55+,Female,225.0,8,1,1,0,0.0
+USR-10613,2024-01-19,Control (A),Rivers,Desktop,Social Media,18-24,Male,75.0,1,0,2,0,0.0
+USR-10614,2024-01-28,Control (A),Oyo,Mobile,Organic Search,35-44,Male,15.0,1,0,2,0,0.0
+USR-10615,2024-03-26,Control (A),Rivers,Mobile,Email Campaign,55+,Female,143.0,12,5,2,0,0.0
+USR-10616,2024-03-20,Control (A),Lagos,Mobile,Direct,18-24,Male,108.0,1,0,2,0,0.0
+USR-10617,2024-02-16,Control (A),Oyo,Mobile,Organic Search,18-24,Male,135.0,5,2,3,0,0.0
+USR-10618,2024-01-13,Control (A),Abuja,Mobile,Paid Ads,25-34,Female,15.0,9,5,4,1,12962.95
+USR-10619,2024-01-03,Control (A),Kaduna,Mobile,Direct,55+,Male,370.0,4,1,1,0,0.0
+USR-10620,2024-03-28,Control (A),Lagos,Mobile,Direct,35-44,Male,670.0,7,2,0,0,0.0
+USR-10621,2024-02-02,Control (A),Kaduna,Mobile,Email Campaign,25-34,Female,36.0,9,0,0,0,0.0
+USR-10622,2024-03-25,Control (A),Enugu,Desktop,Organic Search,55+,Female,194.0,4,0,3,0,0.0
+USR-10623,2024-02-23,Control (A),Kano,Mobile,Paid Ads,55+,Female,146.0,10,3,2,0,0.0
+USR-10624,2024-03-24,Control (A),Rivers,Mobile,Paid Ads,35-44,Female,47.0,6,1,0,0,0.0
+USR-10625,2024-02-25,Control (A),Kano,Mobile,Social Media,25-34,Male,663.0,12,3,3,0,0.0
+USR-10626,2024-01-24,Control (A),Kano,Mobile,Direct,25-34,Male,40.0,9,1,2,0,0.0
+USR-10627,2024-02-08,Control (A),Kaduna,Desktop,Social Media,18-24,Female,13.0,7,5,4,1,14386.97
+USR-10628,2024-03-19,Control (A),Delta,Desktop,Email Campaign,25-34,Female,54.0,2,0,0,0,0.0
+USR-10629,2024-01-11,Control (A),Borno,Mobile,Direct,55+,Male,365.0,4,0,0,0,0.0
+USR-10630,2024-03-01,Control (A),Delta,Mobile,Direct,45-54,Female,244.0,6,0,1,0,0.0
+USR-10631,2024-01-29,Control (A),Kano,Mobile,Social Media,18-24,Male,76.0,1,4,3,0,0.0
+USR-10632,2024-03-03,Control (A),Rivers,Desktop,Organic Search,25-34,Female,791.0,8,3,4,1,20407.84
+USR-10633,2024-02-10,Control (A),Kaduna,Desktop,Social Media,45-54,Male,104.0,1,1,3,0,0.0
+USR-10634,2024-03-07,Control (A),Enugu,Mobile,Direct,55+,Female,120.0,11,3,2,0,0.0
+USR-10635,2024-02-19,Control (A),Abuja,Mobile,Organic Search,25-34,Female,416.0,7,5,0,0,0.0
+USR-10636,2024-02-06,Control (A),Anambra,Desktop,Organic Search,25-34,Male,58.0,7,3,2,0,0.0
+USR-10637,2024-03-23,Control (A),Delta,Mobile,Email Campaign,55+,Female,438.0,12,1,0,0,0.0
+USR-10638,2024-01-18,Control (A),Delta,Mobile,Direct,18-24,Male,176.0,10,4,2,0,0.0
+USR-10639,2024-02-28,Control (A),Enugu,Mobile,Paid Ads,18-24,Male,238.0,10,3,3,0,0.0
+USR-10640,2024-03-08,Control (A),Abuja,Mobile,Social Media,18-24,Male,226.0,12,1,1,0,0.0
+USR-10641,2024-01-22,Control (A),Enugu,Desktop,Direct,55+,Female,36.0,7,1,0,0,0.0
+USR-10642,2024-02-09,Control (A),Kaduna,Mobile,Social Media,25-34,Female,640.0,3,2,0,0,0.0
+USR-10643,2024-01-01,Control (A),Oyo,Desktop,Paid Ads,35-44,Female,347.0,2,3,3,0,0.0
+USR-10644,2024-03-04,Control (A),Borno,Desktop,Organic Search,45-54,Female,51.0,8,1,0,0,0.0
+USR-10645,2024-03-11,Control (A),Rivers,Mobile,Paid Ads,45-54,Male,106.0,2,1,0,0,0.0
+USR-10646,2024-01-19,Control (A),Oyo,Mobile,Direct,25-34,Male,80.0,3,0,1,0,0.0
+USR-10647,2024-01-23,Control (A),Lagos,Mobile,Direct,35-44,Male,32.0,2,0,1,0,0.0
+USR-10648,2024-03-15,Control (A),Kano,Mobile,Direct,55+,Female,628.0,9,0,1,0,0.0
+USR-10649,2024-03-11,Control (A),Kaduna,Desktop,Organic Search,35-44,Male,192.0,7,3,2,0,0.0
+USR-10650,2024-01-27,Control (A),Abuja,Mobile,Social Media,18-24,Female,267.0,5,0,1,0,0.0
+USR-10651,2024-03-29,Control (A),Rivers,Mobile,Organic Search,55+,Female,630.0,11,1,0,0,0.0
+USR-10652,2024-03-14,Control (A),Borno,Desktop,Email Campaign,45-54,Female,48.0,6,0,4,1,27400.34
+USR-10653,2024-01-24,Control (A),Borno,Mobile,Social Media,55+,Female,33.0,9,2,1,0,0.0
+USR-10654,2024-01-27,Control (A),Borno,Mobile,Email Campaign,25-34,Male,74.0,1,1,2,0,0.0
+USR-10655,2024-03-22,Control (A),Borno,Tablet,Paid Ads,18-24,Male,101.0,9,3,0,0,0.0
+USR-10656,2024-01-15,Control (A),Rivers,Desktop,Email Campaign,18-24,Male,173.0,9,1,2,0,0.0
+USR-10657,2024-03-27,Control (A),Kaduna,Mobile,Direct,55+,Female,33.0,3,0,3,0,0.0
+USR-10658,2024-02-12,Control (A),Delta,Desktop,Organic Search,25-34,Female,7.0,11,1,3,0,0.0
+USR-10659,2024-03-12,Control (A),Delta,Desktop,Paid Ads,18-24,Female,196.0,5,1,2,0,0.0
+USR-10660,2024-01-04,Control (A),Anambra,Mobile,Direct,35-44,Female,335.0,6,0,0,0,0.0
+USR-10661,2024-02-09,Control (A),Kaduna,Tablet,Direct,25-34,Female,158.0,7,0,0,0,0.0
+USR-10662,2024-02-08,Control (A),Kaduna,Desktop,Email Campaign,45-54,Male,41.0,4,0,4,1,17891.39
+USR-10663,2024-02-26,Control (A),Rivers,Mobile,Social Media,18-24,Male,136.0,1,2,3,0,0.0
+USR-10664,2024-03-08,Control (A),Anambra,Mobile,Paid Ads,55+,Male,7.0,6,4,2,0,0.0
+USR-10665,2024-01-05,Control (A),Oyo,Desktop,Social Media,18-24,Female,108.0,9,2,0,0,0.0
+USR-10666,2024-01-12,Control (A),Delta,Mobile,Direct,18-24,Male,68.0,1,2,2,0,0.0
+USR-10667,2024-02-09,Control (A),Kaduna,Mobile,Organic Search,18-24,Female,8.0,11,2,0,0,0.0
+USR-10668,2024-02-04,Control (A),Rivers,Mobile,Social Media,35-44,Male,777.0,6,2,2,0,0.0
+USR-10669,2024-02-14,Control (A),Kano,Mobile,Organic Search,18-24,Female,1.0,9,1,0,0,0.0
+USR-10670,2024-02-13,Control (A),Anambra,Mobile,Social Media,35-44,Female,183.0,3,0,2,0,0.0
+USR-10671,2024-01-12,Control (A),Anambra,Mobile,Social Media,18-24,Female,109.0,11,0,1,0,0.0
+USR-10672,2024-02-09,Control (A),Enugu,Mobile,Direct,55+,Female,121.0,12,2,2,0,0.0
+USR-10673,2024-01-12,Control (A),Kaduna,Desktop,Direct,18-24,Female,27.0,8,1,4,1,18183.61
+USR-10674,2024-02-03,Control (A),Delta,Mobile,Email Campaign,45-54,Female,66.0,4,0,3,0,0.0
+USR-10675,2024-03-02,Control (A),Kaduna,Mobile,Email Campaign,35-44,Male,41.0,1,0,0,0,0.0
+USR-10676,2024-02-21,Control (A),Delta,Desktop,Email Campaign,35-44,Female,631.0,3,1,4,1,13197.96
+USR-10677,2024-02-01,Control (A),Abuja,Mobile,Organic Search,35-44,Female,365.0,7,1,0,0,0.0
+USR-10678,2024-02-25,Control (A),Anambra,Mobile,Paid Ads,45-54,Male,212.0,4,3,2,0,0.0
+USR-10679,2024-03-14,Control (A),Borno,Desktop,Direct,25-34,Male,521.0,11,0,3,0,0.0
+USR-10680,2024-02-21,Control (A),Delta,Mobile,Direct,45-54,Male,124.0,2,3,0,0,0.0
+USR-10681,2024-01-18,Control (A),Abuja,Mobile,Direct,45-54,Male,366.0,11,2,0,0,0.0
+USR-10682,2024-03-14,Control (A),Borno,Desktop,Organic Search,25-34,Female,6.0,8,1,1,0,0.0
+USR-10683,2024-02-25,Control (A),Delta,Mobile,Email Campaign,35-44,Female,211.0,11,0,3,0,0.0
+USR-10684,2024-02-07,Control (A),Kaduna,Tablet,Direct,18-24,Female,44.0,9,1,0,0,0.0
+USR-10685,2024-02-06,Control (A),Lagos,Mobile,Direct,18-24,Male,90.0,9,3,1,0,0.0
+USR-10686,2024-03-10,Control (A),Lagos,Mobile,Direct,45-54,Female,20.0,12,0,1,0,0.0
+USR-10687,2024-02-16,Control (A),Rivers,Mobile,Paid Ads,25-34,Male,1340.0,7,3,4,1,34769.27
+USR-10688,2024-03-03,Control (A),Enugu,Mobile,Social Media,25-34,Male,680.0,11,0,2,0,0.0
+USR-10689,2024-03-30,Control (A),Enugu,Tablet,Social Media,18-24,Male,368.0,7,3,3,0,0.0
+USR-10690,2024-02-15,Control (A),Borno,Desktop,Direct,25-34,Male,151.0,7,1,1,0,0.0
+USR-10691,2024-02-22,Control (A),Rivers,Mobile,Direct,18-24,Female,379.0,12,0,1,0,0.0
+USR-10692,2024-03-29,Control (A),Anambra,Mobile,Organic Search,18-24,Female,71.0,12,0,2,0,0.0
+USR-10693,2024-02-01,Control (A),Abuja,Mobile,Direct,35-44,Male,297.0,2,1,2,0,0.0
+USR-10694,2024-03-09,Control (A),Delta,Mobile,Organic Search,55+,Female,288.0,5,1,3,0,0.0
+USR-10695,2024-02-07,Control (A),Lagos,Mobile,Direct,45-54,Female,307.0,6,1,3,0,0.0
+USR-10696,2024-03-21,Control (A),Oyo,Mobile,Direct,35-44,Female,142.0,10,0,4,1,9181.66
+USR-10697,2024-02-06,Control (A),Delta,Mobile,Direct,18-24,Female,91.0,5,3,2,0,0.0
+USR-10698,2024-02-05,Control (A),Delta,Mobile,Direct,18-24,Female,89.0,5,0,2,0,0.0
+USR-10699,2024-02-17,Control (A),Oyo,Mobile,Organic Search,55+,Male,49.0,10,2,2,0,0.0
+USR-10700,2024-02-13,Control (A),Kano,Mobile,Social Media,45-54,Male,46.0,9,3,4,1,6259.57
+USR-10701,2024-02-26,Control (A),Abuja,Tablet,Direct,25-34,Female,166.0,7,2,0,0,0.0
+USR-10702,2024-03-01,Control (A),Kano,Mobile,Email Campaign,18-24,Female,174.0,2,0,1,0,0.0
+USR-10703,2024-03-08,Control (A),Oyo,Mobile,Direct,25-34,Male,86.0,12,0,0,0,0.0
+USR-10704,2024-03-09,Control (A),Enugu,Mobile,Paid Ads,45-54,Female,132.0,9,2,0,0,0.0
+USR-10705,2024-01-13,Control (A),Kaduna,Tablet,Paid Ads,55+,Female,5.0,5,0,0,0,0.0
+USR-10706,2024-01-25,Control (A),Oyo,Mobile,Paid Ads,45-54,Female,86.0,12,0,2,0,0.0
+USR-10707,2024-02-22,Control (A),Anambra,Mobile,Social Media,35-44,Female,156.0,11,0,0,0,0.0
+USR-10708,2024-03-20,Control (A),Abuja,Mobile,Paid Ads,35-44,Male,169.0,5,0,0,0,0.0
+USR-10709,2024-01-12,Control (A),Abuja,Mobile,Direct,25-34,Female,302.0,11,0,3,0,0.0
+USR-10710,2024-02-07,Control (A),Borno,Mobile,Direct,25-34,Female,560.0,12,0,4,1,24950.89
+USR-10711,2024-03-26,Control (A),Delta,Mobile,Organic Search,45-54,Female,50.0,5,2,2,0,0.0
+USR-10712,2024-02-03,Control (A),Kaduna,Mobile,Organic Search,35-44,Female,11.0,7,0,3,0,0.0
+USR-10713,2024-01-23,Control (A),Oyo,Mobile,Organic Search,45-54,Female,78.0,4,1,4,1,20890.13
+USR-10714,2024-02-03,Control (A),Delta,Mobile,Direct,45-54,Male,120.0,11,0,1,0,0.0
+USR-10715,2024-03-24,Control (A),Abuja,Mobile,Organic Search,55+,Female,60.0,8,0,1,0,0.0
+USR-10716,2024-03-06,Control (A),Lagos,Desktop,Paid Ads,35-44,Male,292.0,6,4,2,0,0.0
+USR-10717,2024-03-02,Control (A),Delta,Mobile,Paid Ads,18-24,Female,67.0,1,0,2,0,0.0
+USR-10718,2024-03-23,Control (A),Abuja,Mobile,Email Campaign,35-44,Female,227.0,7,0,3,0,0.0
+USR-10719,2024-01-06,Control (A),Abuja,Mobile,Email Campaign,18-24,Female,96.0,5,1,0,0,0.0
+USR-10720,2024-03-21,Control (A),Enugu,Mobile,Email Campaign,45-54,Female,36.0,11,2,1,0,0.0
+USR-10721,2024-02-19,Control (A),Delta,Desktop,Social Media,18-24,Male,36.0,12,5,0,0,0.0
+USR-10722,2024-01-03,Control (A),Abuja,Desktop,Email Campaign,45-54,Female,222.0,8,5,4,1,4959.55
+USR-10723,2024-02-28,Control (A),Lagos,Mobile,Email Campaign,18-24,Male,593.0,4,3,2,0,0.0
+USR-10724,2024-01-03,Control (A),Anambra,Mobile,Direct,25-34,Female,295.0,1,2,1,0,0.0
+USR-10725,2024-01-07,Control (A),Delta,Desktop,Direct,18-24,Male,8.0,11,0,0,0,0.0
+USR-10726,2024-01-15,Control (A),Oyo,Desktop,Organic Search,45-54,Female,544.0,10,0,3,0,0.0
+USR-10727,2024-03-27,Control (A),Delta,Mobile,Direct,25-34,Male,308.0,4,1,3,0,0.0
+USR-10728,2024-02-12,Control (A),Enugu,Mobile,Direct,55+,Male,47.0,4,2,2,0,0.0
+USR-10729,2024-03-15,Control (A),Abuja,Mobile,Social Media,45-54,Male,170.0,6,1,1,0,0.0
+USR-10730,2024-01-01,Control (A),Lagos,Mobile,Direct,45-54,Female,330.0,1,3,0,0,0.0
+USR-10731,2024-03-22,Control (A),Kano,Desktop,Direct,35-44,Male,78.0,8,2,0,0,0.0
+USR-10732,2024-03-04,Control (A),Oyo,Mobile,Paid Ads,25-34,Female,273.0,10,2,2,0,0.0
+USR-10733,2024-03-08,Control (A),Borno,Tablet,Email Campaign,35-44,Male,311.0,9,0,0,0,0.0
+USR-10734,2024-02-05,Control (A),Abuja,Mobile,Direct,55+,Male,198.0,11,2,4,1,22244.04
+USR-10735,2024-03-23,Control (A),Lagos,Mobile,Social Media,45-54,Female,176.0,3,2,0,0,0.0
+USR-10736,2024-03-09,Control (A),Kaduna,Mobile,Paid Ads,35-44,Male,159.0,8,0,2,0,0.0
+USR-10737,2024-03-16,Control (A),Kano,Mobile,Organic Search,45-54,Female,240.0,2,3,2,0,0.0
+USR-10738,2024-01-13,Control (A),Borno,Mobile,Social Media,35-44,Male,44.0,2,0,4,1,18872.4
+USR-10739,2024-02-25,Control (A),Rivers,Desktop,Social Media,45-54,Female,168.0,2,1,1,0,0.0
+USR-10740,2024-03-21,Control (A),Kano,Mobile,Direct,45-54,Male,48.0,6,0,2,0,0.0
+USR-10741,2024-01-15,Control (A),Kaduna,Tablet,Social Media,35-44,Male,162.0,12,1,0,0,0.0
+USR-10742,2024-03-22,Control (A),Delta,Mobile,Social Media,35-44,Male,793.0,5,1,2,0,0.0
+USR-10743,2024-01-28,Control (A),Borno,Desktop,Direct,55+,Female,214.0,2,1,1,0,0.0
+USR-10744,2024-02-11,Control (A),Borno,Mobile,Paid Ads,35-44,Male,101.0,7,2,0,0,0.0
+USR-10745,2024-03-01,Control (A),Enugu,Mobile,Direct,25-34,Female,212.0,1,1,0,0,0.0
+USR-10746,2024-02-27,Control (A),Anambra,Mobile,Direct,45-54,Female,25.0,12,3,4,1,17250.48
+USR-10747,2024-02-07,Control (A),Delta,Mobile,Direct,18-24,Female,232.0,7,4,0,0,0.0
+USR-10748,2024-02-28,Control (A),Rivers,Mobile,Organic Search,18-24,Female,58.0,5,0,4,1,13555.71
+USR-10749,2024-02-17,Control (A),Borno,Desktop,Organic Search,45-54,Male,46.0,3,3,1,0,0.0
+USR-10750,2024-02-24,Control (A),Delta,Desktop,Organic Search,18-24,Male,13.0,12,0,0,0,0.0
+USR-10751,2024-02-12,Control (A),Oyo,Desktop,Direct,55+,Female,13.0,4,2,0,0,0.0
+USR-10752,2024-02-16,Control (A),Lagos,Mobile,Email Campaign,18-24,Male,48.0,6,1,0,0,0.0
+USR-10753,2024-03-10,Control (A),Kano,Mobile,Organic Search,55+,Female,382.0,4,0,1,0,0.0
+USR-10754,2024-03-05,Control (A),Abuja,Mobile,Direct,25-34,Female,137.0,4,0,3,0,0.0
+USR-10755,2024-03-01,Control (A),Enugu,Mobile,Organic Search,35-44,Male,73.0,8,1,3,0,0.0
+USR-10756,2024-01-09,Control (A),Anambra,Mobile,Direct,35-44,Male,925.0,6,2,3,0,0.0
+USR-10757,2024-01-14,Control (A),Rivers,Desktop,Paid Ads,18-24,Male,147.0,3,0,3,0,0.0
+USR-10758,2024-03-21,Control (A),Kano,Mobile,Social Media,45-54,Male,113.0,4,1,4,1,9874.57
+USR-10759,2024-02-07,Control (A),Lagos,Mobile,Direct,25-34,Female,149.0,7,1,2,0,0.0
+USR-10760,2024-02-11,Control (A),Rivers,Mobile,Social Media,55+,Female,35.0,7,1,2,0,0.0
+USR-10761,2024-02-09,Control (A),Delta,Mobile,Direct,55+,Male,40.0,5,1,3,0,0.0
+USR-10762,2024-02-15,Control (A),Kano,Desktop,Social Media,45-54,Male,18.0,5,2,0,0,0.0
+USR-10763,2024-01-23,Control (A),Oyo,Mobile,Social Media,55+,Female,254.0,12,1,0,0,0.0
+USR-10764,2024-01-24,Control (A),Kano,Mobile,Organic Search,18-24,Female,197.0,10,0,0,0,0.0
+USR-10765,2024-01-21,Control (A),Rivers,Mobile,Organic Search,35-44,Female,472.0,3,0,1,0,0.0
+USR-10766,2024-01-20,Control (A),Anambra,Mobile,Organic Search,45-54,Female,92.0,3,4,3,0,0.0
+USR-10767,2024-03-14,Control (A),Lagos,Tablet,Direct,55+,Male,880.0,12,0,3,0,0.0
+USR-10768,2024-03-27,Control (A),Kano,Desktop,Paid Ads,35-44,Female,140.0,12,1,0,0,0.0
+USR-10769,2024-01-08,Control (A),Anambra,Mobile,Organic Search,45-54,Female,132.0,4,1,0,0,0.0
+USR-10770,2024-02-27,Control (A),Borno,Mobile,Direct,55+,Male,17.0,5,0,0,0,0.0
+USR-10771,2024-03-26,Control (A),Abuja,Tablet,Paid Ads,25-34,Female,25.0,10,1,3,0,0.0
+USR-10772,2024-02-27,Control (A),Kaduna,Mobile,Paid Ads,35-44,Male,274.0,1,0,1,0,0.0
+USR-10773,2024-02-24,Control (A),Anambra,Mobile,Paid Ads,45-54,Female,7.0,5,0,2,0,0.0
+USR-10774,2024-03-08,Control (A),Enugu,Mobile,Direct,55+,Male,55.0,4,0,3,0,0.0
+USR-10775,2024-01-23,Control (A),Kaduna,Mobile,Direct,45-54,Male,17.0,7,1,0,0,0.0
+USR-10776,2024-02-08,Control (A),Anambra,Mobile,Direct,25-34,Male,145.0,7,0,1,0,0.0
+USR-10777,2024-03-22,Control (A),Borno,Mobile,Direct,45-54,Male,91.0,1,0,1,0,0.0
+USR-10778,2024-02-05,Control (A),Delta,Mobile,Email Campaign,45-54,Male,165.0,12,1,0,0,0.0
+USR-10779,2024-02-03,Control (A),Delta,Tablet,Organic Search,55+,Female,453.0,10,1,1,0,0.0
+USR-10780,2024-03-15,Control (A),Delta,Tablet,Organic Search,35-44,Female,873.0,10,0,0,0,0.0
+USR-10781,2024-02-15,Control (A),Lagos,Mobile,Paid Ads,25-34,Male,42.0,1,0,1,0,0.0
+USR-10782,2024-01-22,Control (A),Lagos,Mobile,Direct,18-24,Female,22.0,11,0,0,0,0.0
+USR-10783,2024-03-15,Control (A),Anambra,Mobile,Email Campaign,35-44,Male,86.0,12,2,0,0,0.0
+USR-10784,2024-01-21,Control (A),Kaduna,Desktop,Organic Search,25-34,Female,365.0,6,2,1,0,0.0
+USR-10785,2024-03-08,Control (A),Abuja,Mobile,Direct,25-34,Female,281.0,9,1,3,0,0.0
+USR-10786,2024-01-03,Control (A),Anambra,Desktop,Organic Search,45-54,Male,15.0,2,0,0,0,0.0
+USR-10787,2024-01-23,Control (A),Delta,Mobile,Email Campaign,25-34,Female,34.0,10,1,3,0,0.0
+USR-10788,2024-01-17,Control (A),Oyo,Mobile,Organic Search,25-34,Male,76.0,12,0,0,0,0.0
+USR-10789,2024-02-25,Control (A),Rivers,Mobile,Organic Search,45-54,Female,184.0,2,0,2,0,0.0
+USR-10790,2024-01-09,Control (A),Lagos,Mobile,Organic Search,55+,Female,26.0,8,0,0,0,0.0
+USR-10791,2024-03-26,Control (A),Oyo,Mobile,Organic Search,18-24,Female,461.0,4,1,0,0,0.0
+USR-10792,2024-03-19,Control (A),Kaduna,Mobile,Social Media,35-44,Female,168.0,6,0,3,0,0.0
+USR-10793,2024-02-06,Control (A),Rivers,Mobile,Organic Search,18-24,Female,35.0,1,1,2,0,0.0
+USR-10794,2024-03-01,Control (A),Kano,Desktop,Direct,18-24,Female,92.0,2,4,3,0,0.0
+USR-10795,2024-02-15,Control (A),Kaduna,Desktop,Social Media,45-54,Female,82.0,2,0,4,1,18981.52
+USR-10796,2024-01-18,Control (A),Enugu,Mobile,Direct,25-34,Male,608.0,6,0,0,0,0.0
+USR-10797,2024-02-06,Control (A),Delta,Desktop,Email Campaign,55+,Female,67.0,2,0,0,0,0.0
+USR-10798,2024-01-25,Control (A),Delta,Mobile,Email Campaign,45-54,Male,104.0,7,0,3,0,0.0
+USR-10799,2024-02-26,Control (A),Abuja,Desktop,Paid Ads,35-44,Male,184.0,11,1,0,0,0.0
+USR-10800,2024-01-22,Control (A),Anambra,Mobile,Organic Search,18-24,Male,174.0,7,2,3,0,0.0
+USR-10801,2024-02-24,Control (A),Abuja,Mobile,Social Media,35-44,Male,30.0,7,0,4,1,23002.39
+USR-10802,2024-03-26,Control (A),Delta,Mobile,Direct,55+,Male,273.0,11,4,1,0,0.0
+USR-10803,2024-03-04,Control (A),Borno,Tablet,Paid Ads,55+,Male,11.0,8,0,0,0,0.0
+USR-10804,2024-01-04,Control (A),Rivers,Mobile,Social Media,18-24,Male,11.0,1,3,1,0,0.0
+USR-10805,2024-03-07,Control (A),Kano,Mobile,Email Campaign,25-34,Male,741.0,10,0,0,0,0.0
+USR-10806,2024-03-10,Control (A),Delta,Desktop,Social Media,35-44,Female,28.0,8,1,4,1,13286.08
+USR-10807,2024-01-16,Control (A),Kaduna,Desktop,Direct,55+,Male,212.0,1,5,4,1,15929.01
+USR-10808,2024-02-08,Control (A),Enugu,Mobile,Paid Ads,45-54,Male,128.0,1,0,2,0,0.0
+USR-10809,2024-03-03,Control (A),Kano,Mobile,Social Media,35-44,Female,303.0,8,2,2,0,0.0
+USR-10810,2024-03-04,Control (A),Anambra,Desktop,Direct,45-54,Female,66.0,3,1,1,0,0.0
+USR-10811,2024-01-06,Control (A),Borno,Tablet,Direct,35-44,Female,135.0,5,0,0,0,0.0
+USR-10812,2024-02-14,Control (A),Kano,Desktop,Email Campaign,55+,Male,25.0,11,0,0,0,0.0
+USR-10813,2024-03-29,Control (A),Kaduna,Mobile,Organic Search,25-34,Male,108.0,11,0,0,0,0.0
+USR-10814,2024-02-24,Control (A),Abuja,Desktop,Organic Search,35-44,Male,83.0,9,0,1,0,0.0
+USR-10815,2024-02-18,Control (A),Borno,Mobile,Paid Ads,35-44,Male,316.0,8,1,3,0,0.0
+USR-10816,2024-01-27,Control (A),Borno,Mobile,Direct,18-24,Female,264.0,2,2,4,1,13599.66
+USR-10817,2024-03-22,Control (A),Kaduna,Mobile,Email Campaign,25-34,Female,3.0,6,5,0,0,0.0
+USR-10818,2024-01-29,Control (A),Abuja,Desktop,Direct,25-34,Male,257.0,1,0,2,0,0.0
+USR-10819,2024-03-08,Control (A),Borno,Desktop,Organic Search,55+,Male,138.0,6,0,2,0,0.0
+USR-10820,2024-03-25,Control (A),Delta,Mobile,Email Campaign,18-24,Female,2.0,5,1,0,0,0.0
+USR-10821,2024-01-24,Control (A),Anambra,Mobile,Paid Ads,45-54,Male,670.0,9,1,2,0,0.0
+USR-10822,2024-02-29,Control (A),Lagos,Mobile,Direct,25-34,Female,578.0,4,2,3,0,0.0
+USR-10823,2024-01-08,Control (A),Oyo,Desktop,Direct,55+,Female,21.0,7,4,2,0,0.0
+USR-10824,2024-02-25,Control (A),Anambra,Mobile,Paid Ads,25-34,Male,109.0,12,2,1,0,0.0
+USR-10825,2024-02-02,Control (A),Enugu,Mobile,Organic Search,25-34,Female,19.0,5,3,2,0,0.0
+USR-10826,2024-02-29,Control (A),Borno,Mobile,Social Media,18-24,Male,29.0,1,0,3,0,0.0
+USR-10827,2024-01-04,Control (A),Delta,Mobile,Paid Ads,45-54,Female,241.0,1,0,0,0,0.0
+USR-10828,2024-01-03,Control (A),Oyo,Desktop,Email Campaign,55+,Male,85.0,1,5,1,0,0.0
+USR-10829,2024-02-16,Control (A),Lagos,Desktop,Organic Search,35-44,Female,111.0,2,4,1,0,0.0
+USR-10830,2024-03-26,Control (A),Abuja,Mobile,Social Media,25-34,Male,401.0,12,1,0,0,0.0
+USR-10831,2024-02-10,Control (A),Borno,Tablet,Direct,35-44,Female,278.0,2,0,0,0,0.0
+USR-10832,2024-02-05,Control (A),Kaduna,Desktop,Paid Ads,25-34,Female,210.0,4,0,0,0,0.0
+USR-10833,2024-03-10,Control (A),Delta,Mobile,Direct,18-24,Female,53.0,6,2,0,0,0.0
+USR-10834,2024-02-09,Control (A),Enugu,Mobile,Social Media,35-44,Female,7.0,3,0,2,0,0.0
+USR-10835,2024-03-26,Control (A),Lagos,Mobile,Direct,18-24,Female,111.0,11,2,0,0,0.0
+USR-10836,2024-01-16,Control (A),Rivers,Mobile,Paid Ads,35-44,Female,194.0,12,0,3,0,0.0
+USR-10837,2024-02-08,Control (A),Anambra,Desktop,Paid Ads,45-54,Male,182.0,7,4,3,0,0.0
+USR-10838,2024-03-23,Control (A),Abuja,Desktop,Social Media,35-44,Male,12.0,3,4,2,0,0.0
+USR-10839,2024-02-12,Control (A),Enugu,Desktop,Email Campaign,18-24,Female,29.0,8,1,1,0,0.0
+USR-10840,2024-03-11,Control (A),Enugu,Desktop,Organic Search,25-34,Female,129.0,9,0,1,0,0.0
+USR-10841,2024-03-23,Control (A),Kaduna,Mobile,Organic Search,18-24,Female,8.0,3,1,4,1,500.0
+USR-10842,2024-02-01,Control (A),Kano,Mobile,Social Media,35-44,Male,227.0,2,0,4,1,7049.43
+USR-10843,2024-01-18,Control (A),Anambra,Desktop,Social Media,55+,Female,77.0,6,1,3,0,0.0
+USR-10844,2024-02-20,Control (A),Oyo,Mobile,Direct,35-44,Female,195.0,4,0,1,0,0.0
+USR-10845,2024-03-23,Control (A),Enugu,Tablet,Direct,25-34,Male,34.0,1,4,4,1,10241.28
+USR-10846,2024-03-20,Control (A),Borno,Mobile,Organic Search,45-54,Male,194.0,12,3,0,0,0.0
+USR-10847,2024-01-16,Control (A),Enugu,Mobile,Social Media,18-24,Female,55.0,3,4,4,1,26966.41
+USR-10848,2024-01-25,Control (A),Lagos,Desktop,Paid Ads,45-54,Female,176.0,8,0,2,0,0.0
+USR-10849,2024-02-06,Control (A),Oyo,Mobile,Paid Ads,45-54,Male,41.0,4,1,3,0,0.0
+USR-10850,2024-02-01,Control (A),Rivers,Mobile,Paid Ads,25-34,Male,172.0,5,0,1,0,0.0
+USR-10851,2024-02-20,Control (A),Kaduna,Mobile,Paid Ads,18-24,Male,186.0,3,3,3,0,0.0
+USR-10852,2024-01-31,Control (A),Rivers,Desktop,Paid Ads,55+,Male,8.0,2,1,0,0,0.0
+USR-10853,2024-02-18,Control (A),Delta,Desktop,Direct,55+,Female,289.0,1,0,1,0,0.0
+USR-10854,2024-01-22,Control (A),Oyo,Tablet,Email Campaign,25-34,Female,704.0,9,0,0,0,0.0
+USR-10855,2024-02-03,Control (A),Anambra,Mobile,Email Campaign,45-54,Male,157.0,6,2,1,0,0.0
+USR-10856,2024-02-06,Control (A),Abuja,Mobile,Social Media,45-54,Female,301.0,5,2,3,0,0.0
+USR-10857,2024-01-20,Control (A),Oyo,Mobile,Email Campaign,55+,Male,25.0,3,0,3,0,0.0
+USR-10858,2024-02-03,Control (A),Anambra,Desktop,Paid Ads,18-24,Male,474.0,1,0,0,0,0.0
+USR-10859,2024-03-12,Control (A),Kano,Desktop,Paid Ads,18-24,Female,84.0,8,0,1,0,0.0
+USR-10860,2024-01-22,Control (A),Delta,Mobile,Organic Search,25-34,Male,104.0,2,0,0,0,0.0
+USR-10861,2024-02-23,Control (A),Anambra,Desktop,Direct,55+,Male,516.0,1,1,2,0,0.0
+USR-10862,2024-01-16,Control (A),Abuja,Mobile,Paid Ads,18-24,Female,23.0,1,0,3,0,0.0
+USR-10863,2024-03-02,Control (A),Enugu,Mobile,Organic Search,35-44,Male,392.0,2,1,2,0,0.0
+USR-10864,2024-02-27,Control (A),Delta,Mobile,Email Campaign,55+,Female,61.0,6,5,2,0,0.0
+USR-10865,2024-01-08,Control (A),Kaduna,Tablet,Direct,25-34,Male,356.0,1,3,0,0,0.0
+USR-10866,2024-02-21,Control (A),Abuja,Mobile,Direct,45-54,Male,452.0,5,0,3,0,0.0
+USR-10867,2024-03-24,Control (A),Abuja,Mobile,Social Media,25-34,Male,253.0,7,0,2,0,0.0
+USR-10868,2024-02-15,Control (A),Kano,Mobile,Paid Ads,45-54,Female,332.0,5,4,2,0,0.0
+USR-10869,2024-02-24,Control (A),Abuja,Desktop,Direct,25-34,Female,270.0,7,1,2,0,0.0
+USR-10870,2024-02-13,Control (A),Abuja,Desktop,Email Campaign,55+,Male,35.0,11,1,0,0,0.0
+USR-10871,2024-02-25,Control (A),Delta,Mobile,Social Media,45-54,Female,752.0,11,1,0,0,0.0
+USR-10872,2024-02-01,Control (A),Abuja,Desktop,Paid Ads,35-44,Male,8.0,3,2,1,0,0.0
+USR-10873,2024-02-22,Control (A),Anambra,Mobile,Direct,18-24,Female,25.0,1,1,1,0,0.0
+USR-10874,2024-01-15,Control (A),Abuja,Mobile,Direct,35-44,Male,306.0,10,0,1,0,0.0
+USR-10875,2024-03-16,Control (A),Delta,Mobile,Social Media,45-54,Male,127.0,7,3,0,0,0.0
+USR-10876,2024-01-24,Control (A),Delta,Desktop,Paid Ads,55+,Female,238.0,6,5,3,0,0.0
+USR-10877,2024-02-20,Control (A),Rivers,Mobile,Direct,35-44,Female,161.0,2,1,0,0,0.0
+USR-10878,2024-03-03,Control (A),Abuja,Mobile,Paid Ads,45-54,Female,64.0,11,5,2,0,0.0
+USR-10879,2024-01-12,Control (A),Oyo,Mobile,Direct,35-44,Female,210.0,12,2,3,0,0.0
+USR-10880,2024-01-27,Control (A),Kano,Mobile,Social Media,18-24,Female,182.0,12,5,3,0,0.0
+USR-10881,2024-02-29,Control (A),Delta,Mobile,Social Media,45-54,Female,31.0,9,0,1,0,0.0
+USR-10882,2024-03-03,Control (A),Kano,Mobile,Organic Search,18-24,Male,2.0,3,2,1,0,0.0
+USR-10883,2024-01-07,Control (A),Delta,Mobile,Paid Ads,55+,Male,233.0,5,1,3,0,0.0
+USR-10884,2024-02-07,Control (A),Kaduna,Mobile,Paid Ads,45-54,Female,19.0,12,1,2,0,0.0
+USR-10885,2024-03-03,Control (A),Lagos,Mobile,Paid Ads,55+,Female,290.0,10,4,3,0,0.0
+USR-10886,2024-03-23,Control (A),Rivers,Desktop,Direct,18-24,Male,146.0,6,1,0,0,0.0
+USR-10887,2024-01-03,Control (A),Enugu,Desktop,Organic Search,45-54,Female,172.0,11,0,2,0,0.0
+USR-10888,2024-03-28,Control (A),Kano,Mobile,Social Media,45-54,Male,79.0,4,1,2,0,0.0
+USR-10889,2024-02-23,Control (A),Kaduna,Desktop,Paid Ads,25-34,Female,145.0,12,2,4,1,12067.24
+USR-10890,2024-03-26,Control (A),Kaduna,Desktop,Social Media,55+,Male,258.0,12,2,4,1,11828.36
+USR-10891,2024-03-04,Control (A),Delta,Mobile,Social Media,25-34,Female,571.0,2,2,3,0,0.0
+USR-10892,2024-01-21,Control (A),Oyo,Mobile,Direct,18-24,Female,71.0,6,3,1,0,0.0
+USR-10893,2024-01-16,Control (A),Kano,Desktop,Direct,18-24,Female,66.0,6,1,2,0,0.0
+USR-10894,2024-01-20,Control (A),Anambra,Mobile,Email Campaign,35-44,Female,1010.0,1,2,2,0,0.0
+USR-10895,2024-01-15,Control (A),Anambra,Mobile,Organic Search,18-24,Female,107.0,8,2,3,0,0.0
+USR-10896,2024-01-16,Control (A),Abuja,Desktop,Direct,18-24,Female,391.0,1,1,0,0,0.0
+USR-10897,2024-01-20,Control (A),Rivers,Desktop,Social Media,35-44,Female,89.0,9,1,3,0,0.0
+USR-10898,2024-01-01,Control (A),Kaduna,Mobile,Social Media,18-24,Female,214.0,8,5,4,1,24010.38
+USR-10899,2024-02-23,Control (A),Rivers,Desktop,Paid Ads,35-44,Male,174.0,3,0,1,0,0.0
+USR-10900,2024-01-30,Control (A),Kaduna,Mobile,Social Media,25-34,Female,285.0,9,1,4,1,13809.21
+USR-10901,2024-02-16,Control (A),Kano,Desktop,Paid Ads,45-54,Female,185.0,9,2,4,1,40244.69
+USR-10902,2024-01-22,Control (A),Lagos,Mobile,Organic Search,55+,Female,156.0,2,0,1,0,0.0
+USR-10903,2024-03-25,Control (A),Enugu,Mobile,Organic Search,25-34,Female,148.0,1,5,3,0,0.0
+USR-10904,2024-02-10,Control (A),Anambra,Tablet,Paid Ads,45-54,Female,203.0,12,1,1,0,0.0
+USR-10905,2024-01-27,Control (A),Kaduna,Mobile,Email Campaign,55+,Female,57.0,3,2,1,0,0.0
+USR-10906,2024-01-26,Control (A),Anambra,Mobile,Direct,45-54,Female,124.0,11,1,4,1,17053.43
+USR-10907,2024-03-10,Control (A),Oyo,Mobile,Direct,35-44,Male,277.0,12,2,0,0,0.0
+USR-10908,2024-01-04,Control (A),Oyo,Mobile,Direct,55+,Male,280.0,6,2,0,0,0.0
+USR-10909,2024-02-17,Control (A),Anambra,Mobile,Social Media,35-44,Female,104.0,9,0,0,0,0.0
+USR-10910,2024-03-14,Control (A),Oyo,Mobile,Email Campaign,18-24,Male,72.0,11,4,1,0,0.0
+USR-10911,2024-01-30,Control (A),Lagos,Mobile,Social Media,55+,Female,17.0,11,2,3,0,0.0
+USR-10912,2024-03-07,Control (A),Kaduna,Mobile,Direct,25-34,Female,164.0,9,2,0,0,0.0
+USR-10913,2024-01-12,Control (A),Borno,Mobile,Email Campaign,45-54,Male,1153.0,12,1,1,0,0.0
+USR-10914,2024-03-16,Control (A),Lagos,Mobile,Social Media,45-54,Male,185.0,2,0,1,0,0.0
+USR-10915,2024-03-03,Control (A),Anambra,Mobile,Paid Ads,35-44,Female,182.0,11,1,1,0,0.0
+USR-10916,2024-03-06,Control (A),Enugu,Desktop,Social Media,55+,Male,23.0,12,1,3,0,0.0
+USR-10917,2024-01-16,Control (A),Anambra,Mobile,Social Media,45-54,Female,330.0,12,0,2,0,0.0
+USR-10918,2024-02-17,Control (A),Borno,Desktop,Organic Search,18-24,Male,153.0,5,0,0,0,0.0
+USR-10919,2024-01-07,Control (A),Oyo,Tablet,Email Campaign,35-44,Female,37.0,3,0,2,0,0.0
+USR-10920,2024-03-11,Control (A),Oyo,Desktop,Social Media,25-34,Female,73.0,8,0,4,1,14647.56
+USR-10921,2024-02-18,Control (A),Kaduna,Mobile,Organic Search,45-54,Female,4.0,5,1,3,0,0.0
+USR-10922,2024-03-26,Control (A),Delta,Desktop,Direct,25-34,Female,57.0,9,1,2,0,0.0
+USR-10923,2024-02-20,Control (A),Delta,Mobile,Email Campaign,18-24,Female,64.0,11,1,1,0,0.0
+USR-10924,2024-02-09,Control (A),Kaduna,Mobile,Paid Ads,35-44,Female,54.0,3,2,2,0,0.0
+USR-10925,2024-03-13,Control (A),Anambra,Mobile,Direct,18-24,Male,371.0,10,1,2,0,0.0
+USR-10926,2024-01-03,Control (A),Anambra,Mobile,Paid Ads,55+,Female,37.0,2,2,1,0,0.0
+USR-10927,2024-01-06,Control (A),Oyo,Desktop,Social Media,55+,Male,110.0,9,1,1,0,0.0
+USR-10928,2024-03-08,Control (A),Delta,Desktop,Organic Search,35-44,Male,26.0,7,0,4,1,18266.12
+USR-10929,2024-02-02,Control (A),Kaduna,Mobile,Organic Search,18-24,Female,103.0,9,0,0,0,0.0
+USR-10930,2024-02-08,Control (A),Abuja,Mobile,Paid Ads,25-34,Male,261.0,6,0,2,0,0.0
+USR-10931,2024-01-16,Control (A),Enugu,Mobile,Social Media,45-54,Female,170.0,5,0,3,0,0.0
+USR-10932,2024-01-15,Control (A),Lagos,Mobile,Direct,55+,Male,251.0,9,2,1,0,0.0
+USR-10933,2024-03-22,Control (A),Oyo,Mobile,Paid Ads,55+,Male,565.0,8,0,4,1,33564.14
+USR-10934,2024-03-12,Control (A),Rivers,Desktop,Organic Search,35-44,Female,11.0,10,2,0,0,0.0
+USR-10935,2024-01-19,Control (A),Kano,Mobile,Paid Ads,45-54,Male,55.0,11,1,2,0,0.0
+USR-10936,2024-01-06,Control (A),Kaduna,Mobile,Social Media,25-34,Female,426.0,7,5,2,0,0.0
+USR-10937,2024-03-02,Control (A),Lagos,Desktop,Direct,35-44,Female,57.0,3,0,3,0,0.0
+USR-10938,2024-01-06,Control (A),Oyo,Mobile,Paid Ads,35-44,Female,108.0,4,1,1,0,0.0
+USR-10939,2024-03-12,Control (A),Kano,Desktop,Direct,18-24,Male,12.0,7,2,3,0,0.0
+USR-10940,2024-02-13,Control (A),Oyo,Desktop,Social Media,55+,Female,6.0,6,3,4,1,500.0
+USR-10941,2024-03-17,Control (A),Oyo,Tablet,Paid Ads,35-44,Male,77.0,6,0,1,0,0.0
+USR-10942,2024-02-22,Control (A),Kaduna,Mobile,Social Media,18-24,Female,4.0,1,4,2,0,0.0
+USR-10943,2024-03-26,Control (A),Anambra,Desktop,Paid Ads,45-54,Female,595.0,11,2,1,0,0.0
+USR-10944,2024-03-30,Control (A),Delta,Mobile,Email Campaign,45-54,Female,497.0,6,0,4,1,26014.39
+USR-10945,2024-03-28,Control (A),Lagos,Mobile,Email Campaign,25-34,Male,98.0,4,2,2,0,0.0
+USR-10946,2024-02-16,Control (A),Kaduna,Mobile,Direct,35-44,Female,236.0,4,0,1,0,0.0
+USR-10947,2024-03-13,Control (A),Lagos,Mobile,Direct,25-34,Male,53.0,11,0,3,0,0.0
+USR-10948,2024-01-23,Control (A),Anambra,Mobile,Direct,25-34,Female,40.0,10,2,2,0,0.0
+USR-10949,2024-02-05,Control (A),Abuja,Mobile,Organic Search,25-34,Male,112.0,10,3,3,0,0.0
+USR-10950,2024-02-24,Control (A),Rivers,Desktop,Organic Search,55+,Female,169.0,11,1,1,0,0.0
+USR-10951,2024-02-29,Control (A),Lagos,Desktop,Email Campaign,45-54,Female,22.0,7,0,2,0,0.0
+USR-10952,2024-02-20,Control (A),Delta,Mobile,Organic Search,25-34,Male,46.0,7,1,1,0,0.0
+USR-10953,2024-01-10,Control (A),Rivers,Mobile,Direct,18-24,Female,342.0,4,5,1,0,0.0
+USR-10954,2024-01-04,Control (A),Rivers,Mobile,Email Campaign,35-44,Male,133.0,11,0,1,0,0.0
+USR-10955,2024-01-07,Control (A),Borno,Desktop,Email Campaign,35-44,Male,354.0,8,0,1,0,0.0
+USR-10956,2024-02-27,Control (A),Kaduna,Mobile,Social Media,18-24,Female,13.0,10,1,0,0,0.0
+USR-10957,2024-01-17,Control (A),Borno,Mobile,Organic Search,18-24,Male,141.0,12,0,4,1,9386.82
+USR-10958,2024-01-08,Control (A),Lagos,Desktop,Paid Ads,18-24,Male,33.0,11,1,0,0,0.0
+USR-10959,2024-03-25,Control (A),Anambra,Mobile,Paid Ads,45-54,Male,341.0,7,0,2,0,0.0
+USR-10960,2024-03-27,Control (A),Borno,Mobile,Paid Ads,45-54,Female,112.0,10,1,1,0,0.0
+USR-10961,2024-03-16,Control (A),Lagos,Mobile,Email Campaign,55+,Male,189.0,2,0,2,0,0.0
+USR-10962,2024-01-24,Control (A),Rivers,Desktop,Social Media,55+,Male,12.0,7,1,2,0,0.0
+USR-10963,2024-02-15,Control (A),Rivers,Mobile,Organic Search,18-24,Male,296.0,10,1,3,0,0.0
+USR-10964,2024-01-02,Control (A),Oyo,Mobile,Direct,25-34,Male,10.0,5,1,0,0,0.0
+USR-10965,2024-01-26,Control (A),Anambra,Mobile,Social Media,18-24,Male,40.0,9,3,1,0,0.0
+USR-10966,2024-02-29,Control (A),Rivers,Mobile,Social Media,18-24,Male,32.0,11,1,2,0,0.0
+USR-10967,2024-01-14,Control (A),Borno,Desktop,Direct,55+,Female,254.0,10,0,1,0,0.0
+USR-10968,2024-02-29,Control (A),Delta,Desktop,Organic Search,45-54,Male,41.0,1,1,2,0,0.0
+USR-10969,2024-01-01,Control (A),Borno,Mobile,Paid Ads,35-44,Female,381.0,7,0,0,0,0.0
+USR-10970,2024-03-15,Control (A),Kaduna,Mobile,Email Campaign,18-24,Female,49.0,3,0,0,0,0.0
+USR-10971,2024-01-23,Control (A),Kaduna,Mobile,Organic Search,25-34,Male,756.0,3,0,0,0,0.0
+USR-10972,2024-01-13,Control (A),Kaduna,Desktop,Social Media,25-34,Male,5.0,3,3,4,1,500.0
+USR-10973,2024-02-28,Control (A),Lagos,Desktop,Social Media,45-54,Female,112.0,2,0,0,0,0.0
+USR-10974,2024-01-09,Control (A),Rivers,Mobile,Email Campaign,25-34,Female,139.0,10,3,3,0,0.0
+USR-10975,2024-02-24,Control (A),Abuja,Mobile,Social Media,25-34,Male,20.0,7,2,1,0,0.0
+USR-10976,2024-02-01,Control (A),Rivers,Desktop,Direct,55+,Male,311.0,9,0,0,0,0.0
+USR-10977,2024-01-11,Control (A),Lagos,Mobile,Email Campaign,25-34,Female,269.0,10,3,0,0,0.0
+USR-10978,2024-03-06,Control (A),Delta,Desktop,Direct,18-24,Male,41.0,7,2,2,0,0.0
+USR-10979,2024-03-04,Control (A),Kaduna,Mobile,Paid Ads,25-34,Male,61.0,6,1,1,0,0.0
+USR-10980,2024-01-31,Control (A),Delta,Mobile,Paid Ads,55+,Female,155.0,4,0,0,0,0.0
+USR-10981,2024-01-11,Control (A),Enugu,Mobile,Paid Ads,45-54,Female,288.0,6,0,0,0,0.0
+USR-10982,2024-02-27,Control (A),Oyo,Mobile,Email Campaign,25-34,Female,444.0,8,1,1,0,0.0
+USR-10983,2024-02-03,Control (A),Delta,Mobile,Email Campaign,45-54,Male,31.0,7,0,1,0,0.0
+USR-10984,2024-02-05,Control (A),Abuja,Mobile,Organic Search,35-44,Female,284.0,9,1,0,0,0.0
+USR-10985,2024-02-02,Control (A),Rivers,Mobile,Organic Search,35-44,Male,350.0,4,0,2,0,0.0
+USR-10986,2024-03-10,Control (A),Oyo,Desktop,Email Campaign,25-34,Female,58.0,3,5,2,0,0.0
+USR-10987,2024-03-24,Control (A),Oyo,Mobile,Email Campaign,35-44,Female,27.0,7,4,3,0,0.0
+USR-10988,2024-03-01,Control (A),Lagos,Mobile,Direct,25-34,Female,37.0,4,0,2,0,0.0
+USR-10989,2024-01-25,Control (A),Rivers,Mobile,Direct,45-54,Female,191.0,8,0,0,0,0.0
+USR-10990,2024-01-17,Control (A),Enugu,Desktop,Paid Ads,25-34,Male,104.0,9,0,0,0,0.0
+USR-10991,2024-03-28,Control (A),Oyo,Tablet,Organic Search,45-54,Female,16.0,6,0,1,0,0.0
+USR-10992,2024-01-18,Control (A),Enugu,Desktop,Direct,35-44,Male,293.0,1,1,0,0,0.0
+USR-10993,2024-02-20,Control (A),Kano,Tablet,Email Campaign,55+,Female,615.0,10,4,2,0,0.0
+USR-10994,2024-02-27,Control (A),Enugu,Mobile,Paid Ads,18-24,Female,746.0,4,1,1,0,0.0
+USR-10995,2024-01-26,Control (A),Oyo,Mobile,Organic Search,55+,Male,181.0,12,1,0,0,0.0
+USR-10996,2024-01-08,Control (A),Abuja,Desktop,Paid Ads,35-44,Male,385.0,5,2,0,0,0.0
+USR-10997,2024-01-15,Control (A),Kaduna,Mobile,Social Media,35-44,Female,32.0,7,0,4,1,28592.78
+USR-10998,2024-02-25,Control (A),Kano,Mobile,Paid Ads,18-24,Male,229.0,4,0,0,0,0.0
+USR-10999,2024-01-26,Control (A),Delta,Mobile,Direct,35-44,Female,15.0,9,2,1,0,0.0
+USR-11000,2024-03-13,Control (A),Lagos,Tablet,Paid Ads,18-24,Female,37.0,10,3,1,0,0.0
+USR-11001,2024-02-14,Treatment (B),Delta,Mobile,Direct,18-24,Female,308.0,5,1,3,0,0.0
+USR-11002,2024-03-25,Treatment (B),Oyo,Mobile,Social Media,45-54,Male,223.0,10,2,1,0,0.0
+USR-11003,2024-02-05,Treatment (B),Kano,Desktop,Organic Search,45-54,Female,115.0,1,0,3,0,0.0
+USR-11004,2024-02-17,Treatment (B),Anambra,Mobile,Organic Search,25-34,Female,111.0,7,5,2,0,0.0
+USR-11005,2024-02-29,Treatment (B),Abuja,Desktop,Direct,35-44,Male,123.0,3,0,1,0,0.0
+USR-11006,2024-01-02,Treatment (B),Lagos,Mobile,Paid Ads,45-54,Male,73.0,7,3,1,0,0.0
+USR-11007,2024-03-11,Treatment (B),Oyo,Mobile,Social Media,35-44,Female,224.0,8,1,0,0,0.0
+USR-11008,2024-01-03,Treatment (B),Rivers,Desktop,Paid Ads,25-34,Female,19.0,5,3,0,0,0.0
+USR-11009,2024-01-02,Treatment (B),Borno,Mobile,Email Campaign,18-24,Female,28.0,7,0,2,0,0.0
+USR-11010,2024-02-26,Treatment (B),Oyo,Mobile,Email Campaign,25-34,Male,108.0,1,3,1,0,0.0
+USR-11011,2024-01-07,Treatment (B),Lagos,Desktop,Direct,18-24,Male,190.0,5,1,2,0,0.0
+USR-11012,2024-01-02,Treatment (B),Enugu,Desktop,Social Media,35-44,Female,78.0,4,0,1,0,0.0
+USR-11013,2024-01-22,Treatment (B),Kaduna,Desktop,Organic Search,25-34,Female,115.0,2,2,3,0,0.0
+USR-11014,2024-01-25,Treatment (B),Kano,Mobile,Direct,18-24,Female,181.0,6,1,4,1,43211.29
+USR-11015,2024-02-11,Treatment (B),Borno,Mobile,Direct,45-54,Female,203.0,2,0,0,0,0.0
+USR-11016,2024-03-25,Treatment (B),Kano,Mobile,Email Campaign,18-24,Male,209.0,8,0,4,1,23607.95
+USR-11017,2024-03-04,Treatment (B),Oyo,Mobile,Email Campaign,18-24,Male,46.0,4,1,2,0,0.0
+USR-11018,2024-03-30,Treatment (B),Abuja,Desktop,Direct,25-34,Male,59.0,2,1,3,0,0.0
+USR-11019,2024-03-02,Treatment (B),Enugu,Mobile,Social Media,35-44,Male,213.0,12,0,3,0,0.0
+USR-11020,2024-03-16,Treatment (B),Abuja,Mobile,Direct,55+,Male,66.0,9,1,0,0,0.0
+USR-11021,2024-01-11,Treatment (B),Lagos,Mobile,Direct,18-24,Male,6.0,12,1,0,0,0.0
+USR-11022,2024-03-17,Treatment (B),Lagos,Mobile,Paid Ads,35-44,Male,191.0,7,0,0,0,0.0
+USR-11023,2024-02-23,Treatment (B),Delta,Desktop,Email Campaign,25-34,Male,369.0,11,2,0,0,0.0
+USR-11024,2024-03-26,Treatment (B),Oyo,Desktop,Social Media,35-44,Male,280.0,4,1,3,0,0.0
+USR-11025,2024-01-01,Treatment (B),Rivers,Desktop,Social Media,55+,Female,54.0,9,0,1,0,0.0
+USR-11026,2024-01-23,Treatment (B),Abuja,Desktop,Organic Search,25-34,Male,200.0,3,4,0,0,0.0
+USR-11027,2024-01-26,Treatment (B),Borno,Mobile,Social Media,25-34,Female,21.0,7,2,1,0,0.0
+USR-11028,2024-02-04,Treatment (B),Rivers,Mobile,Direct,25-34,Male,111.0,10,1,2,0,0.0
+USR-11029,2024-02-25,Treatment (B),Delta,Mobile,Email Campaign,45-54,Male,142.0,8,1,1,0,0.0
+USR-11030,2024-02-08,Treatment (B),Kano,Desktop,Paid Ads,18-24,Female,677.0,7,3,4,1,18999.31
+USR-11031,2024-02-06,Treatment (B),Borno,Mobile,Direct,25-34,Male,99.0,8,0,4,1,24021.83
+USR-11032,2024-01-25,Treatment (B),Enugu,Mobile,Paid Ads,18-24,Male,59.0,12,1,0,0,0.0
+USR-11033,2024-02-17,Treatment (B),Lagos,Mobile,Direct,35-44,Female,62.0,7,4,3,0,0.0
+USR-11034,2024-03-13,Treatment (B),Enugu,Mobile,Direct,18-24,Male,252.0,1,5,0,0,0.0
+USR-11035,2024-03-22,Treatment (B),Kano,Mobile,Paid Ads,35-44,Female,3.0,12,0,2,0,0.0
+USR-11036,2024-02-16,Treatment (B),Kaduna,Desktop,Paid Ads,45-54,Female,233.0,4,1,3,0,0.0
+USR-11037,2024-03-15,Treatment (B),Lagos,Desktop,Social Media,35-44,Female,318.0,11,0,0,0,0.0
+USR-11038,2024-01-11,Treatment (B),Kano,Mobile,Organic Search,45-54,Male,371.0,10,5,4,1,22819.25
+USR-11039,2024-03-09,Treatment (B),Anambra,Desktop,Paid Ads,25-34,Female,219.0,5,2,1,0,0.0
+USR-11040,2024-01-19,Treatment (B),Enugu,Mobile,Paid Ads,18-24,Male,18.0,10,2,1,0,0.0
+USR-11041,2024-01-09,Treatment (B),Oyo,Desktop,Paid Ads,35-44,Male,2.0,3,3,0,0,0.0
+USR-11042,2024-03-03,Treatment (B),Enugu,Mobile,Email Campaign,45-54,Male,65.0,6,0,0,0,0.0
+USR-11043,2024-01-24,Treatment (B),Kano,Mobile,Organic Search,45-54,Female,63.0,4,0,0,0,0.0
+USR-11044,2024-03-22,Treatment (B),Rivers,Mobile,Paid Ads,45-54,Female,245.0,10,0,4,1,29277.61
+USR-11045,2024-03-02,Treatment (B),Kano,Mobile,Organic Search,45-54,Male,401.0,2,0,2,0,0.0
+USR-11046,2024-01-06,Treatment (B),Delta,Mobile,Organic Search,18-24,Male,15.0,1,2,2,0,0.0
+USR-11047,2024-03-01,Treatment (B),Abuja,Mobile,Organic Search,45-54,Female,285.0,5,4,4,1,35740.21
+USR-11048,2024-02-16,Treatment (B),Kaduna,Mobile,Email Campaign,35-44,Female,157.0,6,5,3,0,0.0
+USR-11049,2024-02-21,Treatment (B),Enugu,Mobile,Organic Search,35-44,Female,348.0,2,0,3,0,0.0
+USR-11050,2024-02-27,Treatment (B),Kano,Mobile,Organic Search,55+,Male,12.0,12,2,0,0,0.0
+USR-11051,2024-03-22,Treatment (B),Borno,Desktop,Paid Ads,55+,Male,164.0,4,0,4,1,29489.18
+USR-11052,2024-03-18,Treatment (B),Kaduna,Mobile,Email Campaign,18-24,Female,380.0,12,0,1,0,0.0
+USR-11053,2024-01-13,Treatment (B),Delta,Mobile,Direct,18-24,Male,131.0,8,5,3,0,0.0
+USR-11054,2024-01-05,Treatment (B),Enugu,Mobile,Social Media,25-34,Female,69.0,10,2,2,0,0.0
+USR-11055,2024-02-27,Treatment (B),Kano,Mobile,Organic Search,35-44,Female,268.0,9,5,1,0,0.0
+USR-11056,2024-01-12,Treatment (B),Abuja,Mobile,Direct,25-34,Male,401.0,3,2,2,0,0.0
+USR-11057,2024-01-29,Treatment (B),Abuja,Mobile,Organic Search,25-34,Female,168.0,6,4,2,0,0.0
+USR-11058,2024-03-29,Treatment (B),Oyo,Mobile,Organic Search,25-34,Female,161.0,11,2,0,0,0.0
+USR-11059,2024-02-18,Treatment (B),Kaduna,Desktop,Direct,55+,Male,49.0,6,0,2,0,0.0
+USR-11060,2024-02-13,Treatment (B),Anambra,Tablet,Paid Ads,25-34,Male,20.0,2,0,0,0,0.0
+USR-11061,2024-01-01,Treatment (B),Borno,Desktop,Organic Search,55+,Male,120.0,6,4,2,0,0.0
+USR-11062,2024-03-27,Treatment (B),Oyo,Mobile,Direct,25-34,Female,541.0,7,0,1,0,0.0
+USR-11063,2024-02-10,Treatment (B),Kano,Mobile,Direct,55+,Male,245.0,7,0,3,0,0.0
+USR-11064,2024-02-06,Treatment (B),Kano,Desktop,Email Campaign,25-34,Female,181.0,8,0,4,1,25459.3
+USR-11065,2024-03-14,Treatment (B),Kano,Desktop,Organic Search,55+,Male,53.0,9,5,0,0,0.0
+USR-11066,2024-02-12,Treatment (B),Delta,Mobile,Social Media,45-54,Male,115.0,7,0,4,1,17550.93
+USR-11067,2024-03-03,Treatment (B),Kano,Desktop,Social Media,25-34,Female,641.0,1,4,2,0,0.0
+USR-11068,2024-02-14,Treatment (B),Enugu,Mobile,Social Media,18-24,Female,118.0,6,1,1,0,0.0
+USR-11069,2024-01-13,Treatment (B),Enugu,Mobile,Direct,35-44,Male,170.0,4,2,1,0,0.0
+USR-11070,2024-03-14,Treatment (B),Kano,Mobile,Direct,18-24,Female,42.0,12,0,2,0,0.0
+USR-11071,2024-01-26,Treatment (B),Kano,Mobile,Paid Ads,35-44,Female,1.0,4,0,4,1,15314.42
+USR-11072,2024-02-24,Treatment (B),Lagos,Mobile,Direct,18-24,Female,45.0,3,0,4,1,18571.72
+USR-11073,2024-03-06,Treatment (B),Kano,Desktop,Organic Search,35-44,Female,292.0,3,4,0,0,0.0
+USR-11074,2024-03-29,Treatment (B),Kaduna,Mobile,Social Media,45-54,Male,129.0,2,0,1,0,0.0
+USR-11075,2024-02-26,Treatment (B),Borno,Tablet,Paid Ads,18-24,Female,483.0,11,0,2,0,0.0
+USR-11076,2024-01-03,Treatment (B),Kaduna,Mobile,Organic Search,18-24,Male,16.0,11,2,1,0,0.0
+USR-11077,2024-02-19,Treatment (B),Borno,Mobile,Direct,45-54,Male,22.0,12,0,2,0,0.0
+USR-11078,2024-03-09,Treatment (B),Delta,Tablet,Paid Ads,35-44,Female,127.0,2,0,2,0,0.0
+USR-11079,2024-01-09,Treatment (B),Kano,Mobile,Organic Search,45-54,Female,122.0,9,2,1,0,0.0
+USR-11080,2024-01-16,Treatment (B),Anambra,Desktop,Direct,18-24,Female,888.0,4,5,4,1,14806.67
+USR-11081,2024-01-27,Treatment (B),Kano,Desktop,Social Media,18-24,Female,58.0,6,0,0,0,0.0
+USR-11082,2024-03-10,Treatment (B),Kano,Mobile,Email Campaign,18-24,Male,99.0,2,1,1,0,0.0
+USR-11083,2024-03-09,Treatment (B),Kano,Mobile,Organic Search,25-34,Male,429.0,9,4,0,0,0.0
+USR-11084,2024-03-29,Treatment (B),Delta,Mobile,Paid Ads,35-44,Female,169.0,6,1,1,0,0.0
+USR-11085,2024-01-18,Treatment (B),Abuja,Mobile,Organic Search,25-34,Male,312.0,3,0,3,0,0.0
+USR-11086,2024-01-10,Treatment (B),Borno,Mobile,Direct,35-44,Male,310.0,12,1,4,1,17093.98
+USR-11087,2024-03-27,Treatment (B),Anambra,Mobile,Paid Ads,25-34,Male,54.0,2,4,4,1,22447.74
+USR-11088,2024-03-30,Treatment (B),Enugu,Tablet,Social Media,55+,Male,167.0,11,2,3,0,0.0
+USR-11089,2024-02-25,Treatment (B),Rivers,Desktop,Direct,55+,Female,22.0,7,3,1,0,0.0
+USR-11090,2024-02-22,Treatment (B),Enugu,Mobile,Direct,25-34,Male,110.0,2,1,2,0,0.0
+USR-11091,2024-02-05,Treatment (B),Abuja,Mobile,Organic Search,35-44,Female,23.0,5,0,2,0,0.0
+USR-11092,2024-02-09,Treatment (B),Lagos,Mobile,Social Media,45-54,Female,250.0,2,0,4,1,19288.72
+USR-11093,2024-02-04,Treatment (B),Borno,Desktop,Paid Ads,18-24,Female,512.0,12,1,0,0,0.0
+USR-11094,2024-03-27,Treatment (B),Borno,Mobile,Organic Search,25-34,Male,204.0,7,0,3,0,0.0
+USR-11095,2024-03-06,Treatment (B),Anambra,Mobile,Paid Ads,45-54,Female,162.0,5,0,4,1,15674.98
+USR-11096,2024-02-17,Treatment (B),Kano,Mobile,Social Media,45-54,Female,182.0,5,0,2,0,0.0
+USR-11097,2024-02-05,Treatment (B),Rivers,Mobile,Paid Ads,45-54,Male,171.0,6,2,1,0,0.0
+USR-11098,2024-02-22,Treatment (B),Enugu,Mobile,Social Media,35-44,Female,232.0,2,4,4,1,11478.33
+USR-11099,2024-02-06,Treatment (B),Kaduna,Desktop,Organic Search,18-24,Female,2.0,2,0,0,0,0.0
+USR-11100,2024-03-28,Treatment (B),Anambra,Desktop,Organic Search,45-54,Female,63.0,12,0,1,0,0.0
+USR-11101,2024-02-24,Treatment (B),Anambra,Desktop,Paid Ads,18-24,Female,155.0,12,0,4,1,22122.76
+USR-11102,2024-03-27,Treatment (B),Anambra,Desktop,Social Media,55+,Female,24.0,1,1,3,0,0.0
+USR-11103,2024-02-24,Treatment (B),Anambra,Desktop,Social Media,18-24,Male,76.0,3,1,3,0,0.0
+USR-11104,2024-01-16,Treatment (B),Delta,Mobile,Email Campaign,18-24,Male,190.0,11,0,1,0,0.0
+USR-11105,2024-02-09,Treatment (B),Oyo,Mobile,Email Campaign,35-44,Male,212.0,12,1,1,0,0.0
+USR-11106,2024-02-28,Treatment (B),Anambra,Desktop,Organic Search,45-54,Female,201.0,8,0,0,0,0.0
+USR-11107,2024-01-13,Treatment (B),Kaduna,Mobile,Organic Search,18-24,Male,66.0,12,0,1,0,0.0
+USR-11108,2024-01-01,Treatment (B),Enugu,Mobile,Organic Search,55+,Female,106.0,3,1,3,0,0.0
+USR-11109,2024-01-24,Treatment (B),Kano,Desktop,Email Campaign,25-34,Female,311.0,6,0,1,0,0.0
+USR-11110,2024-02-25,Treatment (B),Anambra,Desktop,Organic Search,45-54,Female,447.0,8,0,1,0,0.0
+USR-11111,2024-02-12,Treatment (B),Lagos,Mobile,Social Media,18-24,Male,69.0,1,0,1,0,0.0
+USR-11112,2024-03-04,Treatment (B),Lagos,Mobile,Social Media,45-54,Female,84.0,5,0,1,0,0.0
+USR-11113,2024-01-15,Treatment (B),Kano,Mobile,Paid Ads,55+,Female,220.0,12,3,1,0,0.0
+USR-11114,2024-03-27,Treatment (B),Abuja,Desktop,Social Media,25-34,Male,84.0,1,2,0,0,0.0
+USR-11115,2024-02-24,Treatment (B),Kaduna,Mobile,Direct,18-24,Male,101.0,5,0,0,0,0.0
+USR-11116,2024-02-01,Treatment (B),Rivers,Mobile,Direct,25-34,Male,397.0,2,3,3,0,0.0
+USR-11117,2024-03-16,Treatment (B),Enugu,Mobile,Organic Search,55+,Female,30.0,4,5,4,1,32337.62
+USR-11118,2024-02-24,Treatment (B),Kano,Mobile,Social Media,45-54,Male,75.0,4,4,4,1,33063.31
+USR-11119,2024-01-30,Treatment (B),Lagos,Mobile,Organic Search,18-24,Male,95.0,9,0,2,0,0.0
+USR-11120,2024-02-16,Treatment (B),Rivers,Mobile,Paid Ads,18-24,Female,203.0,11,0,0,0,0.0
+USR-11121,2024-03-25,Treatment (B),Oyo,Tablet,Paid Ads,25-34,Male,82.0,1,0,0,0,0.0
+USR-11122,2024-03-03,Treatment (B),Kaduna,Mobile,Paid Ads,35-44,Female,797.0,2,1,0,0,0.0
+USR-11123,2024-01-17,Treatment (B),Kaduna,Mobile,Organic Search,18-24,Female,210.0,11,1,4,1,17172.37
+USR-11124,2024-03-15,Treatment (B),Kaduna,Mobile,Email Campaign,55+,Female,127.0,6,0,0,0,0.0
+USR-11125,2024-03-16,Treatment (B),Enugu,Mobile,Organic Search,25-34,Female,87.0,10,0,4,1,21077.16
+USR-11126,2024-03-01,Treatment (B),Rivers,Mobile,Paid Ads,18-24,Male,6.0,9,1,1,0,0.0
+USR-11127,2024-02-02,Treatment (B),Rivers,Mobile,Social Media,18-24,Male,31.0,7,1,4,1,19000.23
+USR-11128,2024-02-23,Treatment (B),Anambra,Tablet,Email Campaign,45-54,Female,61.0,2,4,0,0,0.0
+USR-11129,2024-01-06,Treatment (B),Anambra,Desktop,Direct,18-24,Male,22.0,5,2,0,0,0.0
+USR-11130,2024-01-22,Treatment (B),Borno,Mobile,Social Media,45-54,Female,68.0,9,3,3,0,0.0
+USR-11131,2024-01-01,Treatment (B),Delta,Desktop,Paid Ads,55+,Female,166.0,7,1,0,0,0.0
+USR-11132,2024-03-08,Treatment (B),Kano,Mobile,Direct,18-24,Female,744.0,9,1,2,0,0.0
+USR-11133,2024-03-09,Treatment (B),Oyo,Mobile,Social Media,35-44,Female,585.0,9,0,0,0,0.0
+USR-11134,2024-02-01,Treatment (B),Rivers,Mobile,Social Media,35-44,Female,88.0,5,3,0,0,0.0
+USR-11135,2024-03-11,Treatment (B),Rivers,Mobile,Organic Search,35-44,Female,140.0,6,0,3,0,0.0
+USR-11136,2024-02-15,Treatment (B),Oyo,Desktop,Paid Ads,55+,Male,145.0,1,1,0,0,0.0
+USR-11137,2024-03-15,Treatment (B),Rivers,Desktop,Email Campaign,25-34,Male,258.0,1,1,3,0,0.0
+USR-11138,2024-02-26,Treatment (B),Abuja,Desktop,Paid Ads,35-44,Female,105.0,11,1,0,0,0.0
+USR-11139,2024-02-25,Treatment (B),Rivers,Mobile,Social Media,55+,Female,54.0,7,0,0,0,0.0
+USR-11140,2024-01-25,Treatment (B),Kaduna,Mobile,Paid Ads,18-24,Female,11.0,8,0,3,0,0.0
+USR-11141,2024-03-28,Treatment (B),Borno,Mobile,Social Media,35-44,Male,57.0,3,3,3,0,0.0
+USR-11142,2024-01-13,Treatment (B),Borno,Mobile,Social Media,18-24,Male,147.0,8,4,3,0,0.0
+USR-11143,2024-03-23,Treatment (B),Anambra,Mobile,Organic Search,55+,Male,156.0,7,0,3,0,0.0
+USR-11144,2024-01-02,Treatment (B),Lagos,Mobile,Organic Search,35-44,Male,106.0,11,1,2,0,0.0
+USR-11145,2024-01-21,Treatment (B),Abuja,Mobile,Email Campaign,18-24,Male,121.0,8,2,3,0,0.0
+USR-11146,2024-01-03,Treatment (B),Oyo,Mobile,Social Media,25-34,Male,916.0,12,0,1,0,0.0
+USR-11147,2024-01-04,Treatment (B),Lagos,Mobile,Email Campaign,18-24,Female,176.0,7,0,3,0,0.0
+USR-11148,2024-03-28,Treatment (B),Rivers,Mobile,Social Media,35-44,Female,174.0,4,4,2,0,0.0
+USR-11149,2024-03-19,Treatment (B),Abuja,Mobile,Organic Search,25-34,Male,90.0,5,0,4,1,34788.5
+USR-11150,2024-01-24,Treatment (B),Kaduna,Mobile,Organic Search,18-24,Female,116.0,3,1,1,0,0.0
+USR-11151,2024-03-04,Treatment (B),Enugu,Mobile,Email Campaign,55+,Female,47.0,6,3,0,0,0.0
+USR-11152,2024-01-19,Treatment (B),Kaduna,Desktop,Organic Search,18-24,Female,432.0,3,2,0,0,0.0
+USR-11153,2024-01-12,Treatment (B),Enugu,Mobile,Paid Ads,18-24,Male,137.0,7,4,0,0,0.0
+USR-11154,2024-02-22,Treatment (B),Kaduna,Tablet,Social Media,45-54,Male,25.0,8,1,2,0,0.0
+USR-11155,2024-03-11,Treatment (B),Borno,Desktop,Email Campaign,25-34,Female,24.0,11,4,1,0,0.0
+USR-11156,2024-02-23,Treatment (B),Delta,Mobile,Paid Ads,55+,Female,58.0,4,0,2,0,0.0
+USR-11157,2024-02-16,Treatment (B),Anambra,Mobile,Social Media,18-24,Male,519.0,1,0,3,0,0.0
+USR-11158,2024-01-18,Treatment (B),Anambra,Mobile,Social Media,18-24,Male,112.0,6,0,3,0,0.0
+USR-11159,2024-03-30,Treatment (B),Oyo,Mobile,Direct,45-54,Male,119.0,4,0,0,0,0.0
+USR-11160,2024-03-02,Treatment (B),Kano,Mobile,Organic Search,45-54,Male,160.0,12,0,2,0,0.0
+USR-11161,2024-02-23,Treatment (B),Borno,Desktop,Organic Search,25-34,Male,61.0,2,0,0,0,0.0
+USR-11162,2024-02-13,Treatment (B),Kano,Desktop,Paid Ads,25-34,Female,258.0,12,4,1,0,0.0
+USR-11163,2024-01-23,Treatment (B),Delta,Desktop,Organic Search,35-44,Male,129.0,1,3,0,0,0.0
+USR-11164,2024-03-14,Treatment (B),Anambra,Mobile,Paid Ads,45-54,Female,155.0,8,1,3,0,0.0
+USR-11165,2024-01-17,Treatment (B),Anambra,Mobile,Social Media,45-54,Female,711.0,5,5,1,0,0.0
+USR-11166,2024-01-10,Treatment (B),Rivers,Mobile,Organic Search,25-34,Male,316.0,12,5,2,0,0.0
+USR-11167,2024-01-14,Treatment (B),Delta,Mobile,Paid Ads,45-54,Male,153.0,6,1,0,0,0.0
+USR-11168,2024-01-14,Treatment (B),Abuja,Mobile,Direct,35-44,Male,40.0,5,0,4,1,19543.28
+USR-11169,2024-02-04,Treatment (B),Abuja,Mobile,Organic Search,35-44,Male,338.0,4,1,0,0,0.0
+USR-11170,2024-02-09,Treatment (B),Abuja,Tablet,Direct,18-24,Female,12.0,8,0,1,0,0.0
+USR-11171,2024-01-17,Treatment (B),Lagos,Tablet,Email Campaign,45-54,Female,107.0,6,2,2,0,0.0
+USR-11172,2024-03-02,Treatment (B),Abuja,Mobile,Direct,18-24,Female,177.0,3,0,2,0,0.0
+USR-11173,2024-01-12,Treatment (B),Borno,Desktop,Organic Search,35-44,Male,3.0,11,1,3,0,0.0
+USR-11174,2024-03-24,Treatment (B),Rivers,Desktop,Social Media,25-34,Female,209.0,9,1,2,0,0.0
+USR-11175,2024-03-20,Treatment (B),Anambra,Desktop,Email Campaign,45-54,Female,212.0,6,0,4,1,30837.05
+USR-11176,2024-03-13,Treatment (B),Enugu,Mobile,Paid Ads,25-34,Male,64.0,10,1,3,0,0.0
+USR-11177,2024-01-12,Treatment (B),Delta,Mobile,Organic Search,25-34,Female,294.0,5,1,3,0,0.0
+USR-11178,2024-02-15,Treatment (B),Delta,Mobile,Email Campaign,25-34,Female,43.0,3,0,2,0,0.0
+USR-11179,2024-01-18,Treatment (B),Abuja,Mobile,Paid Ads,35-44,Female,2.0,5,2,1,0,0.0
+USR-11180,2024-03-28,Treatment (B),Abuja,Tablet,Paid Ads,18-24,Male,203.0,5,1,3,0,0.0
+USR-11181,2024-02-22,Treatment (B),Kano,Mobile,Direct,55+,Female,63.0,6,0,4,1,27363.31
+USR-11182,2024-02-01,Treatment (B),Anambra,Mobile,Organic Search,55+,Female,243.0,1,2,4,1,25587.52
+USR-11183,2024-02-19,Treatment (B),Anambra,Mobile,Organic Search,35-44,Male,252.0,10,0,0,0,0.0
+USR-11184,2024-01-11,Treatment (B),Delta,Mobile,Email Campaign,45-54,Male,193.0,9,4,1,0,0.0
+USR-11185,2024-03-18,Treatment (B),Kano,Desktop,Paid Ads,45-54,Male,337.0,6,0,1,0,0.0
+USR-11186,2024-01-19,Treatment (B),Delta,Mobile,Paid Ads,18-24,Male,17.0,1,1,3,0,0.0
+USR-11187,2024-02-25,Treatment (B),Rivers,Mobile,Organic Search,55+,Female,15.0,1,4,1,0,0.0
+USR-11188,2024-02-02,Treatment (B),Delta,Mobile,Social Media,18-24,Female,94.0,11,1,4,1,14464.43
+USR-11189,2024-02-23,Treatment (B),Kano,Mobile,Organic Search,35-44,Male,297.0,5,3,1,0,0.0
+USR-11190,2024-02-08,Treatment (B),Anambra,Mobile,Email Campaign,25-34,Female,14.0,2,3,1,0,0.0
+USR-11191,2024-02-25,Treatment (B),Kano,Mobile,Paid Ads,45-54,Female,133.0,12,2,3,0,0.0
+USR-11192,2024-01-10,Treatment (B),Kaduna,Desktop,Direct,45-54,Female,14.0,9,2,2,0,0.0
+USR-11193,2024-02-10,Treatment (B),Borno,Mobile,Email Campaign,35-44,Male,285.0,8,4,1,0,0.0
+USR-11194,2024-01-17,Treatment (B),Abuja,Desktop,Paid Ads,35-44,Female,9.0,1,5,4,1,18582.33
+USR-11195,2024-03-10,Treatment (B),Delta,Mobile,Direct,18-24,Male,93.0,12,5,1,0,0.0
+USR-11196,2024-01-02,Treatment (B),Kano,Mobile,Social Media,35-44,Male,48.0,4,5,2,0,0.0
+USR-11197,2024-03-04,Treatment (B),Kaduna,Desktop,Organic Search,35-44,Female,293.0,9,3,0,0,0.0
+USR-11198,2024-01-15,Treatment (B),Delta,Mobile,Email Campaign,35-44,Female,93.0,7,1,2,0,0.0
+USR-11199,2024-03-25,Treatment (B),Kano,Mobile,Email Campaign,25-34,Female,70.0,3,1,1,0,0.0
+USR-11200,2024-02-22,Treatment (B),Enugu,Mobile,Direct,18-24,Female,46.0,2,0,0,0,0.0
+USR-11201,2024-03-26,Treatment (B),Abuja,Mobile,Direct,55+,Male,695.0,8,1,3,0,0.0
+USR-11202,2024-03-01,Treatment (B),Oyo,Desktop,Social Media,25-34,Female,80.0,9,0,0,0,0.0
+USR-11203,2024-01-01,Treatment (B),Abuja,Mobile,Paid Ads,45-54,Female,24.0,11,2,2,0,0.0
+USR-11204,2024-02-23,Treatment (B),Kaduna,Desktop,Direct,35-44,Male,126.0,11,0,3,0,0.0
+USR-11205,2024-03-07,Treatment (B),Rivers,Mobile,Paid Ads,18-24,Male,159.0,3,2,3,0,0.0
+USR-11206,2024-03-19,Treatment (B),Borno,Mobile,Social Media,55+,Female,13.0,4,1,1,0,0.0
+USR-11207,2024-02-21,Treatment (B),Enugu,Desktop,Direct,45-54,Male,50.0,11,0,2,0,0.0
+USR-11208,2024-02-20,Treatment (B),Kaduna,Mobile,Paid Ads,25-34,Male,311.0,3,1,2,0,0.0
+USR-11209,2024-03-16,Treatment (B),Oyo,Desktop,Social Media,35-44,Male,145.0,2,0,0,0,0.0
+USR-11210,2024-02-28,Treatment (B),Kano,Mobile,Direct,18-24,Female,28.0,1,2,0,0,0.0
+USR-11211,2024-02-18,Treatment (B),Kaduna,Mobile,Social Media,35-44,Male,57.0,4,2,3,0,0.0
+USR-11212,2024-01-14,Treatment (B),Oyo,Mobile,Email Campaign,18-24,Female,60.0,11,0,3,0,0.0
+USR-11213,2024-01-24,Treatment (B),Abuja,Mobile,Direct,18-24,Male,179.0,5,0,4,1,14209.43
+USR-11214,2024-03-03,Treatment (B),Abuja,Mobile,Email Campaign,25-34,Male,0.0,8,2,1,0,0.0
+USR-11215,2024-01-24,Treatment (B),Abuja,Mobile,Paid Ads,45-54,Female,9.0,11,4,3,0,0.0
+USR-11216,2024-02-13,Treatment (B),Oyo,Mobile,Social Media,55+,Female,221.0,1,0,4,1,30728.76
+USR-11217,2024-02-02,Treatment (B),Kaduna,Mobile,Direct,55+,Female,329.0,3,1,4,1,28213.34
+USR-11218,2024-01-28,Treatment (B),Abuja,Mobile,Organic Search,55+,Male,68.0,9,2,4,1,13829.39
+USR-11219,2024-01-17,Treatment (B),Kaduna,Mobile,Social Media,18-24,Male,80.0,4,0,2,0,0.0
+USR-11220,2024-03-04,Treatment (B),Oyo,Mobile,Social Media,18-24,Male,333.0,9,2,1,0,0.0
+USR-11221,2024-02-05,Treatment (B),Enugu,Mobile,Paid Ads,25-34,Male,280.0,4,2,3,0,0.0
+USR-11222,2024-02-27,Treatment (B),Enugu,Mobile,Direct,35-44,Male,102.0,4,4,1,0,0.0
+USR-11223,2024-02-15,Treatment (B),Enugu,Mobile,Email Campaign,35-44,Female,85.0,10,0,0,0,0.0
+USR-11224,2024-02-22,Treatment (B),Kaduna,Desktop,Organic Search,45-54,Male,17.0,1,4,0,0,0.0
+USR-11225,2024-01-24,Treatment (B),Oyo,Mobile,Direct,35-44,Male,123.0,2,0,1,0,0.0
+USR-11226,2024-01-02,Treatment (B),Kaduna,Mobile,Social Media,35-44,Male,180.0,6,0,1,0,0.0
+USR-11227,2024-01-28,Treatment (B),Kaduna,Mobile,Direct,35-44,Female,1.0,9,0,0,0,0.0
+USR-11228,2024-02-23,Treatment (B),Anambra,Mobile,Direct,35-44,Female,225.0,11,0,3,0,0.0
+USR-11229,2024-02-23,Treatment (B),Enugu,Mobile,Email Campaign,25-34,Male,609.0,8,1,3,0,0.0
+USR-11230,2024-01-03,Treatment (B),Abuja,Mobile,Social Media,55+,Male,542.0,7,0,0,0,0.0
+USR-11231,2024-03-09,Treatment (B),Borno,Tablet,Paid Ads,35-44,Male,64.0,7,0,4,1,26434.05
+USR-11232,2024-02-14,Treatment (B),Anambra,Mobile,Organic Search,18-24,Male,9.0,7,2,0,0,0.0
+USR-11233,2024-03-04,Treatment (B),Enugu,Mobile,Email Campaign,45-54,Female,566.0,7,0,3,0,0.0
+USR-11234,2024-02-11,Treatment (B),Abuja,Desktop,Direct,18-24,Male,102.0,1,3,0,0,0.0
+USR-11235,2024-01-01,Treatment (B),Enugu,Mobile,Organic Search,25-34,Female,42.0,6,3,1,0,0.0
+USR-11236,2024-02-12,Treatment (B),Lagos,Mobile,Organic Search,18-24,Male,83.0,5,0,4,1,31433.02
+USR-11237,2024-02-10,Treatment (B),Borno,Desktop,Paid Ads,35-44,Female,263.0,3,1,0,0,0.0
+USR-11238,2024-03-25,Treatment (B),Kano,Desktop,Paid Ads,45-54,Female,311.0,9,1,2,0,0.0
+USR-11239,2024-02-15,Treatment (B),Delta,Tablet,Email Campaign,45-54,Male,43.0,5,2,2,0,0.0
+USR-11240,2024-01-02,Treatment (B),Anambra,Desktop,Social Media,25-34,Female,115.0,2,5,0,0,0.0
+USR-11241,2024-03-08,Treatment (B),Rivers,Mobile,Paid Ads,25-34,Female,44.0,6,0,2,0,0.0
+USR-11242,2024-02-16,Treatment (B),Anambra,Desktop,Email Campaign,45-54,Female,168.0,9,0,0,0,0.0
+USR-11243,2024-01-22,Treatment (B),Enugu,Tablet,Direct,55+,Male,26.0,7,0,0,0,0.0
+USR-11244,2024-02-28,Treatment (B),Oyo,Tablet,Direct,18-24,Male,242.0,2,2,0,0,0.0
+USR-11245,2024-02-15,Treatment (B),Kano,Mobile,Paid Ads,55+,Male,186.0,5,0,2,0,0.0
+USR-11246,2024-01-13,Treatment (B),Enugu,Mobile,Paid Ads,55+,Male,225.0,6,0,0,0,0.0
+USR-11247,2024-03-18,Treatment (B),Lagos,Mobile,Paid Ads,25-34,Male,398.0,7,0,0,0,0.0
+USR-11248,2024-01-07,Treatment (B),Delta,Mobile,Organic Search,18-24,Female,83.0,2,0,4,1,21547.81
+USR-11249,2024-02-21,Treatment (B),Lagos,Mobile,Social Media,18-24,Female,56.0,5,0,2,0,0.0
+USR-11250,2024-02-06,Treatment (B),Enugu,Mobile,Social Media,35-44,Female,3.0,3,2,1,0,0.0
+USR-11251,2024-02-09,Treatment (B),Borno,Mobile,Organic Search,18-24,Male,74.0,12,1,4,1,12681.41
+USR-11252,2024-03-01,Treatment (B),Rivers,Mobile,Organic Search,25-34,Male,24.0,8,0,0,0,0.0
+USR-11253,2024-03-17,Treatment (B),Enugu,Mobile,Social Media,35-44,Female,122.0,3,2,3,0,0.0
+USR-11254,2024-01-03,Treatment (B),Kaduna,Tablet,Direct,18-24,Female,136.0,4,1,0,0,0.0
+USR-11255,2024-01-13,Treatment (B),Borno,Desktop,Email Campaign,25-34,Female,2.0,3,2,2,0,0.0
+USR-11256,2024-03-03,Treatment (B),Oyo,Desktop,Email Campaign,45-54,Female,596.0,6,5,0,0,0.0
+USR-11257,2024-03-17,Treatment (B),Oyo,Mobile,Organic Search,35-44,Male,204.0,6,3,2,0,0.0
+USR-11258,2024-01-19,Treatment (B),Delta,Mobile,Direct,18-24,Male,268.0,7,3,2,0,0.0
+USR-11259,2024-01-25,Treatment (B),Kaduna,Mobile,Social Media,55+,Female,133.0,7,0,2,0,0.0
+USR-11260,2024-03-08,Treatment (B),Enugu,Mobile,Email Campaign,55+,Female,24.0,8,5,4,1,26919.32
+USR-11261,2024-01-25,Treatment (B),Kano,Mobile,Email Campaign,35-44,Male,23.0,7,4,0,0,0.0
+USR-11262,2024-02-14,Treatment (B),Lagos,Mobile,Email Campaign,55+,Male,3.0,8,1,2,0,0.0
+USR-11263,2024-02-07,Treatment (B),Oyo,Mobile,Organic Search,45-54,Female,267.0,3,1,0,0,0.0
+USR-11264,2024-01-06,Treatment (B),Borno,Mobile,Social Media,35-44,Female,77.0,2,2,0,0,0.0
+USR-11265,2024-01-01,Treatment (B),Rivers,Mobile,Direct,18-24,Male,0.0,5,0,1,0,0.0
+USR-11266,2024-01-20,Treatment (B),Lagos,Mobile,Email Campaign,35-44,Female,187.0,9,2,2,0,0.0
+USR-11267,2024-01-05,Treatment (B),Abuja,Desktop,Social Media,25-34,Male,338.0,2,0,4,1,26230.42
+USR-11268,2024-03-17,Treatment (B),Delta,Desktop,Social Media,45-54,Male,412.0,2,3,3,0,0.0
+USR-11269,2024-01-18,Treatment (B),Oyo,Mobile,Paid Ads,35-44,Female,273.0,3,2,0,0,0.0
+USR-11270,2024-01-24,Treatment (B),Enugu,Mobile,Email Campaign,35-44,Male,91.0,10,4,1,0,0.0
+USR-11271,2024-03-28,Treatment (B),Enugu,Desktop,Paid Ads,18-24,Male,12.0,8,2,1,0,0.0
+USR-11272,2024-01-04,Treatment (B),Kaduna,Mobile,Paid Ads,45-54,Male,51.0,7,1,3,0,0.0
+USR-11273,2024-03-20,Treatment (B),Enugu,Mobile,Social Media,55+,Female,248.0,4,1,1,0,0.0
+USR-11274,2024-02-29,Treatment (B),Anambra,Desktop,Email Campaign,18-24,Female,11.0,7,0,2,0,0.0
+USR-11275,2024-02-07,Treatment (B),Anambra,Mobile,Organic Search,18-24,Male,515.0,11,0,2,0,0.0
+USR-11276,2024-01-07,Treatment (B),Borno,Mobile,Email Campaign,18-24,Male,855.0,10,2,2,0,0.0
+USR-11277,2024-01-20,Treatment (B),Rivers,Mobile,Direct,45-54,Male,592.0,11,1,4,1,10488.6
+USR-11278,2024-03-18,Treatment (B),Oyo,Mobile,Organic Search,45-54,Female,39.0,4,0,0,0,0.0
+USR-11279,2024-01-08,Treatment (B),Abuja,Mobile,Social Media,25-34,Male,175.0,1,3,1,0,0.0
+USR-11280,2024-02-26,Treatment (B),Abuja,Mobile,Paid Ads,25-34,Female,155.0,9,0,2,0,0.0
+USR-11281,2024-03-30,Treatment (B),Borno,Mobile,Social Media,18-24,Male,300.0,12,2,0,0,0.0
+USR-11282,2024-03-26,Treatment (B),Anambra,Mobile,Paid Ads,35-44,Male,88.0,2,4,1,0,0.0
+USR-11283,2024-01-16,Treatment (B),Oyo,Mobile,Organic Search,45-54,Male,54.0,7,0,0,0,0.0
+USR-11284,2024-01-06,Treatment (B),Borno,Mobile,Direct,35-44,Male,449.0,11,3,2,0,0.0
+USR-11285,2024-03-05,Treatment (B),Kaduna,Tablet,Paid Ads,45-54,Male,114.0,3,0,3,0,0.0
+USR-11286,2024-02-15,Treatment (B),Rivers,Mobile,Direct,45-54,Female,221.0,3,2,4,1,15960.93
+USR-11287,2024-02-20,Treatment (B),Borno,Mobile,Social Media,35-44,Female,29.0,11,0,4,1,14101.29
+USR-11288,2024-03-05,Treatment (B),Abuja,Desktop,Paid Ads,45-54,Female,26.0,10,2,2,0,0.0
+USR-11289,2024-01-09,Treatment (B),Anambra,Mobile,Email Campaign,55+,Female,136.0,6,1,3,0,0.0
+USR-11290,2024-02-11,Treatment (B),Lagos,Mobile,Social Media,25-34,Male,125.0,2,1,2,0,0.0
+USR-11291,2024-02-23,Treatment (B),Rivers,Tablet,Social Media,18-24,Female,14.0,3,2,1,0,0.0
+USR-11292,2024-03-18,Treatment (B),Abuja,Mobile,Email Campaign,18-24,Male,296.0,12,0,2,0,0.0
+USR-11293,2024-03-12,Treatment (B),Lagos,Desktop,Email Campaign,18-24,Female,142.0,7,0,2,0,0.0
+USR-11294,2024-03-08,Treatment (B),Rivers,Mobile,Paid Ads,45-54,Female,8.0,4,0,0,0,0.0
+USR-11295,2024-02-22,Treatment (B),Rivers,Mobile,Organic Search,18-24,Male,106.0,3,3,1,0,0.0
+USR-11296,2024-03-08,Treatment (B),Borno,Mobile,Organic Search,35-44,Male,9.0,12,4,2,0,0.0
+USR-11297,2024-03-12,Treatment (B),Delta,Mobile,Social Media,55+,Female,715.0,9,0,2,0,0.0
+USR-11298,2024-03-07,Treatment (B),Kano,Desktop,Paid Ads,45-54,Female,346.0,2,1,0,0,0.0
+USR-11299,2024-02-07,Treatment (B),Oyo,Mobile,Paid Ads,25-34,Male,582.0,9,0,0,0,0.0
+USR-11300,2024-03-14,Treatment (B),Oyo,Mobile,Email Campaign,18-24,Female,544.0,3,5,0,0,0.0
+USR-11301,2024-01-15,Treatment (B),Rivers,Desktop,Direct,55+,Male,224.0,10,0,2,0,0.0
+USR-11302,2024-01-08,Treatment (B),Borno,Mobile,Email Campaign,18-24,Male,152.0,7,0,1,0,0.0
+USR-11303,2024-03-19,Treatment (B),Kano,Mobile,Email Campaign,18-24,Male,103.0,2,3,2,0,0.0
+USR-11304,2024-03-02,Treatment (B),Lagos,Mobile,Organic Search,45-54,Female,14.0,10,4,3,0,0.0
+USR-11305,2024-03-02,Treatment (B),Kano,Mobile,Organic Search,18-24,Male,715.0,9,0,1,0,0.0
+USR-11306,2024-03-09,Treatment (B),Oyo,Desktop,Social Media,18-24,Female,283.0,1,2,3,0,0.0
+USR-11307,2024-02-25,Treatment (B),Borno,Desktop,Organic Search,55+,Female,518.0,7,2,2,0,0.0
+USR-11308,2024-01-25,Treatment (B),Enugu,Mobile,Organic Search,45-54,Male,133.0,10,5,1,0,0.0
+USR-11309,2024-03-09,Treatment (B),Kaduna,Mobile,Organic Search,25-34,Male,255.0,10,0,1,0,0.0
+USR-11310,2024-02-06,Treatment (B),Borno,Mobile,Organic Search,25-34,Female,117.0,2,0,1,0,0.0
+USR-11311,2024-01-16,Treatment (B),Lagos,Mobile,Direct,25-34,Female,51.0,3,1,1,0,0.0
+USR-11312,2024-01-29,Treatment (B),Abuja,Mobile,Direct,25-34,Female,198.0,12,3,3,0,0.0
+USR-11313,2024-02-10,Treatment (B),Delta,Desktop,Email Campaign,55+,Male,150.0,11,0,3,0,0.0
+USR-11314,2024-03-03,Treatment (B),Anambra,Mobile,Organic Search,35-44,Female,124.0,12,4,4,1,38961.08
+USR-11315,2024-01-19,Treatment (B),Oyo,Mobile,Social Media,55+,Male,2.0,12,1,0,0,0.0
+USR-11316,2024-02-05,Treatment (B),Lagos,Tablet,Paid Ads,45-54,Female,469.0,1,1,0,0,0.0
+USR-11317,2024-02-18,Treatment (B),Borno,Mobile,Organic Search,18-24,Male,181.0,10,0,0,0,0.0
+USR-11318,2024-02-09,Treatment (B),Enugu,Mobile,Social Media,25-34,Male,70.0,11,1,0,0,0.0
+USR-11319,2024-02-03,Treatment (B),Lagos,Mobile,Email Campaign,18-24,Female,235.0,6,4,4,1,17487.88
+USR-11320,2024-01-08,Treatment (B),Borno,Mobile,Organic Search,35-44,Female,118.0,10,1,1,0,0.0
+USR-11321,2024-02-03,Treatment (B),Abuja,Mobile,Email Campaign,55+,Male,23.0,10,2,2,0,0.0
+USR-11322,2024-02-05,Treatment (B),Kano,Tablet,Paid Ads,25-34,Male,91.0,1,0,2,0,0.0
+USR-11323,2024-02-05,Treatment (B),Abuja,Tablet,Direct,35-44,Male,900.0,7,0,4,1,20637.87
+USR-11324,2024-02-03,Treatment (B),Kaduna,Mobile,Email Campaign,55+,Male,258.0,5,1,1,0,0.0
+USR-11325,2024-03-12,Treatment (B),Kano,Mobile,Organic Search,45-54,Male,90.0,1,5,1,0,0.0
+USR-11326,2024-02-26,Treatment (B),Rivers,Mobile,Direct,18-24,Male,451.0,10,1,3,0,0.0
+USR-11327,2024-03-20,Treatment (B),Kano,Mobile,Email Campaign,35-44,Female,155.0,3,0,0,0,0.0
+USR-11328,2024-01-30,Treatment (B),Lagos,Mobile,Organic Search,25-34,Female,279.0,8,1,0,0,0.0
+USR-11329,2024-01-31,Treatment (B),Lagos,Tablet,Email Campaign,35-44,Male,149.0,6,1,0,0,0.0
+USR-11330,2024-02-17,Treatment (B),Kaduna,Mobile,Direct,45-54,Male,192.0,2,0,1,0,0.0
+USR-11331,2024-02-22,Treatment (B),Enugu,Mobile,Paid Ads,35-44,Male,38.0,6,1,1,0,0.0
+USR-11332,2024-03-16,Treatment (B),Kaduna,Mobile,Email Campaign,55+,Male,19.0,6,0,3,0,0.0
+USR-11333,2024-03-15,Treatment (B),Lagos,Mobile,Social Media,35-44,Female,45.0,12,1,4,1,17740.19
+USR-11334,2024-03-24,Treatment (B),Kaduna,Desktop,Paid Ads,55+,Male,541.0,12,0,2,0,0.0
+USR-11335,2024-03-09,Treatment (B),Abuja,Tablet,Social Media,55+,Female,103.0,10,1,2,0,0.0
+USR-11336,2024-02-04,Treatment (B),Abuja,Desktop,Direct,18-24,Female,131.0,11,1,1,0,0.0
+USR-11337,2024-01-15,Treatment (B),Rivers,Desktop,Email Campaign,25-34,Male,60.0,6,0,1,0,0.0
+USR-11338,2024-03-24,Treatment (B),Rivers,Mobile,Paid Ads,35-44,Male,404.0,9,1,3,0,0.0
+USR-11339,2024-02-22,Treatment (B),Delta,Mobile,Paid Ads,45-54,Male,402.0,3,4,0,0,0.0
+USR-11340,2024-02-23,Treatment (B),Borno,Mobile,Direct,35-44,Female,273.0,6,0,0,0,0.0
+USR-11341,2024-01-02,Treatment (B),Anambra,Tablet,Direct,45-54,Female,124.0,4,3,3,0,0.0
+USR-11342,2024-01-05,Treatment (B),Kano,Mobile,Email Campaign,55+,Female,161.0,8,2,0,0,0.0
+USR-11343,2024-02-15,Treatment (B),Enugu,Mobile,Social Media,18-24,Male,73.0,9,4,3,0,0.0
+USR-11344,2024-02-13,Treatment (B),Kano,Mobile,Direct,25-34,Female,42.0,2,0,4,1,27033.71
+USR-11345,2024-03-21,Treatment (B),Borno,Mobile,Organic Search,18-24,Male,13.0,6,4,3,0,0.0
+USR-11346,2024-03-16,Treatment (B),Delta,Desktop,Paid Ads,35-44,Female,127.0,12,0,0,0,0.0
+USR-11347,2024-02-26,Treatment (B),Anambra,Mobile,Organic Search,55+,Female,300.0,11,1,1,0,0.0
+USR-11348,2024-01-07,Treatment (B),Kano,Mobile,Direct,35-44,Female,73.0,2,0,1,0,0.0
+USR-11349,2024-01-23,Treatment (B),Borno,Mobile,Direct,55+,Female,265.0,7,0,1,0,0.0
+USR-11350,2024-02-14,Treatment (B),Kano,Mobile,Social Media,45-54,Female,30.0,10,3,1,0,0.0
+USR-11351,2024-02-03,Treatment (B),Oyo,Mobile,Email Campaign,35-44,Female,139.0,4,3,0,0,0.0
+USR-11352,2024-03-06,Treatment (B),Borno,Desktop,Social Media,35-44,Male,100.0,4,1,4,1,24155.25
+USR-11353,2024-01-04,Treatment (B),Kano,Mobile,Organic Search,55+,Female,0.0,4,0,3,0,0.0
+USR-11354,2024-02-28,Treatment (B),Kaduna,Mobile,Direct,45-54,Female,133.0,9,0,4,1,17058.56
+USR-11355,2024-02-05,Treatment (B),Oyo,Desktop,Organic Search,45-54,Female,651.0,8,0,3,0,0.0
+USR-11356,2024-02-28,Treatment (B),Abuja,Tablet,Organic Search,25-34,Female,65.0,6,0,1,0,0.0
+USR-11357,2024-03-07,Treatment (B),Anambra,Mobile,Organic Search,35-44,Female,47.0,1,1,4,1,26974.67
+USR-11358,2024-02-18,Treatment (B),Kaduna,Mobile,Direct,18-24,Female,244.0,11,0,0,0,0.0
+USR-11359,2024-01-26,Treatment (B),Rivers,Mobile,Email Campaign,45-54,Male,99.0,3,2,0,0,0.0
+USR-11360,2024-01-23,Treatment (B),Abuja,Tablet,Social Media,18-24,Male,71.0,8,1,0,0,0.0
+USR-11361,2024-03-08,Treatment (B),Lagos,Mobile,Email Campaign,55+,Male,305.0,10,0,1,0,0.0
+USR-11362,2024-02-15,Treatment (B),Kano,Desktop,Social Media,35-44,Female,83.0,8,2,1,0,0.0
+USR-11363,2024-02-01,Treatment (B),Anambra,Mobile,Organic Search,25-34,Male,296.0,5,1,1,0,0.0
+USR-11364,2024-03-02,Treatment (B),Enugu,Mobile,Paid Ads,35-44,Female,253.0,6,2,2,0,0.0
+USR-11365,2024-02-22,Treatment (B),Delta,Mobile,Social Media,18-24,Male,161.0,9,0,3,0,0.0
+USR-11366,2024-02-21,Treatment (B),Lagos,Mobile,Email Campaign,35-44,Female,15.0,7,0,1,0,0.0
+USR-11367,2024-02-27,Treatment (B),Oyo,Desktop,Email Campaign,45-54,Female,222.0,6,1,0,0,0.0
+USR-11368,2024-03-19,Treatment (B),Enugu,Mobile,Social Media,55+,Male,273.0,11,0,3,0,0.0
+USR-11369,2024-01-12,Treatment (B),Kaduna,Mobile,Direct,18-24,Female,547.0,1,3,4,1,11435.25
+USR-11370,2024-01-21,Treatment (B),Kaduna,Desktop,Direct,18-24,Female,55.0,9,0,1,0,0.0
+USR-11371,2024-02-01,Treatment (B),Anambra,Mobile,Social Media,35-44,Female,63.0,6,0,0,0,0.0
+USR-11372,2024-01-06,Treatment (B),Lagos,Mobile,Organic Search,55+,Male,256.0,7,2,4,1,38163.17
+USR-11373,2024-01-16,Treatment (B),Kano,Mobile,Organic Search,25-34,Female,83.0,12,0,0,0,0.0
+USR-11374,2024-02-23,Treatment (B),Enugu,Mobile,Social Media,35-44,Female,316.0,2,0,2,0,0.0
+USR-11375,2024-01-25,Treatment (B),Lagos,Mobile,Direct,55+,Female,226.0,2,2,2,0,0.0
+USR-11376,2024-01-13,Treatment (B),Borno,Desktop,Email Campaign,45-54,Female,457.0,1,0,1,0,0.0
+USR-11377,2024-03-12,Treatment (B),Oyo,Tablet,Direct,45-54,Male,235.0,7,0,3,0,0.0
+USR-11378,2024-02-17,Treatment (B),Oyo,Mobile,Direct,55+,Male,58.0,1,5,2,0,0.0
+USR-11379,2024-02-17,Treatment (B),Anambra,Desktop,Paid Ads,25-34,Female,39.0,1,0,0,0,0.0
+USR-11380,2024-01-22,Treatment (B),Delta,Mobile,Email Campaign,35-44,Male,74.0,11,5,0,0,0.0
+USR-11381,2024-03-07,Treatment (B),Rivers,Desktop,Paid Ads,55+,Male,350.0,3,1,3,0,0.0
+USR-11382,2024-01-05,Treatment (B),Borno,Desktop,Organic Search,45-54,Male,234.0,5,2,3,0,0.0
+USR-11383,2024-03-03,Treatment (B),Kaduna,Desktop,Direct,45-54,Female,529.0,5,2,2,0,0.0
+USR-11384,2024-01-11,Treatment (B),Anambra,Mobile,Social Media,35-44,Male,86.0,8,1,3,0,0.0
+USR-11385,2024-01-22,Treatment (B),Abuja,Mobile,Organic Search,45-54,Male,278.0,1,0,2,0,0.0
+USR-11386,2024-03-08,Treatment (B),Rivers,Mobile,Organic Search,18-24,Female,87.0,8,0,4,1,47634.31
+USR-11387,2024-02-07,Treatment (B),Delta,Mobile,Direct,45-54,Male,329.0,5,0,4,1,8298.07
+USR-11388,2024-01-27,Treatment (B),Oyo,Mobile,Direct,35-44,Female,220.0,3,0,1,0,0.0
+USR-11389,2024-01-18,Treatment (B),Borno,Tablet,Email Campaign,55+,Female,142.0,8,1,3,0,0.0
+USR-11390,2024-01-01,Treatment (B),Kano,Mobile,Paid Ads,18-24,Male,10.0,3,0,0,0,0.0
+USR-11391,2024-03-17,Treatment (B),Oyo,Desktop,Social Media,18-24,Female,228.0,6,0,2,0,0.0
+USR-11392,2024-02-24,Treatment (B),Kano,Mobile,Direct,25-34,Male,36.0,1,4,0,0,0.0
+USR-11393,2024-01-26,Treatment (B),Borno,Desktop,Email Campaign,55+,Female,145.0,5,1,2,0,0.0
+USR-11394,2024-03-07,Treatment (B),Abuja,Mobile,Organic Search,25-34,Male,25.0,5,1,0,0,0.0
+USR-11395,2024-03-19,Treatment (B),Borno,Mobile,Paid Ads,35-44,Female,31.0,10,1,3,0,0.0
+USR-11396,2024-01-19,Treatment (B),Delta,Mobile,Organic Search,25-34,Female,62.0,2,4,2,0,0.0
+USR-11397,2024-02-24,Treatment (B),Kano,Mobile,Organic Search,35-44,Male,201.0,1,0,3,0,0.0
+USR-11398,2024-03-01,Treatment (B),Delta,Mobile,Direct,18-24,Male,52.0,7,0,1,0,0.0
+USR-11399,2024-03-22,Treatment (B),Kaduna,Mobile,Direct,35-44,Female,153.0,10,3,3,0,0.0
+USR-11400,2024-03-28,Treatment (B),Oyo,Desktop,Paid Ads,55+,Male,426.0,12,2,4,1,18165.25
+USR-11401,2024-03-26,Treatment (B),Abuja,Mobile,Paid Ads,35-44,Male,202.0,6,3,4,1,6102.0
+USR-11402,2024-01-02,Treatment (B),Kaduna,Desktop,Social Media,55+,Female,66.0,4,0,0,0,0.0
+USR-11403,2024-02-02,Treatment (B),Rivers,Mobile,Direct,25-34,Male,175.0,5,0,3,0,0.0
+USR-11404,2024-03-30,Treatment (B),Anambra,Desktop,Direct,35-44,Male,237.0,5,1,1,0,0.0
+USR-11405,2024-03-21,Treatment (B),Oyo,Mobile,Organic Search,55+,Female,13.0,12,4,3,0,0.0
+USR-11406,2024-01-20,Treatment (B),Delta,Mobile,Paid Ads,55+,Female,61.0,1,0,2,0,0.0
+USR-11407,2024-01-08,Treatment (B),Kano,Desktop,Social Media,18-24,Male,208.0,2,0,2,0,0.0
+USR-11408,2024-02-12,Treatment (B),Kaduna,Mobile,Direct,35-44,Female,10.0,4,2,2,0,0.0
+USR-11409,2024-02-21,Treatment (B),Kaduna,Desktop,Social Media,55+,Female,520.0,6,1,3,0,0.0
+USR-11410,2024-01-23,Treatment (B),Enugu,Desktop,Organic Search,18-24,Male,200.0,9,0,0,0,0.0
+USR-11411,2024-01-01,Treatment (B),Delta,Mobile,Direct,25-34,Female,40.0,7,0,2,0,0.0
+USR-11412,2024-01-12,Treatment (B),Oyo,Mobile,Email Campaign,18-24,Male,250.0,10,3,4,1,24673.55
+USR-11413,2024-03-16,Treatment (B),Borno,Desktop,Organic Search,18-24,Female,59.0,3,2,0,0,0.0
+USR-11414,2024-02-01,Treatment (B),Lagos,Desktop,Organic Search,25-34,Female,102.0,8,0,2,0,0.0
+USR-11415,2024-01-18,Treatment (B),Oyo,Desktop,Social Media,25-34,Male,13.0,7,2,0,0,0.0
+USR-11416,2024-03-30,Treatment (B),Borno,Mobile,Social Media,25-34,Male,36.0,4,0,0,0,0.0
+USR-11417,2024-03-21,Treatment (B),Delta,Mobile,Paid Ads,35-44,Female,22.0,6,2,1,0,0.0
+USR-11418,2024-02-14,Treatment (B),Kano,Mobile,Direct,45-54,Male,241.0,10,0,2,0,0.0
+USR-11419,2024-02-03,Treatment (B),Oyo,Mobile,Direct,55+,Female,99.0,5,0,2,0,0.0
+USR-11420,2024-03-16,Treatment (B),Rivers,Mobile,Organic Search,18-24,Female,91.0,11,0,0,0,0.0
+USR-11421,2024-01-02,Treatment (B),Kaduna,Mobile,Paid Ads,55+,Female,41.0,6,2,2,0,0.0
+USR-11422,2024-01-21,Treatment (B),Kano,Mobile,Email Campaign,35-44,Female,56.0,2,0,1,0,0.0
+USR-11423,2024-02-21,Treatment (B),Delta,Mobile,Organic Search,45-54,Female,192.0,8,1,2,0,0.0
+USR-11424,2024-02-08,Treatment (B),Delta,Desktop,Email Campaign,35-44,Female,167.0,8,2,4,1,16553.22
+USR-11425,2024-02-21,Treatment (B),Lagos,Tablet,Social Media,55+,Male,165.0,7,2,3,0,0.0
+USR-11426,2024-01-26,Treatment (B),Borno,Mobile,Direct,25-34,Female,188.0,10,5,3,0,0.0
+USR-11427,2024-01-19,Treatment (B),Borno,Desktop,Social Media,35-44,Female,3.0,1,5,1,0,0.0
+USR-11428,2024-02-09,Treatment (B),Kaduna,Mobile,Social Media,45-54,Male,52.0,3,0,0,0,0.0
+USR-11429,2024-02-17,Treatment (B),Abuja,Mobile,Social Media,45-54,Male,221.0,4,0,2,0,0.0
+USR-11430,2024-03-01,Treatment (B),Lagos,Mobile,Email Campaign,18-24,Female,68.0,11,0,0,0,0.0
+USR-11431,2024-02-11,Treatment (B),Enugu,Desktop,Social Media,18-24,Male,164.0,6,2,0,0,0.0
+USR-11432,2024-03-26,Treatment (B),Oyo,Desktop,Paid Ads,55+,Male,528.0,2,0,4,1,18890.93
+USR-11433,2024-01-01,Treatment (B),Borno,Mobile,Direct,25-34,Female,30.0,6,0,1,0,0.0
+USR-11434,2024-02-08,Treatment (B),Borno,Mobile,Paid Ads,18-24,Female,240.0,3,1,0,0,0.0
+USR-11435,2024-03-02,Treatment (B),Enugu,Mobile,Paid Ads,25-34,Male,41.0,5,0,2,0,0.0
+USR-11436,2024-01-11,Treatment (B),Lagos,Mobile,Paid Ads,25-34,Male,217.0,11,1,0,0,0.0
+USR-11437,2024-01-17,Treatment (B),Kaduna,Desktop,Organic Search,45-54,Female,94.0,1,0,4,1,8185.59
+USR-11438,2024-02-08,Treatment (B),Borno,Mobile,Paid Ads,18-24,Female,108.0,11,1,2,0,0.0
+USR-11439,2024-02-12,Treatment (B),Enugu,Mobile,Organic Search,55+,Female,92.0,8,1,2,0,0.0
+USR-11440,2024-01-11,Treatment (B),Anambra,Tablet,Organic Search,25-34,Female,38.0,9,2,3,0,0.0
+USR-11441,2024-02-28,Treatment (B),Kano,Mobile,Direct,35-44,Male,679.0,10,2,4,1,25571.17
+USR-11442,2024-03-17,Treatment (B),Enugu,Mobile,Email Campaign,18-24,Male,2.0,8,1,0,0,0.0
+USR-11443,2024-02-15,Treatment (B),Kaduna,Mobile,Email Campaign,35-44,Female,17.0,1,1,0,0,0.0
+USR-11444,2024-03-09,Treatment (B),Enugu,Mobile,Email Campaign,35-44,Female,443.0,10,0,2,0,0.0
+USR-11445,2024-02-05,Treatment (B),Enugu,Mobile,Organic Search,55+,Male,54.0,12,0,1,0,0.0
+USR-11446,2024-03-13,Treatment (B),Kaduna,Tablet,Direct,25-34,Female,231.0,12,3,4,1,36071.46
+USR-11447,2024-01-13,Treatment (B),Delta,Mobile,Email Campaign,35-44,Male,183.0,10,5,2,0,0.0
+USR-11448,2024-02-21,Treatment (B),Enugu,Mobile,Organic Search,35-44,Female,225.0,12,0,4,1,32942.36
+USR-11449,2024-03-14,Treatment (B),Lagos,Mobile,Email Campaign,18-24,Female,40.0,7,5,2,0,0.0
+USR-11450,2024-01-07,Treatment (B),Oyo,Tablet,Direct,55+,Female,242.0,4,2,4,1,14537.99
+USR-11451,2024-03-26,Treatment (B),Kaduna,Mobile,Social Media,45-54,Male,57.0,12,2,0,0,0.0
+USR-11452,2024-03-25,Treatment (B),Lagos,Mobile,Social Media,35-44,Male,12.0,7,0,2,0,0.0
+USR-11453,2024-01-03,Treatment (B),Kano,Mobile,Paid Ads,55+,Female,238.0,11,0,0,0,0.0
+USR-11454,2024-03-16,Treatment (B),Kaduna,Mobile,Direct,35-44,Female,201.0,10,3,4,1,15330.4
+USR-11455,2024-02-14,Treatment (B),Enugu,Mobile,Email Campaign,55+,Male,545.0,9,0,1,0,0.0
+USR-11456,2024-01-05,Treatment (B),Delta,Mobile,Paid Ads,25-34,Female,294.0,3,2,0,0,0.0
+USR-11457,2024-02-17,Treatment (B),Borno,Tablet,Paid Ads,55+,Female,486.0,2,0,3,0,0.0
+USR-11458,2024-03-20,Treatment (B),Oyo,Mobile,Email Campaign,45-54,Female,40.0,1,0,2,0,0.0
+USR-11459,2024-01-31,Treatment (B),Kaduna,Mobile,Paid Ads,18-24,Female,244.0,5,1,1,0,0.0
+USR-11460,2024-01-28,Treatment (B),Enugu,Desktop,Social Media,45-54,Female,133.0,2,0,4,1,27008.3
+USR-11461,2024-02-21,Treatment (B),Rivers,Tablet,Direct,35-44,Male,158.0,3,2,3,0,0.0
+USR-11462,2024-01-14,Treatment (B),Anambra,Mobile,Social Media,45-54,Female,56.0,5,0,1,0,0.0
+USR-11463,2024-02-27,Treatment (B),Kaduna,Mobile,Direct,45-54,Male,406.0,7,1,1,0,0.0
+USR-11464,2024-03-24,Treatment (B),Kano,Desktop,Social Media,45-54,Male,279.0,9,3,2,0,0.0
+USR-11465,2024-03-22,Treatment (B),Kano,Desktop,Organic Search,45-54,Female,179.0,7,5,1,0,0.0
+USR-11466,2024-01-03,Treatment (B),Lagos,Mobile,Social Media,55+,Female,220.0,2,1,2,0,0.0
+USR-11467,2024-03-17,Treatment (B),Kaduna,Mobile,Social Media,55+,Female,105.0,11,0,1,0,0.0
+USR-11468,2024-01-23,Treatment (B),Enugu,Mobile,Social Media,25-34,Male,496.0,12,3,4,1,19420.83
+USR-11469,2024-02-29,Treatment (B),Delta,Desktop,Social Media,35-44,Male,313.0,2,3,0,0,0.0
+USR-11470,2024-03-05,Treatment (B),Delta,Mobile,Direct,45-54,Female,106.0,3,5,4,1,21415.8
+USR-11471,2024-01-05,Treatment (B),Abuja,Desktop,Email Campaign,25-34,Male,10.0,12,5,0,0,0.0
+USR-11472,2024-03-09,Treatment (B),Enugu,Desktop,Paid Ads,45-54,Male,471.0,7,4,4,1,4882.78
+USR-11473,2024-02-07,Treatment (B),Abuja,Desktop,Direct,55+,Female,260.0,8,1,2,0,0.0
+USR-11474,2024-01-16,Treatment (B),Enugu,Desktop,Organic Search,35-44,Male,192.0,9,1,1,0,0.0
+USR-11475,2024-03-25,Treatment (B),Abuja,Mobile,Email Campaign,55+,Female,31.0,2,2,1,0,0.0
+USR-11476,2024-02-28,Treatment (B),Kaduna,Mobile,Social Media,45-54,Male,13.0,2,0,2,0,0.0
+USR-11477,2024-02-03,Treatment (B),Delta,Desktop,Email Campaign,35-44,Male,196.0,8,0,1,0,0.0
+USR-11478,2024-03-13,Treatment (B),Borno,Mobile,Organic Search,25-34,Male,303.0,5,0,3,0,0.0
+USR-11479,2024-02-07,Treatment (B),Kaduna,Desktop,Email Campaign,25-34,Female,21.0,5,1,1,0,0.0
+USR-11480,2024-01-28,Treatment (B),Kano,Desktop,Social Media,25-34,Female,67.0,7,0,0,0,0.0
+USR-11481,2024-03-07,Treatment (B),Borno,Mobile,Direct,18-24,Male,130.0,12,1,3,0,0.0
+USR-11482,2024-02-17,Treatment (B),Enugu,Mobile,Social Media,35-44,Female,79.0,10,3,1,0,0.0
+USR-11483,2024-01-02,Treatment (B),Enugu,Desktop,Paid Ads,25-34,Female,317.0,8,0,3,0,0.0
+USR-11484,2024-01-16,Treatment (B),Abuja,Mobile,Email Campaign,25-34,Male,66.0,5,1,2,0,0.0
+USR-11485,2024-03-08,Treatment (B),Rivers,Mobile,Paid Ads,55+,Female,550.0,1,3,3,0,0.0
+USR-11486,2024-02-04,Treatment (B),Rivers,Desktop,Email Campaign,18-24,Male,79.0,2,4,1,0,0.0
+USR-11487,2024-02-01,Treatment (B),Anambra,Tablet,Direct,18-24,Female,510.0,1,1,1,0,0.0
+USR-11488,2024-03-18,Treatment (B),Oyo,Desktop,Social Media,25-34,Male,19.0,12,1,0,0,0.0
+USR-11489,2024-02-08,Treatment (B),Oyo,Mobile,Organic Search,25-34,Female,145.0,2,4,0,0,0.0
+USR-11490,2024-01-07,Treatment (B),Lagos,Mobile,Social Media,55+,Female,39.0,8,1,1,0,0.0
+USR-11491,2024-03-10,Treatment (B),Kaduna,Desktop,Organic Search,25-34,Female,203.0,8,0,0,0,0.0
+USR-11492,2024-02-26,Treatment (B),Borno,Mobile,Paid Ads,35-44,Female,352.0,10,1,3,0,0.0
+USR-11493,2024-03-04,Treatment (B),Rivers,Mobile,Direct,45-54,Female,104.0,5,2,2,0,0.0
+USR-11494,2024-02-01,Treatment (B),Kano,Mobile,Paid Ads,55+,Male,31.0,11,0,3,0,0.0
+USR-11495,2024-01-24,Treatment (B),Kaduna,Mobile,Direct,55+,Male,36.0,8,0,2,0,0.0
+USR-11496,2024-02-25,Treatment (B),Delta,Mobile,Direct,45-54,Female,47.0,3,0,4,1,29494.44
+USR-11497,2024-01-14,Treatment (B),Oyo,Mobile,Paid Ads,35-44,Female,130.0,9,3,0,0,0.0
+USR-11498,2024-03-28,Treatment (B),Rivers,Mobile,Direct,35-44,Male,16.0,9,1,4,1,29006.86
+USR-11499,2024-01-22,Treatment (B),Oyo,Desktop,Social Media,55+,Female,33.0,6,0,2,0,0.0
+USR-11500,2024-02-04,Treatment (B),Kano,Mobile,Social Media,35-44,Female,50.0,8,2,2,0,0.0
+USR-11501,2024-02-10,Treatment (B),Rivers,Desktop,Paid Ads,35-44,Male,20.0,5,0,1,0,0.0
+USR-11502,2024-02-22,Treatment (B),Delta,Mobile,Direct,45-54,Female,132.0,1,2,1,0,0.0
+USR-11503,2024-01-26,Treatment (B),Kaduna,Mobile,Social Media,45-54,Female,51.0,1,3,4,1,9490.25
+USR-11504,2024-02-11,Treatment (B),Rivers,Mobile,Email Campaign,35-44,Female,45.0,1,0,2,0,0.0
+USR-11505,2024-02-01,Treatment (B),Anambra,Mobile,Social Media,25-34,Female,172.0,8,3,0,0,0.0
+USR-11506,2024-03-03,Treatment (B),Kano,Mobile,Paid Ads,55+,Male,97.0,1,2,1,0,0.0
+USR-11507,2024-03-09,Treatment (B),Rivers,Mobile,Direct,55+,Male,140.0,2,0,1,0,0.0
+USR-11508,2024-02-22,Treatment (B),Kaduna,Mobile,Email Campaign,18-24,Female,218.0,12,0,3,0,0.0
+USR-11509,2024-03-14,Treatment (B),Kano,Desktop,Direct,35-44,Female,125.0,9,0,0,0,0.0
+USR-11510,2024-01-09,Treatment (B),Anambra,Desktop,Email Campaign,55+,Female,368.0,5,2,0,0,0.0
+USR-11511,2024-02-29,Treatment (B),Kaduna,Tablet,Email Campaign,45-54,Female,137.0,4,0,4,1,16399.42
+USR-11512,2024-03-18,Treatment (B),Rivers,Mobile,Email Campaign,25-34,Female,167.0,12,0,4,1,13589.56
+USR-11513,2024-01-08,Treatment (B),Lagos,Mobile,Paid Ads,45-54,Male,212.0,8,2,3,0,0.0
+USR-11514,2024-03-09,Treatment (B),Anambra,Mobile,Direct,45-54,Female,90.0,9,3,1,0,0.0
+USR-11515,2024-01-15,Treatment (B),Delta,Mobile,Email Campaign,18-24,Female,41.0,10,0,2,0,0.0
+USR-11516,2024-01-25,Treatment (B),Anambra,Mobile,Direct,18-24,Female,98.0,8,1,4,1,17731.14
+USR-11517,2024-02-12,Treatment (B),Abuja,Desktop,Paid Ads,35-44,Male,283.0,12,0,4,1,43476.74
+USR-11518,2024-01-03,Treatment (B),Abuja,Mobile,Direct,35-44,Male,178.0,12,2,3,0,0.0
+USR-11519,2024-02-11,Treatment (B),Enugu,Mobile,Organic Search,55+,Female,53.0,1,0,4,1,11748.28
+USR-11520,2024-01-26,Treatment (B),Enugu,Mobile,Social Media,55+,Female,231.0,6,1,2,0,0.0
+USR-11521,2024-01-04,Treatment (B),Borno,Desktop,Direct,25-34,Male,326.0,3,0,0,0,0.0
+USR-11522,2024-01-30,Treatment (B),Anambra,Mobile,Organic Search,25-34,Female,334.0,2,0,1,0,0.0
+USR-11523,2024-02-15,Treatment (B),Rivers,Mobile,Social Media,45-54,Female,73.0,4,4,0,0,0.0
+USR-11524,2024-01-27,Treatment (B),Lagos,Mobile,Paid Ads,18-24,Female,108.0,7,0,3,0,0.0
+USR-11525,2024-01-23,Treatment (B),Enugu,Mobile,Paid Ads,45-54,Male,348.0,7,1,0,0,0.0
+USR-11526,2024-03-03,Treatment (B),Anambra,Desktop,Direct,18-24,Male,113.0,4,0,4,1,31718.22
+USR-11527,2024-02-02,Treatment (B),Borno,Mobile,Email Campaign,45-54,Male,418.0,2,2,1,0,0.0
+USR-11528,2024-02-15,Treatment (B),Anambra,Mobile,Paid Ads,18-24,Male,12.0,7,1,3,0,0.0
+USR-11529,2024-01-11,Treatment (B),Kaduna,Tablet,Organic Search,45-54,Female,89.0,11,0,3,0,0.0
+USR-11530,2024-02-01,Treatment (B),Enugu,Desktop,Organic Search,35-44,Female,620.0,6,0,4,1,17312.94
+USR-11531,2024-01-05,Treatment (B),Kano,Mobile,Social Media,55+,Male,188.0,12,1,4,1,31400.67
+USR-11532,2024-01-23,Treatment (B),Lagos,Mobile,Social Media,35-44,Male,102.0,7,3,1,0,0.0
+USR-11533,2024-01-27,Treatment (B),Anambra,Tablet,Social Media,35-44,Female,147.0,2,2,0,0,0.0
+USR-11534,2024-03-01,Treatment (B),Oyo,Mobile,Email Campaign,35-44,Female,45.0,1,2,1,0,0.0
+USR-11535,2024-03-08,Treatment (B),Lagos,Desktop,Social Media,45-54,Male,84.0,7,2,4,1,17018.83
+USR-11536,2024-03-01,Treatment (B),Kano,Mobile,Organic Search,35-44,Female,83.0,2,1,0,0,0.0
+USR-11537,2024-03-01,Treatment (B),Delta,Tablet,Direct,45-54,Male,231.0,10,3,0,0,0.0
+USR-11538,2024-03-19,Treatment (B),Delta,Desktop,Email Campaign,25-34,Male,222.0,9,0,4,1,26737.94
+USR-11539,2024-01-19,Treatment (B),Abuja,Mobile,Direct,25-34,Male,119.0,9,0,4,1,11529.67
+USR-11540,2024-01-24,Treatment (B),Rivers,Mobile,Organic Search,45-54,Male,294.0,10,0,0,0,0.0
+USR-11541,2024-02-04,Treatment (B),Oyo,Mobile,Paid Ads,55+,Female,143.0,10,5,4,1,25086.88
+USR-11542,2024-03-21,Treatment (B),Kano,Mobile,Email Campaign,25-34,Female,274.0,1,2,2,0,0.0
+USR-11543,2024-02-20,Treatment (B),Lagos,Desktop,Social Media,18-24,Male,292.0,1,3,0,0,0.0
+USR-11544,2024-03-14,Treatment (B),Kaduna,Mobile,Paid Ads,45-54,Female,27.0,4,1,3,0,0.0
+USR-11545,2024-03-24,Treatment (B),Enugu,Mobile,Social Media,45-54,Female,174.0,9,1,2,0,0.0
+USR-11546,2024-01-13,Treatment (B),Anambra,Desktop,Email Campaign,25-34,Male,34.0,8,2,1,0,0.0
+USR-11547,2024-01-17,Treatment (B),Kaduna,Desktop,Email Campaign,18-24,Female,398.0,7,1,3,0,0.0
+USR-11548,2024-02-09,Treatment (B),Abuja,Mobile,Paid Ads,18-24,Male,430.0,12,0,3,0,0.0
+USR-11549,2024-01-29,Treatment (B),Delta,Mobile,Organic Search,55+,Male,164.0,9,0,3,0,0.0
+USR-11550,2024-01-07,Treatment (B),Lagos,Mobile,Email Campaign,55+,Female,396.0,3,1,1,0,0.0
+USR-11551,2024-03-22,Treatment (B),Anambra,Mobile,Social Media,55+,Male,180.0,3,0,0,0,0.0
+USR-11552,2024-01-07,Treatment (B),Borno,Mobile,Social Media,55+,Female,116.0,10,1,0,0,0.0
+USR-11553,2024-02-08,Treatment (B),Enugu,Mobile,Direct,45-54,Female,57.0,8,0,2,0,0.0
+USR-11554,2024-01-08,Treatment (B),Lagos,Mobile,Direct,35-44,Male,68.0,12,1,3,0,0.0
+USR-11555,2024-02-23,Treatment (B),Enugu,Mobile,Paid Ads,25-34,Female,44.0,4,0,0,0,0.0
+USR-11556,2024-03-15,Treatment (B),Enugu,Mobile,Social Media,35-44,Male,429.0,5,0,1,0,0.0
+USR-11557,2024-03-07,Treatment (B),Kano,Mobile,Social Media,35-44,Female,37.0,1,1,4,1,33574.49
+USR-11558,2024-03-19,Treatment (B),Oyo,Mobile,Direct,45-54,Male,214.0,8,0,0,0,0.0
+USR-11559,2024-01-15,Treatment (B),Delta,Mobile,Email Campaign,35-44,Female,311.0,1,0,3,0,0.0
+USR-11560,2024-03-18,Treatment (B),Delta,Mobile,Social Media,45-54,Female,286.0,4,1,0,0,0.0
+USR-11561,2024-02-05,Treatment (B),Borno,Desktop,Social Media,45-54,Female,212.0,7,1,2,0,0.0
+USR-11562,2024-01-13,Treatment (B),Oyo,Desktop,Direct,35-44,Male,504.0,5,5,0,0,0.0
+USR-11563,2024-03-03,Treatment (B),Delta,Mobile,Paid Ads,25-34,Female,71.0,11,0,3,0,0.0
+USR-11564,2024-03-16,Treatment (B),Anambra,Mobile,Direct,45-54,Female,38.0,11,0,2,0,0.0
+USR-11565,2024-02-20,Treatment (B),Abuja,Mobile,Organic Search,25-34,Male,44.0,11,2,2,0,0.0
+USR-11566,2024-03-21,Treatment (B),Lagos,Mobile,Paid Ads,45-54,Female,55.0,9,0,1,0,0.0
+USR-11567,2024-02-07,Treatment (B),Enugu,Mobile,Organic Search,25-34,Female,304.0,1,1,1,0,0.0
+USR-11568,2024-02-01,Treatment (B),Enugu,Desktop,Paid Ads,35-44,Male,258.0,11,0,3,0,0.0
+USR-11569,2024-01-27,Treatment (B),Oyo,Mobile,Organic Search,35-44,Male,17.0,11,0,2,0,0.0
+USR-11570,2024-03-04,Treatment (B),Anambra,Desktop,Direct,35-44,Female,83.0,6,2,0,0,0.0
+USR-11571,2024-01-12,Treatment (B),Abuja,Mobile,Direct,55+,Female,6.0,4,0,1,0,0.0
+USR-11572,2024-02-14,Treatment (B),Enugu,Mobile,Paid Ads,25-34,Female,6.0,4,0,2,0,0.0
+USR-11573,2024-02-09,Treatment (B),Kaduna,Desktop,Email Campaign,25-34,Female,50.0,6,0,0,0,0.0
+USR-11574,2024-01-10,Treatment (B),Anambra,Desktop,Direct,35-44,Female,7.0,9,0,2,0,0.0
+USR-11575,2024-02-20,Treatment (B),Rivers,Mobile,Direct,45-54,Female,70.0,3,2,1,0,0.0
+USR-11576,2024-01-06,Treatment (B),Kano,Desktop,Organic Search,35-44,Female,394.0,2,0,0,0,0.0
+USR-11577,2024-01-29,Treatment (B),Rivers,Mobile,Email Campaign,18-24,Female,416.0,12,5,0,0,0.0
+USR-11578,2024-03-02,Treatment (B),Delta,Mobile,Social Media,25-34,Male,314.0,4,5,3,0,0.0
+USR-11579,2024-03-21,Treatment (B),Delta,Mobile,Direct,55+,Male,52.0,3,3,2,0,0.0
+USR-11580,2024-02-03,Treatment (B),Borno,Desktop,Paid Ads,35-44,Female,13.0,6,3,4,1,27632.7
+USR-11581,2024-03-30,Treatment (B),Enugu,Mobile,Social Media,35-44,Female,351.0,2,4,0,0,0.0
+USR-11582,2024-03-09,Treatment (B),Rivers,Desktop,Direct,25-34,Male,50.0,9,2,4,1,26405.98
+USR-11583,2024-03-11,Treatment (B),Kaduna,Mobile,Direct,25-34,Female,95.0,12,2,4,1,20865.89
+USR-11584,2024-01-22,Treatment (B),Rivers,Mobile,Direct,18-24,Male,276.0,8,1,1,0,0.0
+USR-11585,2024-03-28,Treatment (B),Lagos,Mobile,Direct,18-24,Female,68.0,8,3,0,0,0.0
+USR-11586,2024-03-17,Treatment (B),Kaduna,Mobile,Email Campaign,55+,Male,48.0,12,0,4,1,20056.78
+USR-11587,2024-02-08,Treatment (B),Delta,Mobile,Social Media,45-54,Male,260.0,8,0,2,0,0.0
+USR-11588,2024-03-16,Treatment (B),Kaduna,Mobile,Direct,45-54,Male,259.0,9,5,4,1,24487.87
+USR-11589,2024-01-10,Treatment (B),Kaduna,Desktop,Direct,18-24,Female,149.0,6,1,2,0,0.0
+USR-11590,2024-01-23,Treatment (B),Borno,Mobile,Paid Ads,25-34,Female,360.0,4,5,2,0,0.0
+USR-11591,2024-03-28,Treatment (B),Kano,Mobile,Paid Ads,18-24,Male,157.0,2,4,2,0,0.0
+USR-11592,2024-01-23,Treatment (B),Enugu,Desktop,Paid Ads,45-54,Male,254.0,6,0,1,0,0.0
+USR-11593,2024-03-23,Treatment (B),Enugu,Desktop,Paid Ads,18-24,Male,221.0,7,0,1,0,0.0
+USR-11594,2024-03-28,Treatment (B),Abuja,Mobile,Organic Search,55+,Male,47.0,10,0,2,0,0.0
+USR-11595,2024-03-13,Treatment (B),Kaduna,Mobile,Organic Search,55+,Male,474.0,6,0,0,0,0.0
+USR-11596,2024-02-14,Treatment (B),Borno,Mobile,Organic Search,25-34,Male,75.0,10,1,1,0,0.0
+USR-11597,2024-01-23,Treatment (B),Abuja,Desktop,Social Media,55+,Male,43.0,3,3,2,0,0.0
+USR-11598,2024-01-16,Treatment (B),Anambra,Mobile,Paid Ads,18-24,Female,715.0,9,3,2,0,0.0
+USR-11599,2024-03-04,Treatment (B),Oyo,Desktop,Organic Search,35-44,Female,294.0,10,1,3,0,0.0
+USR-11600,2024-02-19,Treatment (B),Rivers,Mobile,Direct,35-44,Female,162.0,11,1,4,1,30473.33
+USR-11601,2024-03-03,Treatment (B),Delta,Tablet,Direct,18-24,Male,109.0,6,0,3,0,0.0
+USR-11602,2024-03-16,Treatment (B),Rivers,Desktop,Organic Search,35-44,Male,204.0,8,3,3,0,0.0
+USR-11603,2024-02-20,Treatment (B),Abuja,Desktop,Organic Search,35-44,Female,512.0,10,1,1,0,0.0
+USR-11604,2024-02-21,Treatment (B),Anambra,Mobile,Email Campaign,35-44,Male,125.0,4,0,2,0,0.0
+USR-11605,2024-02-09,Treatment (B),Enugu,Mobile,Paid Ads,18-24,Female,215.0,6,1,2,0,0.0
+USR-11606,2024-03-16,Treatment (B),Delta,Tablet,Email Campaign,18-24,Female,58.0,1,0,0,0,0.0
+USR-11607,2024-02-15,Treatment (B),Borno,Mobile,Email Campaign,18-24,Female,182.0,1,5,1,0,0.0
+USR-11608,2024-01-06,Treatment (B),Anambra,Mobile,Paid Ads,55+,Female,36.0,3,1,2,0,0.0
+USR-11609,2024-03-14,Treatment (B),Rivers,Mobile,Social Media,25-34,Female,109.0,2,2,1,0,0.0
+USR-11610,2024-01-31,Treatment (B),Borno,Mobile,Paid Ads,25-34,Female,327.0,2,4,0,0,0.0
+USR-11611,2024-02-01,Treatment (B),Kaduna,Tablet,Paid Ads,25-34,Male,3.0,7,0,0,0,0.0
+USR-11612,2024-03-24,Treatment (B),Borno,Mobile,Paid Ads,55+,Female,169.0,11,0,3,0,0.0
+USR-11613,2024-03-03,Treatment (B),Oyo,Mobile,Organic Search,45-54,Female,328.0,7,0,3,0,0.0
+USR-11614,2024-01-10,Treatment (B),Oyo,Mobile,Paid Ads,18-24,Female,584.0,8,0,2,0,0.0
+USR-11615,2024-03-28,Treatment (B),Abuja,Mobile,Paid Ads,18-24,Male,121.0,6,0,2,0,0.0
+USR-11616,2024-01-26,Treatment (B),Enugu,Mobile,Email Campaign,35-44,Female,30.0,5,0,0,0,0.0
+USR-11617,2024-01-30,Treatment (B),Abuja,Mobile,Paid Ads,25-34,Male,58.0,1,1,0,0,0.0
+USR-11618,2024-02-26,Treatment (B),Lagos,Desktop,Social Media,18-24,Female,158.0,2,0,2,0,0.0
+USR-11619,2024-02-10,Treatment (B),Kano,Mobile,Organic Search,55+,Female,79.0,4,2,4,1,20571.45
+USR-11620,2024-01-26,Treatment (B),Lagos,Mobile,Social Media,35-44,Female,16.0,5,4,1,0,0.0
+USR-11621,2024-03-25,Treatment (B),Lagos,Mobile,Social Media,35-44,Female,383.0,4,0,0,0,0.0
+USR-11622,2024-01-19,Treatment (B),Delta,Mobile,Paid Ads,18-24,Female,194.0,10,1,2,0,0.0
+USR-11623,2024-01-22,Treatment (B),Anambra,Tablet,Organic Search,18-24,Female,358.0,7,1,0,0,0.0
+USR-11624,2024-02-19,Treatment (B),Kaduna,Mobile,Social Media,18-24,Female,39.0,1,0,2,0,0.0
+USR-11625,2024-03-01,Treatment (B),Borno,Mobile,Social Media,18-24,Female,61.0,2,0,3,0,0.0
+USR-11626,2024-03-03,Treatment (B),Borno,Mobile,Email Campaign,55+,Male,1061.0,12,0,4,1,17360.89
+USR-11627,2024-01-29,Treatment (B),Borno,Mobile,Paid Ads,45-54,Female,410.0,3,1,3,0,0.0
+USR-11628,2024-02-08,Treatment (B),Kano,Mobile,Social Media,45-54,Female,653.0,3,0,0,0,0.0
+USR-11629,2024-03-21,Treatment (B),Kano,Mobile,Paid Ads,55+,Female,338.0,7,0,4,1,16810.35
+USR-11630,2024-02-19,Treatment (B),Kaduna,Mobile,Paid Ads,45-54,Female,666.0,8,2,1,0,0.0
+USR-11631,2024-01-25,Treatment (B),Delta,Mobile,Email Campaign,45-54,Male,345.0,9,0,0,0,0.0
+USR-11632,2024-02-17,Treatment (B),Borno,Mobile,Direct,35-44,Female,16.0,9,3,2,0,0.0
+USR-11633,2024-03-20,Treatment (B),Oyo,Mobile,Social Media,45-54,Male,13.0,11,1,3,0,0.0
+USR-11634,2024-02-25,Treatment (B),Enugu,Mobile,Social Media,35-44,Female,47.0,3,2,3,0,0.0
+USR-11635,2024-03-28,Treatment (B),Kano,Tablet,Organic Search,25-34,Male,56.0,11,0,4,1,19530.03
+USR-11636,2024-02-01,Treatment (B),Borno,Desktop,Paid Ads,55+,Female,33.0,4,0,1,0,0.0
+USR-11637,2024-01-05,Treatment (B),Kano,Desktop,Paid Ads,35-44,Female,651.0,10,1,2,0,0.0
+USR-11638,2024-02-15,Treatment (B),Abuja,Desktop,Organic Search,18-24,Male,618.0,1,0,0,0,0.0
+USR-11639,2024-02-27,Treatment (B),Rivers,Desktop,Social Media,35-44,Female,59.0,6,1,1,0,0.0
+USR-11640,2024-01-21,Treatment (B),Delta,Mobile,Social Media,35-44,Male,71.0,9,0,3,0,0.0
+USR-11641,2024-03-30,Treatment (B),Enugu,Mobile,Direct,45-54,Male,48.0,9,1,4,1,14655.03
+USR-11642,2024-01-13,Treatment (B),Oyo,Desktop,Social Media,18-24,Female,202.0,3,4,4,1,10183.01
+USR-11643,2024-02-16,Treatment (B),Lagos,Mobile,Paid Ads,45-54,Male,43.0,3,2,2,0,0.0
+USR-11644,2024-02-13,Treatment (B),Delta,Mobile,Social Media,45-54,Female,29.0,8,4,2,0,0.0
+USR-11645,2024-01-20,Treatment (B),Abuja,Desktop,Organic Search,25-34,Male,360.0,5,2,4,1,20932.77
+USR-11646,2024-03-04,Treatment (B),Abuja,Tablet,Social Media,35-44,Male,65.0,2,0,3,0,0.0
+USR-11647,2024-01-25,Treatment (B),Lagos,Mobile,Direct,45-54,Female,293.0,6,3,4,1,13988.36
+USR-11648,2024-02-09,Treatment (B),Anambra,Mobile,Direct,18-24,Female,156.0,3,0,0,0,0.0
+USR-11649,2024-03-25,Treatment (B),Oyo,Mobile,Paid Ads,35-44,Male,28.0,12,5,2,0,0.0
+USR-11650,2024-02-08,Treatment (B),Abuja,Mobile,Organic Search,25-34,Female,58.0,10,0,2,0,0.0
+USR-11651,2024-02-12,Treatment (B),Enugu,Mobile,Paid Ads,45-54,Male,15.0,12,2,2,0,0.0
+USR-11652,2024-03-11,Treatment (B),Kaduna,Desktop,Paid Ads,45-54,Female,66.0,3,4,2,0,0.0
+USR-11653,2024-02-10,Treatment (B),Rivers,Mobile,Email Campaign,18-24,Female,11.0,11,0,2,0,0.0
+USR-11654,2024-01-09,Treatment (B),Anambra,Desktop,Organic Search,25-34,Female,110.0,2,0,0,0,0.0
+USR-11655,2024-02-13,Treatment (B),Kano,Mobile,Social Media,18-24,Female,154.0,1,2,2,0,0.0
+USR-11656,2024-01-16,Treatment (B),Borno,Mobile,Direct,45-54,Female,270.0,6,2,0,0,0.0
+USR-11657,2024-03-28,Treatment (B),Lagos,Desktop,Social Media,18-24,Male,68.0,12,4,0,0,0.0
+USR-11658,2024-03-04,Treatment (B),Rivers,Mobile,Organic Search,45-54,Male,330.0,9,0,3,0,0.0
+USR-11659,2024-01-24,Treatment (B),Borno,Desktop,Paid Ads,35-44,Female,397.0,10,3,0,0,0.0
+USR-11660,2024-01-16,Treatment (B),Anambra,Mobile,Social Media,25-34,Male,39.0,9,1,0,0,0.0
+USR-11661,2024-02-22,Treatment (B),Abuja,Mobile,Email Campaign,25-34,Male,244.0,11,3,0,0,0.0
+USR-11662,2024-03-24,Treatment (B),Anambra,Mobile,Social Media,45-54,Male,119.0,6,2,1,0,0.0
+USR-11663,2024-03-20,Treatment (B),Oyo,Mobile,Social Media,18-24,Male,81.0,8,0,2,0,0.0
+USR-11664,2024-02-16,Treatment (B),Enugu,Mobile,Paid Ads,18-24,Female,94.0,11,0,2,0,0.0
+USR-11665,2024-03-02,Treatment (B),Borno,Mobile,Organic Search,55+,Male,109.0,6,1,2,0,0.0
+USR-11666,2024-01-06,Treatment (B),Kaduna,Mobile,Paid Ads,35-44,Female,24.0,12,0,2,0,0.0
+USR-11667,2024-02-27,Treatment (B),Kaduna,Mobile,Paid Ads,35-44,Female,545.0,7,1,3,0,0.0
+USR-11668,2024-03-21,Treatment (B),Kano,Mobile,Paid Ads,45-54,Female,151.0,3,2,1,0,0.0
+USR-11669,2024-01-24,Treatment (B),Kano,Mobile,Organic Search,45-54,Female,121.0,11,4,0,0,0.0
+USR-11670,2024-01-21,Treatment (B),Rivers,Mobile,Paid Ads,45-54,Male,47.0,6,0,1,0,0.0
+USR-11671,2024-02-25,Treatment (B),Oyo,Desktop,Direct,35-44,Male,84.0,8,1,1,0,0.0
+USR-11672,2024-03-18,Treatment (B),Kano,Mobile,Organic Search,35-44,Female,27.0,2,4,2,0,0.0
+USR-11673,2024-03-21,Treatment (B),Oyo,Mobile,Direct,45-54,Female,37.0,7,1,3,0,0.0
+USR-11674,2024-02-13,Treatment (B),Kano,Mobile,Email Campaign,55+,Male,44.0,2,1,1,0,0.0
+USR-11675,2024-02-23,Treatment (B),Kaduna,Desktop,Social Media,35-44,Female,314.0,8,0,1,0,0.0
+USR-11676,2024-03-01,Treatment (B),Rivers,Mobile,Email Campaign,25-34,Female,471.0,6,1,3,0,0.0
+USR-11677,2024-03-21,Treatment (B),Oyo,Mobile,Direct,35-44,Female,152.0,3,5,4,1,31552.65
+USR-11678,2024-03-01,Treatment (B),Borno,Tablet,Social Media,55+,Female,82.0,4,1,4,1,16837.83
+USR-11679,2024-02-29,Treatment (B),Lagos,Mobile,Organic Search,45-54,Female,146.0,10,0,1,0,0.0
+USR-11680,2024-01-19,Treatment (B),Borno,Desktop,Email Campaign,18-24,Male,286.0,4,2,0,0,0.0
+USR-11681,2024-03-20,Treatment (B),Kaduna,Desktop,Organic Search,45-54,Male,201.0,11,0,1,0,0.0
+USR-11682,2024-03-23,Treatment (B),Delta,Mobile,Email Campaign,35-44,Female,44.0,6,1,1,0,0.0
+USR-11683,2024-03-08,Treatment (B),Rivers,Tablet,Direct,55+,Male,52.0,12,0,3,0,0.0
+USR-11684,2024-02-07,Treatment (B),Anambra,Mobile,Paid Ads,45-54,Female,0.0,1,0,0,0,0.0
+USR-11685,2024-01-21,Treatment (B),Lagos,Mobile,Paid Ads,18-24,Male,283.0,3,1,1,0,0.0
+USR-11686,2024-02-28,Treatment (B),Borno,Mobile,Email Campaign,18-24,Female,250.0,8,0,2,0,0.0
+USR-11687,2024-03-02,Treatment (B),Oyo,Mobile,Social Media,35-44,Female,110.0,2,0,1,0,0.0
+USR-11688,2024-02-11,Treatment (B),Kaduna,Mobile,Paid Ads,55+,Male,18.0,7,1,1,0,0.0
+USR-11689,2024-03-06,Treatment (B),Borno,Desktop,Organic Search,35-44,Male,456.0,10,0,4,1,13239.7
+USR-11690,2024-01-21,Treatment (B),Lagos,Desktop,Social Media,45-54,Male,49.0,2,0,0,0,0.0
+USR-11691,2024-02-21,Treatment (B),Rivers,Mobile,Email Campaign,35-44,Male,114.0,7,0,0,0,0.0
+USR-11692,2024-02-27,Treatment (B),Anambra,Mobile,Paid Ads,45-54,Female,257.0,9,3,3,0,0.0
+USR-11693,2024-03-23,Treatment (B),Kano,Mobile,Email Campaign,25-34,Male,120.0,11,2,0,0,0.0
+USR-11694,2024-02-10,Treatment (B),Rivers,Mobile,Organic Search,25-34,Female,164.0,3,4,0,0,0.0
+USR-11695,2024-03-30,Treatment (B),Kaduna,Mobile,Paid Ads,18-24,Female,264.0,5,1,2,0,0.0
+USR-11696,2024-02-14,Treatment (B),Enugu,Mobile,Organic Search,25-34,Female,316.0,4,0,1,0,0.0
+USR-11697,2024-01-01,Treatment (B),Abuja,Mobile,Email Campaign,55+,Female,6.0,3,0,0,0,0.0
+USR-11698,2024-02-02,Treatment (B),Borno,Mobile,Direct,35-44,Female,75.0,3,3,2,0,0.0
+USR-11699,2024-03-24,Treatment (B),Kaduna,Mobile,Email Campaign,45-54,Male,172.0,5,1,1,0,0.0
+USR-11700,2024-01-27,Treatment (B),Anambra,Desktop,Social Media,25-34,Male,128.0,7,3,2,0,0.0
+USR-11701,2024-01-07,Treatment (B),Rivers,Desktop,Email Campaign,25-34,Female,9.0,5,0,4,1,15523.87
+USR-11702,2024-02-12,Treatment (B),Rivers,Mobile,Email Campaign,25-34,Female,144.0,5,0,3,0,0.0
+USR-11703,2024-03-03,Treatment (B),Rivers,Mobile,Paid Ads,35-44,Male,329.0,7,1,0,0,0.0
+USR-11704,2024-03-20,Treatment (B),Delta,Mobile,Email Campaign,25-34,Male,5.0,2,3,3,0,0.0
+USR-11705,2024-01-21,Treatment (B),Lagos,Desktop,Email Campaign,18-24,Male,49.0,7,2,4,1,16356.42
+USR-11706,2024-02-23,Treatment (B),Abuja,Mobile,Social Media,25-34,Female,169.0,12,3,0,0,0.0
+USR-11707,2024-01-27,Treatment (B),Lagos,Mobile,Organic Search,18-24,Male,34.0,5,1,3,0,0.0
+USR-11708,2024-03-15,Treatment (B),Abuja,Desktop,Organic Search,45-54,Male,291.0,2,0,0,0,0.0
+USR-11709,2024-01-28,Treatment (B),Anambra,Mobile,Organic Search,55+,Female,250.0,12,2,4,1,24000.82
+USR-11710,2024-01-02,Treatment (B),Abuja,Mobile,Paid Ads,18-24,Male,267.0,7,3,1,0,0.0
+USR-11711,2024-01-04,Treatment (B),Borno,Desktop,Organic Search,35-44,Female,204.0,12,1,3,0,0.0
+USR-11712,2024-03-13,Treatment (B),Oyo,Tablet,Social Media,25-34,Female,476.0,1,5,0,0,0.0
+USR-11713,2024-02-16,Treatment (B),Enugu,Mobile,Paid Ads,25-34,Female,12.0,12,0,4,1,22033.57
+USR-11714,2024-03-11,Treatment (B),Abuja,Mobile,Paid Ads,45-54,Female,269.0,6,2,1,0,0.0
+USR-11715,2024-02-14,Treatment (B),Anambra,Mobile,Email Campaign,45-54,Male,76.0,7,0,4,1,32214.91
+USR-11716,2024-01-18,Treatment (B),Oyo,Mobile,Paid Ads,55+,Male,586.0,7,0,0,0,0.0
+USR-11717,2024-03-05,Treatment (B),Kaduna,Desktop,Paid Ads,45-54,Female,487.0,11,0,0,0,0.0
+USR-11718,2024-01-27,Treatment (B),Kano,Mobile,Direct,25-34,Female,170.0,10,0,3,0,0.0
+USR-11719,2024-01-01,Treatment (B),Enugu,Mobile,Paid Ads,18-24,Female,69.0,9,0,0,0,0.0
+USR-11720,2024-02-17,Treatment (B),Oyo,Desktop,Social Media,25-34,Female,529.0,6,1,1,0,0.0
+USR-11721,2024-01-14,Treatment (B),Anambra,Desktop,Direct,45-54,Male,242.0,6,2,2,0,0.0
+USR-11722,2024-03-05,Treatment (B),Rivers,Mobile,Paid Ads,25-34,Female,60.0,4,2,3,0,0.0
+USR-11723,2024-03-22,Treatment (B),Abuja,Mobile,Organic Search,35-44,Male,2.0,7,0,0,0,0.0
+USR-11724,2024-03-28,Treatment (B),Abuja,Tablet,Social Media,18-24,Male,221.0,5,0,0,0,0.0
+USR-11725,2024-03-17,Treatment (B),Abuja,Mobile,Paid Ads,18-24,Male,831.0,6,2,0,0,0.0
+USR-11726,2024-03-02,Treatment (B),Oyo,Mobile,Email Campaign,25-34,Male,75.0,10,1,4,1,7264.38
+USR-11727,2024-02-19,Treatment (B),Borno,Mobile,Paid Ads,18-24,Female,76.0,6,0,2,0,0.0
+USR-11728,2024-01-04,Treatment (B),Anambra,Desktop,Paid Ads,55+,Female,493.0,6,4,2,0,0.0
+USR-11729,2024-03-21,Treatment (B),Enugu,Mobile,Paid Ads,18-24,Female,84.0,9,0,0,0,0.0
+USR-11730,2024-02-09,Treatment (B),Abuja,Mobile,Email Campaign,25-34,Female,11.0,8,0,4,1,17864.0
+USR-11731,2024-03-27,Treatment (B),Anambra,Desktop,Paid Ads,25-34,Female,32.0,2,0,0,0,0.0
+USR-11732,2024-03-09,Treatment (B),Lagos,Desktop,Paid Ads,18-24,Female,29.0,8,0,2,0,0.0
+USR-11733,2024-02-07,Treatment (B),Lagos,Mobile,Organic Search,55+,Female,107.0,8,0,0,0,0.0
+USR-11734,2024-01-01,Treatment (B),Borno,Mobile,Organic Search,25-34,Female,51.0,2,0,1,0,0.0
+USR-11735,2024-03-15,Treatment (B),Enugu,Desktop,Social Media,45-54,Male,195.0,3,0,3,0,0.0
+USR-11736,2024-03-18,Treatment (B),Delta,Mobile,Paid Ads,18-24,Male,252.0,3,0,3,0,0.0
+USR-11737,2024-03-29,Treatment (B),Borno,Mobile,Paid Ads,35-44,Female,422.0,7,0,1,0,0.0
+USR-11738,2024-03-30,Treatment (B),Kaduna,Mobile,Organic Search,45-54,Female,255.0,5,1,4,1,13134.21
+USR-11739,2024-02-01,Treatment (B),Enugu,Mobile,Organic Search,35-44,Female,93.0,11,0,1,0,0.0
+USR-11740,2024-03-10,Treatment (B),Kano,Mobile,Social Media,18-24,Female,407.0,11,0,2,0,0.0
+USR-11741,2024-03-12,Treatment (B),Kaduna,Mobile,Paid Ads,18-24,Female,68.0,11,0,1,0,0.0
+USR-11742,2024-03-06,Treatment (B),Lagos,Mobile,Social Media,35-44,Male,57.0,12,0,1,0,0.0
+USR-11743,2024-02-01,Treatment (B),Lagos,Mobile,Email Campaign,55+,Female,37.0,5,3,0,0,0.0
+USR-11744,2024-03-22,Treatment (B),Delta,Desktop,Social Media,45-54,Female,101.0,4,0,1,0,0.0
+USR-11745,2024-03-02,Treatment (B),Anambra,Desktop,Organic Search,25-34,Female,23.0,9,0,2,0,0.0
+USR-11746,2024-02-16,Treatment (B),Anambra,Tablet,Organic Search,55+,Male,136.0,11,2,3,0,0.0
+USR-11747,2024-01-04,Treatment (B),Rivers,Desktop,Paid Ads,18-24,Female,122.0,1,3,2,0,0.0
+USR-11748,2024-03-19,Treatment (B),Rivers,Mobile,Email Campaign,45-54,Male,163.0,4,2,0,0,0.0
+USR-11749,2024-01-10,Treatment (B),Anambra,Desktop,Social Media,25-34,Female,32.0,5,1,4,1,36052.59
+USR-11750,2024-03-23,Treatment (B),Enugu,Mobile,Paid Ads,18-24,Female,142.0,12,3,0,0,0.0
+USR-11751,2024-02-11,Treatment (B),Lagos,Mobile,Paid Ads,35-44,Male,76.0,6,0,1,0,0.0
+USR-11752,2024-03-28,Treatment (B),Oyo,Desktop,Paid Ads,55+,Female,193.0,12,1,2,0,0.0
+USR-11753,2024-03-09,Treatment (B),Borno,Mobile,Direct,25-34,Male,310.0,2,2,3,0,0.0
+USR-11754,2024-01-30,Treatment (B),Anambra,Mobile,Organic Search,35-44,Female,193.0,5,3,2,0,0.0
+USR-11755,2024-02-12,Treatment (B),Kaduna,Desktop,Email Campaign,25-34,Female,92.0,6,5,0,0,0.0
+USR-11756,2024-01-18,Treatment (B),Anambra,Mobile,Email Campaign,35-44,Female,2.0,11,2,2,0,0.0
+USR-11757,2024-03-15,Treatment (B),Oyo,Mobile,Email Campaign,55+,Female,291.0,4,2,4,1,11593.27
+USR-11758,2024-03-23,Treatment (B),Anambra,Mobile,Email Campaign,25-34,Male,23.0,11,3,0,0,0.0
+USR-11759,2024-02-13,Treatment (B),Delta,Mobile,Paid Ads,45-54,Female,44.0,10,1,4,1,41699.25
+USR-11760,2024-01-01,Treatment (B),Kano,Mobile,Organic Search,35-44,Male,163.0,7,3,3,0,0.0
+USR-11761,2024-03-13,Treatment (B),Abuja,Mobile,Email Campaign,45-54,Male,6.0,9,1,0,0,0.0
+USR-11762,2024-03-01,Treatment (B),Enugu,Mobile,Organic Search,45-54,Female,137.0,8,1,4,1,23390.9
+USR-11763,2024-01-06,Treatment (B),Enugu,Mobile,Organic Search,25-34,Male,63.0,6,2,3,0,0.0
+USR-11764,2024-01-27,Treatment (B),Abuja,Mobile,Direct,55+,Male,307.0,2,4,2,0,0.0
+USR-11765,2024-02-06,Treatment (B),Lagos,Desktop,Direct,18-24,Male,54.0,6,5,2,0,0.0
+USR-11766,2024-01-31,Treatment (B),Enugu,Mobile,Social Media,55+,Female,102.0,5,4,1,0,0.0
+USR-11767,2024-02-19,Treatment (B),Kano,Mobile,Direct,35-44,Female,9.0,3,3,4,1,10645.04
+USR-11768,2024-03-03,Treatment (B),Rivers,Mobile,Organic Search,25-34,Male,212.0,12,1,3,0,0.0
+USR-11769,2024-01-29,Treatment (B),Abuja,Mobile,Paid Ads,25-34,Male,46.0,10,0,0,0,0.0
+USR-11770,2024-01-30,Treatment (B),Oyo,Mobile,Social Media,35-44,Male,52.0,10,3,1,0,0.0
+USR-11771,2024-02-18,Treatment (B),Abuja,Desktop,Paid Ads,45-54,Male,80.0,12,3,3,0,0.0
+USR-11772,2024-02-13,Treatment (B),Lagos,Mobile,Email Campaign,25-34,Female,309.0,8,1,3,0,0.0
+USR-11773,2024-01-10,Treatment (B),Kaduna,Mobile,Direct,55+,Male,78.0,8,1,1,0,0.0
+USR-11774,2024-02-05,Treatment (B),Borno,Desktop,Paid Ads,25-34,Female,295.0,4,0,1,0,0.0
+USR-11775,2024-03-28,Treatment (B),Rivers,Desktop,Social Media,45-54,Female,42.0,8,5,4,1,8285.56
+USR-11776,2024-02-18,Treatment (B),Borno,Mobile,Organic Search,45-54,Female,331.0,1,0,1,0,0.0
+USR-11777,2024-02-03,Treatment (B),Lagos,Mobile,Paid Ads,45-54,Male,86.0,5,0,0,0,0.0
+USR-11778,2024-01-05,Treatment (B),Delta,Mobile,Social Media,55+,Female,312.0,10,1,0,0,0.0
+USR-11779,2024-01-07,Treatment (B),Enugu,Mobile,Social Media,18-24,Female,111.0,3,0,2,0,0.0
+USR-11780,2024-02-05,Treatment (B),Oyo,Mobile,Email Campaign,45-54,Male,485.0,3,3,4,1,500.0
+USR-11781,2024-03-14,Treatment (B),Kano,Mobile,Email Campaign,25-34,Female,489.0,4,3,2,0,0.0
+USR-11782,2024-01-26,Treatment (B),Kano,Mobile,Paid Ads,45-54,Female,137.0,4,0,4,1,500.0
+USR-11783,2024-03-11,Treatment (B),Borno,Desktop,Organic Search,18-24,Male,32.0,3,1,2,0,0.0
+USR-11784,2024-01-22,Treatment (B),Kaduna,Desktop,Social Media,55+,Female,638.0,4,2,1,0,0.0
+USR-11785,2024-01-22,Treatment (B),Oyo,Mobile,Organic Search,55+,Female,226.0,1,0,4,1,15604.89
+USR-11786,2024-02-05,Treatment (B),Lagos,Mobile,Social Media,25-34,Female,97.0,6,1,4,1,26386.84
+USR-11787,2024-01-06,Treatment (B),Delta,Mobile,Social Media,18-24,Female,195.0,3,1,4,1,22534.27
+USR-11788,2024-02-20,Treatment (B),Abuja,Tablet,Social Media,18-24,Male,79.0,9,2,2,0,0.0
+USR-11789,2024-03-18,Treatment (B),Anambra,Mobile,Paid Ads,55+,Male,93.0,11,4,1,0,0.0
+USR-11790,2024-01-17,Treatment (B),Borno,Desktop,Paid Ads,35-44,Female,303.0,7,0,3,0,0.0
+USR-11791,2024-02-18,Treatment (B),Lagos,Mobile,Direct,35-44,Female,84.0,2,1,1,0,0.0
+USR-11792,2024-01-19,Treatment (B),Oyo,Mobile,Email Campaign,45-54,Male,20.0,1,0,2,0,0.0
+USR-11793,2024-02-26,Treatment (B),Delta,Desktop,Social Media,35-44,Male,96.0,3,0,0,0,0.0
+USR-11794,2024-02-23,Treatment (B),Oyo,Mobile,Paid Ads,45-54,Male,193.0,4,1,4,1,10981.73
+USR-11795,2024-03-24,Treatment (B),Lagos,Mobile,Social Media,18-24,Male,31.0,1,0,3,0,0.0
+USR-11796,2024-03-02,Treatment (B),Enugu,Mobile,Email Campaign,35-44,Female,8.0,9,1,3,0,0.0
+USR-11797,2024-03-12,Treatment (B),Abuja,Mobile,Social Media,35-44,Female,33.0,3,0,0,0,0.0
+USR-11798,2024-03-19,Treatment (B),Oyo,Mobile,Direct,25-34,Female,147.0,6,0,1,0,0.0
+USR-11799,2024-03-03,Treatment (B),Delta,Mobile,Email Campaign,35-44,Male,126.0,9,1,3,0,0.0
+USR-11800,2024-01-20,Treatment (B),Enugu,Desktop,Organic Search,55+,Female,571.0,10,1,3,0,0.0
+USR-11801,2024-02-20,Treatment (B),Enugu,Mobile,Paid Ads,35-44,Male,391.0,4,0,1,0,0.0
+USR-11802,2024-01-20,Treatment (B),Rivers,Mobile,Email Campaign,18-24,Female,447.0,4,1,0,0,0.0
+USR-11803,2024-03-02,Treatment (B),Enugu,Mobile,Email Campaign,25-34,Male,179.0,2,0,0,0,0.0
+USR-11804,2024-03-19,Treatment (B),Abuja,Mobile,Social Media,45-54,Male,251.0,11,1,3,0,0.0
+USR-11805,2024-03-08,Treatment (B),Kaduna,Desktop,Email Campaign,55+,Female,204.0,12,0,2,0,0.0
+USR-11806,2024-01-03,Treatment (B),Kano,Mobile,Direct,55+,Female,237.0,10,2,0,0,0.0
+USR-11807,2024-03-16,Treatment (B),Enugu,Mobile,Email Campaign,55+,Male,29.0,12,5,0,0,0.0
+USR-11808,2024-02-01,Treatment (B),Oyo,Desktop,Email Campaign,18-24,Female,140.0,9,0,2,0,0.0
+USR-11809,2024-02-12,Treatment (B),Delta,Desktop,Organic Search,55+,Female,102.0,7,2,1,0,0.0
+USR-11810,2024-01-08,Treatment (B),Oyo,Mobile,Social Media,55+,Female,444.0,11,0,1,0,0.0
+USR-11811,2024-02-09,Treatment (B),Enugu,Mobile,Paid Ads,25-34,Male,335.0,1,0,1,0,0.0
+USR-11812,2024-02-01,Treatment (B),Rivers,Mobile,Paid Ads,45-54,Female,130.0,7,1,0,0,0.0
+USR-11813,2024-01-11,Treatment (B),Borno,Desktop,Email Campaign,25-34,Female,153.0,10,0,0,0,0.0
+USR-11814,2024-03-30,Treatment (B),Abuja,Desktop,Organic Search,25-34,Female,7.0,8,3,3,0,0.0
+USR-11815,2024-03-27,Treatment (B),Kano,Tablet,Organic Search,45-54,Male,1.0,3,0,3,0,0.0
+USR-11816,2024-03-15,Treatment (B),Kaduna,Mobile,Organic Search,18-24,Male,607.0,5,0,0,0,0.0
+USR-11817,2024-03-03,Treatment (B),Abuja,Tablet,Direct,18-24,Female,235.0,4,2,3,0,0.0
+USR-11818,2024-01-09,Treatment (B),Abuja,Mobile,Email Campaign,55+,Female,200.0,2,3,0,0,0.0
+USR-11819,2024-01-29,Treatment (B),Delta,Mobile,Email Campaign,25-34,Female,528.0,12,1,1,0,0.0
+USR-11820,2024-02-07,Treatment (B),Oyo,Mobile,Email Campaign,25-34,Female,275.0,8,0,1,0,0.0
+USR-11821,2024-01-20,Treatment (B),Enugu,Mobile,Social Media,35-44,Female,835.0,4,0,4,1,17836.71
+USR-11822,2024-01-20,Treatment (B),Kano,Mobile,Organic Search,55+,Female,167.0,3,0,1,0,0.0
+USR-11823,2024-02-22,Treatment (B),Abuja,Mobile,Email Campaign,35-44,Female,210.0,12,1,4,1,10208.3
+USR-11824,2024-01-05,Treatment (B),Abuja,Desktop,Direct,55+,Male,66.0,12,0,1,0,0.0
+USR-11825,2024-02-19,Treatment (B),Kaduna,Mobile,Social Media,35-44,Male,97.0,1,3,3,0,0.0
+USR-11826,2024-02-24,Treatment (B),Kano,Desktop,Paid Ads,45-54,Female,34.0,6,1,3,0,0.0
+USR-11827,2024-03-03,Treatment (B),Kaduna,Tablet,Direct,25-34,Male,255.0,3,4,1,0,0.0
+USR-11828,2024-01-24,Treatment (B),Kaduna,Mobile,Social Media,25-34,Female,16.0,8,4,3,0,0.0
+USR-11829,2024-01-01,Treatment (B),Enugu,Mobile,Organic Search,35-44,Female,19.0,10,0,4,1,26065.32
+USR-11830,2024-03-05,Treatment (B),Abuja,Mobile,Direct,25-34,Male,195.0,6,2,3,0,0.0
+USR-11831,2024-01-06,Treatment (B),Oyo,Mobile,Direct,55+,Female,32.0,10,0,2,0,0.0
+USR-11832,2024-02-22,Treatment (B),Delta,Tablet,Direct,55+,Male,4.0,8,0,1,0,0.0
+USR-11833,2024-03-18,Treatment (B),Borno,Mobile,Organic Search,45-54,Female,662.0,7,4,4,1,25375.27
+USR-11834,2024-01-05,Treatment (B),Borno,Mobile,Email Campaign,55+,Male,470.0,5,0,2,0,0.0
+USR-11835,2024-01-06,Treatment (B),Rivers,Mobile,Direct,35-44,Male,9.0,1,1,4,1,18156.75
+USR-11836,2024-02-05,Treatment (B),Rivers,Tablet,Paid Ads,25-34,Male,154.0,7,0,0,0,0.0
+USR-11837,2024-02-09,Treatment (B),Anambra,Desktop,Direct,45-54,Male,5.0,12,2,2,0,0.0
+USR-11838,2024-01-31,Treatment (B),Borno,Mobile,Paid Ads,55+,Male,2.0,11,1,2,0,0.0
+USR-11839,2024-02-24,Treatment (B),Enugu,Mobile,Email Campaign,25-34,Female,66.0,4,0,4,1,6484.79
+USR-11840,2024-01-22,Treatment (B),Abuja,Mobile,Social Media,45-54,Male,656.0,3,4,2,0,0.0
+USR-11841,2024-02-06,Treatment (B),Oyo,Mobile,Paid Ads,25-34,Female,58.0,4,2,1,0,0.0
+USR-11842,2024-01-01,Treatment (B),Oyo,Tablet,Direct,18-24,Male,57.0,3,3,3,0,0.0
+USR-11843,2024-03-09,Treatment (B),Rivers,Mobile,Email Campaign,25-34,Male,85.0,8,0,1,0,0.0
+USR-11844,2024-01-23,Treatment (B),Delta,Mobile,Paid Ads,55+,Male,9.0,2,0,0,0,0.0
+USR-11845,2024-01-12,Treatment (B),Enugu,Desktop,Direct,35-44,Female,321.0,10,3,2,0,0.0
+USR-11846,2024-03-21,Treatment (B),Abuja,Mobile,Email Campaign,25-34,Female,46.0,12,1,1,0,0.0
+USR-11847,2024-01-22,Treatment (B),Kaduna,Mobile,Paid Ads,45-54,Male,306.0,9,2,1,0,0.0
+USR-11848,2024-03-25,Treatment (B),Rivers,Mobile,Paid Ads,55+,Female,18.0,2,5,2,0,0.0
+USR-11849,2024-02-27,Treatment (B),Delta,Mobile,Paid Ads,45-54,Male,74.0,6,0,0,0,0.0
+USR-11850,2024-01-01,Treatment (B),Rivers,Mobile,Email Campaign,18-24,Female,16.0,6,1,1,0,0.0
+USR-11851,2024-01-15,Treatment (B),Kaduna,Desktop,Organic Search,25-34,Female,251.0,10,1,4,1,33906.97
+USR-11852,2024-01-05,Treatment (B),Borno,Mobile,Paid Ads,55+,Female,122.0,12,2,0,0,0.0
+USR-11853,2024-01-18,Treatment (B),Kaduna,Mobile,Direct,45-54,Male,73.0,2,0,1,0,0.0
+USR-11854,2024-03-08,Treatment (B),Oyo,Desktop,Social Media,35-44,Male,136.0,7,5,4,1,32493.45
+USR-11855,2024-01-12,Treatment (B),Kaduna,Mobile,Email Campaign,35-44,Male,257.0,1,5,1,0,0.0
+USR-11856,2024-02-12,Treatment (B),Kano,Desktop,Direct,55+,Female,29.0,6,0,3,0,0.0
+USR-11857,2024-03-11,Treatment (B),Kaduna,Desktop,Social Media,55+,Male,81.0,2,0,0,0,0.0
+USR-11858,2024-03-11,Treatment (B),Anambra,Desktop,Organic Search,55+,Female,205.0,12,1,4,1,23862.07
+USR-11859,2024-01-07,Treatment (B),Oyo,Mobile,Paid Ads,18-24,Male,6.0,7,0,1,0,0.0
+USR-11860,2024-02-21,Treatment (B),Kano,Mobile,Direct,18-24,Male,215.0,8,0,3,0,0.0
+USR-11861,2024-03-24,Treatment (B),Anambra,Mobile,Social Media,55+,Female,185.0,4,0,0,0,0.0
+USR-11862,2024-03-28,Treatment (B),Borno,Desktop,Organic Search,18-24,Female,391.0,12,2,0,0,0.0
+USR-11863,2024-01-25,Treatment (B),Anambra,Mobile,Paid Ads,18-24,Female,64.0,5,1,2,0,0.0
+USR-11864,2024-02-07,Treatment (B),Delta,Mobile,Organic Search,45-54,Male,95.0,11,0,3,0,0.0
+USR-11865,2024-01-16,Treatment (B),Kaduna,Mobile,Direct,45-54,Female,201.0,5,0,2,0,0.0
+USR-11866,2024-02-02,Treatment (B),Enugu,Mobile,Direct,45-54,Male,201.0,2,1,0,0,0.0
+USR-11867,2024-02-01,Treatment (B),Kano,Mobile,Direct,18-24,Female,91.0,4,0,0,0,0.0
+USR-11868,2024-03-24,Treatment (B),Lagos,Desktop,Paid Ads,25-34,Female,241.0,5,4,2,0,0.0
+USR-11869,2024-03-23,Treatment (B),Rivers,Desktop,Organic Search,45-54,Male,200.0,4,1,0,0,0.0
+USR-11870,2024-01-26,Treatment (B),Abuja,Desktop,Email Campaign,45-54,Male,15.0,9,2,1,0,0.0
+USR-11871,2024-02-05,Treatment (B),Kano,Mobile,Email Campaign,25-34,Female,31.0,11,0,1,0,0.0
+USR-11872,2024-02-28,Treatment (B),Enugu,Mobile,Organic Search,45-54,Male,681.0,1,2,3,0,0.0
+USR-11873,2024-01-02,Treatment (B),Anambra,Mobile,Paid Ads,18-24,Female,194.0,3,0,0,0,0.0
+USR-11874,2024-01-26,Treatment (B),Delta,Desktop,Direct,18-24,Female,362.0,6,0,0,0,0.0
+USR-11875,2024-01-31,Treatment (B),Oyo,Desktop,Paid Ads,35-44,Male,113.0,4,1,0,0,0.0
+USR-11876,2024-03-07,Treatment (B),Delta,Mobile,Direct,55+,Female,95.0,3,0,2,0,0.0
+USR-11877,2024-01-14,Treatment (B),Oyo,Desktop,Email Campaign,55+,Female,72.0,12,1,0,0,0.0
+USR-11878,2024-03-14,Treatment (B),Rivers,Desktop,Email Campaign,25-34,Female,342.0,11,4,3,0,0.0
+USR-11879,2024-03-11,Treatment (B),Anambra,Desktop,Paid Ads,55+,Male,490.0,1,0,2,0,0.0
+USR-11880,2024-02-24,Treatment (B),Enugu,Mobile,Organic Search,45-54,Male,312.0,2,2,2,0,0.0
+USR-11881,2024-03-18,Treatment (B),Oyo,Desktop,Email Campaign,55+,Male,272.0,7,2,4,1,13105.31
+USR-11882,2024-02-13,Treatment (B),Borno,Mobile,Organic Search,45-54,Female,261.0,4,3,1,0,0.0
+USR-11883,2024-03-12,Treatment (B),Kaduna,Mobile,Social Media,55+,Male,361.0,4,1,4,1,15445.54
+USR-11884,2024-02-29,Treatment (B),Lagos,Desktop,Organic Search,55+,Female,24.0,4,1,0,0,0.0
+USR-11885,2024-01-28,Treatment (B),Enugu,Mobile,Organic Search,18-24,Female,202.0,9,1,0,0,0.0
+USR-11886,2024-03-23,Treatment (B),Rivers,Mobile,Organic Search,35-44,Male,71.0,10,1,3,0,0.0
+USR-11887,2024-02-02,Treatment (B),Borno,Desktop,Social Media,18-24,Male,162.0,4,1,0,0,0.0
+USR-11888,2024-03-30,Treatment (B),Borno,Mobile,Social Media,18-24,Female,207.0,5,1,2,0,0.0
+USR-11889,2024-01-30,Treatment (B),Lagos,Desktop,Paid Ads,25-34,Female,101.0,6,0,1,0,0.0
+USR-11890,2024-01-13,Treatment (B),Borno,Mobile,Paid Ads,35-44,Female,263.0,8,1,0,0,0.0
+USR-11891,2024-01-23,Treatment (B),Borno,Mobile,Email Campaign,25-34,Male,212.0,3,0,0,0,0.0
+USR-11892,2024-01-18,Treatment (B),Rivers,Desktop,Social Media,25-34,Male,177.0,1,2,0,0,0.0
+USR-11893,2024-02-25,Treatment (B),Lagos,Mobile,Social Media,35-44,Female,44.0,5,3,4,1,23611.88
+USR-11894,2024-03-09,Treatment (B),Kano,Desktop,Social Media,45-54,Male,341.0,3,0,4,1,12803.08
+USR-11895,2024-01-14,Treatment (B),Kano,Desktop,Paid Ads,18-24,Male,238.0,3,0,0,0,0.0
+USR-11896,2024-03-16,Treatment (B),Enugu,Mobile,Social Media,35-44,Female,117.0,12,1,2,0,0.0
+USR-11897,2024-02-27,Treatment (B),Borno,Tablet,Paid Ads,25-34,Female,73.0,10,1,2,0,0.0
+USR-11898,2024-01-03,Treatment (B),Enugu,Mobile,Paid Ads,35-44,Male,2.0,10,0,4,1,12097.75
+USR-11899,2024-03-29,Treatment (B),Rivers,Mobile,Paid Ads,55+,Male,143.0,2,3,0,0,0.0
+USR-11900,2024-03-24,Treatment (B),Kano,Desktop,Social Media,55+,Female,63.0,2,1,1,0,0.0
+USR-11901,2024-01-17,Treatment (B),Borno,Desktop,Social Media,18-24,Female,605.0,9,3,4,1,37447.06
+USR-11902,2024-02-13,Treatment (B),Rivers,Desktop,Direct,55+,Female,398.0,2,0,2,0,0.0
+USR-11903,2024-03-03,Treatment (B),Anambra,Mobile,Email Campaign,35-44,Male,149.0,3,3,0,0,0.0
+USR-11904,2024-02-24,Treatment (B),Rivers,Mobile,Social Media,18-24,Female,13.0,10,1,4,1,7016.91
+USR-11905,2024-01-05,Treatment (B),Anambra,Mobile,Email Campaign,45-54,Male,449.0,5,5,1,0,0.0
+USR-11906,2024-03-15,Treatment (B),Lagos,Desktop,Organic Search,18-24,Male,28.0,3,2,3,0,0.0
+USR-11907,2024-03-23,Treatment (B),Abuja,Mobile,Social Media,45-54,Female,63.0,2,1,3,0,0.0
+USR-11908,2024-03-05,Treatment (B),Kaduna,Mobile,Direct,18-24,Female,215.0,6,0,2,0,0.0
+USR-11909,2024-03-02,Treatment (B),Oyo,Desktop,Email Campaign,25-34,Male,283.0,3,1,2,0,0.0
+USR-11910,2024-02-10,Treatment (B),Oyo,Mobile,Organic Search,25-34,Male,205.0,5,1,2,0,0.0
+USR-11911,2024-01-01,Treatment (B),Enugu,Mobile,Direct,45-54,Male,63.0,1,1,4,1,30199.19
+USR-11912,2024-03-08,Treatment (B),Oyo,Desktop,Paid Ads,35-44,Female,57.0,2,0,1,0,0.0
+USR-11913,2024-02-11,Treatment (B),Kano,Mobile,Direct,18-24,Male,195.0,3,2,1,0,0.0
+USR-11914,2024-01-06,Treatment (B),Kaduna,Mobile,Email Campaign,35-44,Female,162.0,10,0,4,1,13510.78
+USR-11915,2024-03-12,Treatment (B),Anambra,Desktop,Paid Ads,18-24,Male,197.0,4,1,3,0,0.0
+USR-11916,2024-02-04,Treatment (B),Delta,Mobile,Organic Search,55+,Female,76.0,9,0,0,0,0.0
+USR-11917,2024-01-01,Treatment (B),Lagos,Desktop,Paid Ads,35-44,Female,18.0,2,3,3,0,0.0
+USR-11918,2024-03-07,Treatment (B),Oyo,Mobile,Email Campaign,25-34,Female,451.0,8,1,3,0,0.0
+USR-11919,2024-01-09,Treatment (B),Rivers,Mobile,Social Media,55+,Female,20.0,7,0,0,0,0.0
+USR-11920,2024-02-09,Treatment (B),Kano,Desktop,Direct,35-44,Female,235.0,9,1,2,0,0.0
+USR-11921,2024-03-08,Treatment (B),Enugu,Mobile,Organic Search,25-34,Female,23.0,12,0,4,1,31168.43
+USR-11922,2024-03-21,Treatment (B),Enugu,Mobile,Email Campaign,35-44,Male,224.0,1,3,0,0,0.0
+USR-11923,2024-01-30,Treatment (B),Enugu,Mobile,Email Campaign,35-44,Female,53.0,1,0,4,1,31146.69
+USR-11924,2024-02-18,Treatment (B),Kaduna,Mobile,Social Media,35-44,Male,569.0,12,0,0,0,0.0
+USR-11925,2024-01-03,Treatment (B),Oyo,Mobile,Email Campaign,35-44,Female,130.0,9,1,4,1,22341.52
+USR-11926,2024-02-05,Treatment (B),Rivers,Desktop,Email Campaign,25-34,Female,143.0,9,1,3,0,0.0
+USR-11927,2024-01-05,Treatment (B),Kaduna,Desktop,Social Media,45-54,Female,168.0,12,0,2,0,0.0
+USR-11928,2024-02-15,Treatment (B),Oyo,Desktop,Organic Search,35-44,Male,49.0,4,0,4,1,15864.26
+USR-11929,2024-01-19,Treatment (B),Rivers,Desktop,Email Campaign,55+,Male,35.0,12,0,2,0,0.0
+USR-11930,2024-01-07,Treatment (B),Abuja,Mobile,Direct,45-54,Female,106.0,12,3,0,0,0.0
+USR-11931,2024-02-21,Treatment (B),Borno,Tablet,Social Media,55+,Male,372.0,11,0,0,0,0.0
+USR-11932,2024-03-19,Treatment (B),Kaduna,Tablet,Organic Search,45-54,Female,157.0,12,0,0,0,0.0
+USR-11933,2024-03-08,Treatment (B),Anambra,Mobile,Email Campaign,45-54,Male,71.0,9,3,2,0,0.0
+USR-11934,2024-02-23,Treatment (B),Lagos,Mobile,Social Media,25-34,Female,93.0,1,1,1,0,0.0
+USR-11935,2024-03-22,Treatment (B),Abuja,Mobile,Direct,55+,Female,206.0,4,2,1,0,0.0
+USR-11936,2024-03-20,Treatment (B),Delta,Mobile,Email Campaign,55+,Male,26.0,12,4,3,0,0.0
+USR-11937,2024-01-16,Treatment (B),Rivers,Mobile,Direct,35-44,Male,25.0,1,0,2,0,0.0
+USR-11938,2024-03-02,Treatment (B),Anambra,Mobile,Direct,35-44,Male,213.0,5,0,1,0,0.0
+USR-11939,2024-01-21,Treatment (B),Kaduna,Desktop,Direct,25-34,Female,252.0,7,0,3,0,0.0
+USR-11940,2024-01-10,Treatment (B),Rivers,Mobile,Direct,25-34,Male,125.0,8,0,1,0,0.0
+USR-11941,2024-02-16,Treatment (B),Abuja,Mobile,Organic Search,35-44,Male,174.0,9,1,2,0,0.0
+USR-11942,2024-01-06,Treatment (B),Lagos,Desktop,Email Campaign,25-34,Female,5.0,7,1,3,0,0.0
+USR-11943,2024-01-08,Treatment (B),Anambra,Desktop,Organic Search,25-34,Male,105.0,1,4,3,0,0.0
+USR-11944,2024-01-04,Treatment (B),Anambra,Desktop,Email Campaign,45-54,Male,341.0,10,0,3,0,0.0
+USR-11945,2024-01-28,Treatment (B),Enugu,Mobile,Paid Ads,18-24,Male,24.0,12,0,3,0,0.0
+USR-11946,2024-01-14,Treatment (B),Oyo,Desktop,Email Campaign,18-24,Female,21.0,9,1,1,0,0.0
+USR-11947,2024-03-08,Treatment (B),Delta,Mobile,Paid Ads,45-54,Female,159.0,11,4,2,0,0.0
+USR-11948,2024-03-08,Treatment (B),Oyo,Mobile,Organic Search,18-24,Male,16.0,9,0,4,1,18751.67
+USR-11949,2024-03-08,Treatment (B),Delta,Desktop,Email Campaign,35-44,Male,20.0,11,4,2,0,0.0
+USR-11950,2024-03-26,Treatment (B),Kano,Mobile,Social Media,25-34,Female,141.0,10,2,0,0,0.0
+USR-11951,2024-01-09,Treatment (B),Kaduna,Mobile,Organic Search,55+,Female,183.0,9,0,2,0,0.0
+USR-11952,2024-01-22,Treatment (B),Oyo,Mobile,Social Media,18-24,Female,8.0,8,5,2,0,0.0
+USR-11953,2024-02-18,Treatment (B),Enugu,Desktop,Direct,55+,Female,210.0,7,2,2,0,0.0
+USR-11954,2024-02-28,Treatment (B),Oyo,Desktop,Direct,55+,Female,66.0,11,2,3,0,0.0
+USR-11955,2024-03-13,Treatment (B),Abuja,Desktop,Email Campaign,25-34,Female,411.0,6,1,2,0,0.0
+USR-11956,2024-01-25,Treatment (B),Rivers,Mobile,Direct,18-24,Male,157.0,9,3,2,0,0.0
+USR-11957,2024-02-25,Treatment (B),Kano,Desktop,Organic Search,25-34,Female,82.0,4,0,0,0,0.0
+USR-11958,2024-02-20,Treatment (B),Enugu,Mobile,Organic Search,45-54,Female,113.0,1,5,1,0,0.0
+USR-11959,2024-01-30,Treatment (B),Abuja,Mobile,Paid Ads,18-24,Female,218.0,3,2,1,0,0.0
+USR-11960,2024-01-18,Treatment (B),Anambra,Mobile,Email Campaign,55+,Female,80.0,11,0,3,0,0.0
+USR-11961,2024-01-19,Treatment (B),Anambra,Desktop,Email Campaign,18-24,Female,4.0,7,3,0,0,0.0
+USR-11962,2024-03-10,Treatment (B),Borno,Mobile,Email Campaign,18-24,Female,11.0,3,1,2,0,0.0
+USR-11963,2024-03-21,Treatment (B),Kano,Mobile,Email Campaign,18-24,Female,218.0,7,1,1,0,0.0
+USR-11964,2024-01-19,Treatment (B),Abuja,Desktop,Social Media,18-24,Female,203.0,7,0,3,0,0.0
+USR-11965,2024-02-04,Treatment (B),Rivers,Desktop,Email Campaign,55+,Male,254.0,2,0,0,0,0.0
+USR-11966,2024-01-06,Treatment (B),Enugu,Mobile,Social Media,55+,Female,96.0,5,3,0,0,0.0
+USR-11967,2024-03-06,Treatment (B),Lagos,Desktop,Social Media,45-54,Female,52.0,1,0,4,1,24840.69
+USR-11968,2024-02-19,Treatment (B),Enugu,Mobile,Paid Ads,18-24,Female,85.0,2,3,4,1,21855.83
+USR-11969,2024-01-04,Treatment (B),Anambra,Mobile,Organic Search,25-34,Female,75.0,6,3,3,0,0.0
+USR-11970,2024-03-18,Treatment (B),Lagos,Tablet,Paid Ads,55+,Male,32.0,11,0,0,0,0.0
+USR-11971,2024-03-15,Treatment (B),Abuja,Desktop,Email Campaign,18-24,Male,1097.0,3,3,1,0,0.0
+USR-11972,2024-03-04,Treatment (B),Delta,Mobile,Social Media,18-24,Female,79.0,4,1,0,0,0.0
+USR-11973,2024-02-21,Treatment (B),Delta,Mobile,Email Campaign,45-54,Male,22.0,12,4,3,0,0.0
+USR-11974,2024-03-03,Treatment (B),Enugu,Mobile,Direct,25-34,Male,96.0,9,2,2,0,0.0
+USR-11975,2024-01-03,Treatment (B),Delta,Desktop,Organic Search,25-34,Female,194.0,10,0,2,0,0.0
+USR-11976,2024-02-28,Treatment (B),Enugu,Desktop,Direct,35-44,Male,188.0,4,0,4,1,24604.09
+USR-11977,2024-02-21,Treatment (B),Rivers,Mobile,Social Media,35-44,Male,30.0,3,0,3,0,0.0
+USR-11978,2024-01-21,Treatment (B),Abuja,Mobile,Organic Search,45-54,Male,166.0,3,2,0,0,0.0
+USR-11979,2024-02-29,Treatment (B),Lagos,Mobile,Social Media,45-54,Male,92.0,9,5,1,0,0.0
+USR-11980,2024-03-10,Treatment (B),Delta,Mobile,Email Campaign,45-54,Male,24.0,4,1,3,0,0.0
+USR-11981,2024-01-19,Treatment (B),Oyo,Mobile,Direct,18-24,Female,32.0,3,3,1,0,0.0
+USR-11982,2024-01-31,Treatment (B),Enugu,Mobile,Organic Search,18-24,Male,42.0,5,5,4,1,22314.05
+USR-11983,2024-02-29,Treatment (B),Delta,Mobile,Email Campaign,18-24,Male,145.0,9,0,0,0,0.0
+USR-11984,2024-03-16,Treatment (B),Delta,Mobile,Social Media,25-34,Male,370.0,3,1,3,0,0.0
+USR-11985,2024-03-03,Treatment (B),Anambra,Desktop,Organic Search,25-34,Male,76.0,7,0,1,0,0.0
+USR-11986,2024-01-15,Treatment (B),Borno,Mobile,Paid Ads,25-34,Female,140.0,9,0,4,1,28523.91
+USR-11987,2024-01-03,Treatment (B),Anambra,Mobile,Email Campaign,45-54,Male,91.0,4,1,1,0,0.0
+USR-11988,2024-01-16,Treatment (B),Delta,Desktop,Direct,55+,Female,28.0,7,1,4,1,22382.01
+USR-11989,2024-01-19,Treatment (B),Delta,Mobile,Organic Search,45-54,Female,102.0,8,0,1,0,0.0
+USR-11990,2024-01-29,Treatment (B),Lagos,Mobile,Organic Search,45-54,Female,15.0,2,2,0,0,0.0
+USR-11991,2024-02-12,Treatment (B),Kaduna,Mobile,Social Media,18-24,Female,253.0,11,3,1,0,0.0
+USR-11992,2024-03-07,Treatment (B),Anambra,Tablet,Organic Search,35-44,Male,317.0,3,2,4,1,40507.32
+USR-11993,2024-01-06,Treatment (B),Kano,Mobile,Direct,25-34,Male,318.0,7,5,2,0,0.0
+USR-11994,2024-01-03,Treatment (B),Anambra,Mobile,Email Campaign,25-34,Male,58.0,10,1,2,0,0.0
+USR-11995,2024-03-10,Treatment (B),Kano,Mobile,Organic Search,35-44,Female,24.0,10,2,0,0,0.0
+USR-11996,2024-03-18,Treatment (B),Enugu,Tablet,Direct,35-44,Female,637.0,5,1,0,0,0.0
+USR-11997,2024-02-06,Treatment (B),Kaduna,Desktop,Direct,55+,Female,230.0,2,1,4,1,17762.62
+USR-11998,2024-02-15,Treatment (B),Kaduna,Mobile,Direct,55+,Male,94.0,1,2,1,0,0.0
+USR-11999,2024-03-25,Treatment (B),Kano,Mobile,Direct,45-54,Male,156.0,8,0,2,0,0.0
+USR-12000,2024-03-21,Treatment (B),Kano,Mobile,Direct,45-54,Male,201.0,2,5,0,0,0.0
